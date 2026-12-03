@@ -124,9 +124,9 @@ modelos/         pipeline.joblib y metadata.json (versionados)
 api/             API FastAPI: POST /chat, POST /reiniciar, GET /salud
 frontend/        pagina web sin framework
 cli.py           cliente de consola
-scripts/         utilidades de revision del dataset
+scripts/         revision del dataset, demo del clasificador, evidencia
 notebooks/       notebook de experimentacion
-docs/            diseno conversacional, decisiones por fase, figuras
+docs/            diseno conversacional, decisiones, figuras y evidencia
 tests/           pruebas con pytest
 ```
 
@@ -142,8 +142,38 @@ logica.
 | 1 | Diseno conversacional (`docs/diseno_conversacional.md`) | Terminada |
 | 2 | `train.csv` (400 frases), script de revision, `DATASET.md` | Terminada |
 | 3 | Base de conocimiento JSON (411 respuestas) | Terminada |
-| 4 | Preprocesamiento y entrenamiento | Pendiente |
+| 4 | Entrenamiento del clasificador (`pipeline.joblib`) | Terminada |
 | 5 | Gestor de dialogo | Pendiente |
 | 6 | API, frontend y consola | Pendiente |
 | 7 | Notebook y evaluacion final | Pendiente |
 | 8 | Documentacion final | Pendiente |
+
+## El modelo entrenado
+
+`modelos/pipeline.joblib` ya viene en el repositorio: no hay que reentrenar para
+usar el chatbot. Lo acompana `modelos/metadata.json`, que dice que modelo es,
+con que hiperparametros, que metricas dio y cual es el umbral de confianza.
+
+| | Valor |
+|---|---|
+| Modelo | SVM lineal calibrada (`CalibratedClassifierCV` sobre `LinearSVC`) |
+| F1 macro en validacion cruzada | 0.7381 +/- 0.0316 |
+| Accuracy en validacion cruzada | 0.7475 +/- 0.0429 |
+| Umbral de confianza tau | 0.30 |
+| Margen de ambiguedad | 0.15 |
+| Inferencia | 1.98 ms por frase |
+
+Son metricas de **validacion cruzada sobre train**, no la evaluacion final. Esa
+ocurre una sola vez en la Fase 7 sobre `data/test.csv`.
+
+Para reentrenar (no hace falta, pero es reproducible: misma semilla, mismos
+numeros):
+
+```bash
+python -m src.modelo.entrenar                      # entrena, compara y guarda
+python scripts/demo_clasificador.py                # clasifica 15 frases nuevas
+python scripts/evidencia_entrenamiento.py          # figuras y capturas del reporte
+```
+
+Evidencia del entrenamiento, con los numeros explicados:
+`docs/evidencia/EVIDENCIA.md`.

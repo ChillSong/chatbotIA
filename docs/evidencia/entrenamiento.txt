@@ -1,0 +1,44 @@
+========================================================================
+CompuGuia - Fase 4: entrenamiento del clasificador de intenciones
+========================================================================
+Python       3.11.15  (Darwin arm64)
+scikit-learn 1.9.1
+numpy        2.4.6
+Semilla      RANDOM_STATE = 42
+
+Datos de entrenamiento: 400 frases, 16 intenciones
+  frases por intencion: minimo 25, maximo 25
+  archivo: train.csv  (test.csv no se abre en esta fase)
+
+Validacion cruzada: StratifiedKFold(5, shuffle=True, random_state=42) - identica para los dos modelos
+
+[regresion_logistica] buscando en 16 combinaciones x 5 particiones...
+    F1 macro   0.7420 +/- 0.0232
+    accuracy   0.7450 +/- 0.0322
+    log-loss   1.5063
+    tiempo     2.56 s
+    parametros {'caracteristicas__caracteres': 'TfidfVectorizer', 'caracteristicas__palabras__min_df': 1, 'clasificador__C': 1}
+
+[svm_lineal_calibrada] buscando en 16 combinaciones x 5 particiones...
+    F1 macro   0.7381 +/- 0.0316
+    accuracy   0.7475 +/- 0.0429
+    log-loss   1.0247
+    tiempo     0.96 s
+    parametros {'caracteristicas__caracteres': 'TfidfVectorizer', 'caracteristicas__palabras__min_df': 1, 'clasificador__estimator__C': 1}
+
+------------------------------------------------------------------------
+Modelo elegido: svm_lineal_calibrada
+  Empate tecnico: la diferencia de F1 macro es 0.0039 (< 0.01). Se elige svm_lineal_calibrada por tener menor log-loss (1.0247), es decir probabilidades mejor calibradas, de las que depende el umbral de confianza.
+------------------------------------------------------------------------
+
+Calculando el umbral de confianza tau con cross_val_predict (solo train)...
+  tau con mejor F1 macro: 0.30 (F1 = 0.7544)
+  tau definitivo: 0.30
+  margen de ambiguedad: 0.15
+
+Tiempo de inferencia: 1.98 ms por frase
+
+Guardado: modelos/pipeline.joblib
+Guardado: modelos/metadata.json
+
+Fase 4 terminada. Ninguna decision se tomo mirando test.csv.

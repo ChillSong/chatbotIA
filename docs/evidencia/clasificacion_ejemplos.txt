@@ -1,0 +1,22 @@
+Modelo: svm_lineal_calibrada
+Umbral tau = 0.30   margen de ambiguedad = 0.15
+
+frase                                          intencion            p1     p2  margen  banderas
+--------------------------------------------------------------------------------------------------
+¿qué es exactamente la memoria RAM?            definicion        0.432  0.182   0.249  -
+¿para qué me sirve una tarjeta grafica?        utilidad          0.748  0.108   0.640  -
+explicame como trabaja el procesador por dentr funcionamiento    0.758  0.070   0.688  -
+¿en que se distinguen el hardware y el softwar diferencias       0.608  0.082   0.526  -
+cuentame algo sorprendente de la computacion c dato_curioso      0.760  0.044   0.717  -
+¿quien construyo la primera computadora electr historia          0.705  0.073   0.632  -
+¿cuantas clases de memoria hay?                tipos             0.766  0.036   0.730  -
+que tal, buenas tardes                         saludo            0.796  0.047   0.750  -
+muchas gracias, me quedo claro                 agradecimiento    0.798  0.029   0.769  -
+¿tu eres ChatGPT?                              sobre_el_bot      0.809  0.026   0.783  -
+¿de que temas puedes platicar?                 capacidades       0.798  0.058   0.741  -
+empecemos de nuevo por favor                   reiniciar         0.788  0.060   0.728  -
+¿cuanto cuesta un disco duro de 2 TB?          fuera_dominio     0.514  0.116   0.398  -
+komo funciona el procesadr                     funcionamiento    0.788  0.033   0.754  -
+¿y la GPU?                                     definicion        0.358  0.091   0.267  -
+
+Ninguna de estas frases aparece en train.csv (se verifica normalizada).

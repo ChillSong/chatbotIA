@@ -1,0 +1,108 @@
+{
+  "modelo_elegido": "svm_lineal_calibrada",
+  "motivo_de_la_seleccion": "Empate tecnico: la diferencia de F1 macro es 0.0039 (< 0.01). Se elige svm_lineal_calibrada por tener menor log-loss (1.0247), es decir probabilidades mejor calibradas, de las que depende el umbral de confianza.",
+  "hiperparametros": {
+    "caracteristicas__caracteres": "TfidfVectorizer",
+    "caracteristicas__palabras__min_df": 1,
+    "clasificador__estimator__C": 1
+  },
+  "umbral_confianza": 0.3,
+  "umbral_optimo_de_la_curva": 0.3,
+  "umbral_es_respaldo": false,
+  "curva_umbral": {
+    "0.05": 0.7474,
+    "0.10": 0.7474,
+    "0.15": 0.7485,
+    "0.20": 0.7488,
+    "0.25": 0.7522,
+    "0.30": 0.7544,
+    "0.35": 0.7537,
+    "0.40": 0.7455,
+    "0.45": 0.7145,
+    "0.50": 0.6713,
+    "0.55": 0.62,
+    "0.60": 0.5791,
+    "0.65": 0.5047,
+    "0.70": 0.4411,
+    "0.75": 0.3177,
+    "0.80": 0.149,
+    "0.85": 0.0189,
+    "0.90": 0.0,
+    "0.95": 0.0
+  },
+  "margen_ambiguedad": 0.15,
+  "intenciones": [
+    "actualidad",
+    "agradecimiento",
+    "capacidades",
+    "dato_curioso",
+    "definicion",
+    "despedida",
+    "diferencias",
+    "ejemplos",
+    "fuera_dominio",
+    "funcionamiento",
+    "historia",
+    "reiniciar",
+    "saludo",
+    "sobre_el_bot",
+    "tipos",
+    "utilidad"
+  ],
+  "frases_entrenamiento": 400,
+  "validacion_cruzada": {
+    "tipo": "StratifiedKFold",
+    "particiones": 5,
+    "shuffle": true,
+    "random_state": 42,
+    "metrica_de_seleccion": "f1_macro"
+  },
+  "modelos_comparados": [
+    {
+      "nombre": "regresion_logistica",
+      "mejores_parametros": {
+        "caracteristicas__caracteres": "TfidfVectorizer",
+        "caracteristicas__palabras__min_df": 1,
+        "clasificador__C": 1
+      },
+      "f1_macro_cv": {
+        "media": 0.742,
+        "desviacion": 0.0232
+      },
+      "accuracy_cv": {
+        "media": 0.745,
+        "desviacion": 0.0322
+      },
+      "log_loss_cv": 1.5063,
+      "segundos_entrenamiento": 2.56
+    },
+    {
+      "nombre": "svm_lineal_calibrada",
+      "mejores_parametros": {
+        "caracteristicas__caracteres": "TfidfVectorizer",
+        "caracteristicas__palabras__min_df": 1,
+        "clasificador__estimator__C": 1
+      },
+      "f1_macro_cv": {
+        "media": 0.7381,
+        "desviacion": 0.0316
+      },
+      "accuracy_cv": {
+        "media": 0.7475,
+        "desviacion": 0.0429
+      },
+      "log_loss_cv": 1.0247,
+      "segundos_entrenamiento": 0.96
+    }
+  ],
+  "milisegundos_por_frase": 1.98,
+  "versiones": {
+    "python": "3.11.15",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "joblib": "1.6.0"
+  },
+  "fecha": "2026-12-03 04:25:36 UTC",
+  "nota_test": "Ninguna decision de esta fase se tomo mirando data/test.csv. El umbral se calculo con cross_val_predict sobre train."
+}
