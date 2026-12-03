@@ -1,0 +1,42 @@
+# --- Documentos guia (no van al repositorio, por decision del equipo) ---
+CLAUDE.md
+PLAN_PROYECTO_CHATBOT.md
+
+# --- Entorno virtual ---
+.venv/
+venv/
+env/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+build/
+dist/
+
+# --- Pruebas y cobertura ---
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Sistema operativo ---
+.DS_Store
+Thumbs.db
+
+# --- Editores ---
+.vscode/
+.idea/
+*.swp
+
+# --- Variables de entorno ---
+.env
+.env.local
+
+# NOTA: modelos/pipeline.joblib y modelos/metadata.json SI se versionan,
+# para que cualquier integrante clone el repositorio y ejecute el chatbot
+# sin tener que reentrenar el modelo.

@@ -1,0 +1,143 @@
+# CompuGuia
+
+Chatbot tutor especializado en **introduccion a la computacion**: fundamentos,
+componentes, historia y actualidad (incluida la inteligencia artificial).
+
+Proyecto de la materia de Inteligencia Artificial, Ingenieria en Computacion,
+FES Aragon.
+
+## Que hace y como
+
+El componente de IA es un **clasificador de intenciones supervisado entrenado
+por el equipo**. No se usan modelos de lenguaje ni APIs externas para clasificar
+ni para responder.
+
+```
+Usuario
+  |  mensaje
+  v
+Frontend (HTML + JS)  --HTTP-->  API (FastAPI)  -->  Nucleo (src/)
+                                                      |- nlp/preprocesamiento   limpia el texto
+                                                      |- modelo/clasificador    intencion + probabilidad
+                                                      |- conocimiento/detector  detecta el tema
+                                                      |- dialogo/gestor         contexto + regla -> respuesta
+```
+
+Tres piezas colaboran en cada turno:
+
+1. El **clasificador** (TF-IDF de palabras y de caracteres + regresion logistica
+   o SVM lineal calibrada) decide *que quiere saber* el usuario: la intencion.
+2. El **detector de temas**, basado en un diccionario de sinonimos con
+   coincidencia aproximada, decide *de que esta hablando*.
+3. El **gestor de dialogo** usa el contexto de la conversacion para resolver
+   preguntas de seguimiento como "¿y como funciona?" o "¿y la RAM?".
+
+## Requisitos
+
+- **Python 3.11** (probado con 3.11.15). Las versiones de las dependencias
+  estan fijadas con `==` en `requirements.txt` para que el modelo serializado
+  cargue sin advertencias.
+- Git.
+- No se necesita conexion a internet en tiempo de ejecucion: no hay descargas
+  de recursos ni llamadas a servicios externos.
+
+## Instalacion
+
+```bash
+git clone <url-del-repositorio>
+cd ProyectoVic
+```
+
+Crear el entorno virtual. Un entorno virtual es una caja aislada con su propio
+Python y sus propias bibliotecas, de modo que las versiones de este proyecto no
+se mezclan con las de otros:
+
+```bash
+python3.11 -m venv .venv
+source .venv/bin/activate          # Windows: .venv\Scripts\activate
+```
+
+Instalar las dependencias exactas:
+
+```bash
+pip install -r requirements.txt
+```
+
+Comprobar que quedo bien:
+
+```bash
+python -c "import sklearn, pandas, fastapi; print(sklearn.__version__)"
+```
+
+## Uso
+
+El repositorio incluye el modelo ya entrenado en `modelos/pipeline.joblib`, asi
+que no hace falta reentrenar para usar el chatbot.
+
+```bash
+python cli.py                      # chatbot en la consola
+python cli.py --debug              # ademas muestra intencion, probabilidades y contexto
+```
+
+Para la version web hacen falta dos terminales. En la primera, la API:
+
+```bash
+uvicorn api.main:app --reload      # http://127.0.0.1:8000  (documentacion en /docs)
+```
+
+En la segunda, el frontend:
+
+```bash
+python -m http.server 5500 -d frontend   # http://127.0.0.1:5500
+```
+
+## Comandos de desarrollo
+
+| Comando | Para que sirve |
+|---|---|
+| `python scripts/revisar_dataset.py` | Revisa el dataset: duplicados, casi-duplicados y distribucion por clase |
+| `python -m src.modelo.entrenar` | Entrena y compara los dos modelos, elige el mejor y guarda `pipeline.joblib` y `metadata.json` |
+| `python -m src.modelo.evaluar` | Evaluacion final sobre `test.csv`. **Se ejecuta una sola vez**, al terminar el proyecto |
+| `pytest -q` | Ejecuta las pruebas automaticas |
+| `jupyter notebook notebooks/experimentacion.ipynb` | Abre el notebook de experimentacion |
+
+## Regla importante sobre los datos
+
+`data/test.csv` lo escribe a mano un integrante que **no vio** `data/train.csv`,
+y solo lo leen `src/modelo/evaluar.py` y la ultima celda del notebook. Ninguna
+decision del proyecto (hiperparametros, umbral de confianza, stopwords, reglas
+de dialogo) se toma mirando los resultados de prueba. Mirarlo antes del final
+invalidaria la evaluacion, porque las metricas saldrian infladas.
+
+## Estructura
+
+```
+data/            train.csv, test.csv y la base de conocimiento en JSON
+src/             nucleo: nlp, conocimiento, modelo, dialogo
+modelos/         pipeline.joblib y metadata.json (versionados)
+api/             API FastAPI: POST /chat, POST /reiniciar, GET /salud
+frontend/        pagina web sin framework
+cli.py           cliente de consola
+scripts/         utilidades de revision del dataset
+notebooks/       notebook de experimentacion
+docs/            diseno conversacional, decisiones por fase, figuras
+tests/           pruebas con pytest
+```
+
+El nucleo (`src/`) no importa nada de `api/`, `frontend/` ni `cli.py`. La API y
+la consola son adaptadores delgados: se puede cambiar la interfaz sin tocar la
+logica.
+
+## Estado del proyecto
+
+| Fase | Contenido | Estado |
+|---|---|---|
+| 0 | Estructura, entorno, `requirements.txt`, `config.py` | Terminada |
+| 1 | Diseno conversacional (`docs/diseno_conversacional.md`) | Pendiente |
+| 2 | `train.csv`, script de revision, `DATASET.md` | Pendiente |
+| 3 | Base de conocimiento JSON | Pendiente |
+| 4 | Preprocesamiento y entrenamiento | Pendiente |
+| 5 | Gestor de dialogo | Pendiente |
+| 6 | API, frontend y consola | Pendiente |
+| 7 | Notebook y evaluacion final | Pendiente |
+| 8 | Documentacion final | Pendiente |
