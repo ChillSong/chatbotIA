@@ -1,0 +1,39 @@
+Cargando el modelo...
+
+============================================================================
+CompuGuia - tutor de introduccion a la computacion
+Modelo: svm_lineal_calibrada | umbral 0.30 | depuracion encendida
+============================================================================
+Comandos: /reiniciar  /debug  /ayuda  /salir
+Escribe lo que quieras preguntar sobre computacion y pulsa Enter.
+
+Tu: CompuGuia: El procesador es la pieza que de verdad calcula. Todo lo demás existe para
+           alimentarlo de datos o para guardar lo que produce: la RAM le da trabajo a
+           la mano, el disco conserva lo que no está usando y la tarjeta madre lo
+           conecta con todo.
+           [regla R6 | intencion definicion p=0.43 (2a: fuera_dominio 0.27, margen 0.15, umbral 0.30)]
+           [temas ['cpu'] | aplicado definicion sobre cpu | estado {'tema_actual': 'cpu', 'tema_anterior': None, 'ultima_intencion': 'definicion', 'aclaracion_pendiente': None, 'turnos': 1}]
+
+Tu: CompuGuia: Repite un ciclo de tres pasos llamado ciclo de instrucción: buscar la
+           siguiente instrucción en la memoria, decodificarla para saber qué pide y
+           ejecutarla. Luego vuelve a empezar. Lo repite miles de millones de veces por
+           segundo.
+           [regla R6 | intencion funcionamiento p=0.82 (2a: fuera_dominio 0.03, margen 0.78, umbral 0.30)]
+           [temas - | aplicado funcionamiento sobre cpu | estado {'tema_actual': 'cpu', 'tema_anterior': None, 'ultima_intencion': 'funcionamiento', 'aclaracion_pendiente': None, 'turnos': 2}]
+
+Tu: CompuGuia: Guarda cada bit en una celda formada por un transistor y un condensador: el
+           condensador cargado es un 1, descargado un 0. Como la carga se fuga, un
+           circuito la refresca miles de veces por segundo. Por eso al cortar la
+           corriente se pierde todo.
+           [regla R3 | intencion diferencias p=0.42 (2a: fuera_dominio 0.19, margen 0.23, umbral 0.30)]
+           [temas ['ram'] | aplicado funcionamiento sobre ram | estado {'tema_actual': 'ram', 'tema_anterior': 'cpu', 'ultima_intencion': 'funcionamiento', 'aclaracion_pendiente': None, 'turnos': 3}]
+
+Tu: (contexto borrado)
+
+Tu: CompuGuia: ¿Sobre qué tema, exactamente? Mis temas van de los fundamentos (hardware,
+           software, bits) a los componentes, la historia y la actualidad de la
+           computación.
+           [regla R6 | intencion funcionamiento p=0.82 (2a: fuera_dominio 0.03, margen 0.78, umbral 0.30)]
+           [temas - | aplicado funcionamiento sobre - | estado {'tema_actual': None, 'tema_anterior': None, 'ultima_intencion': None, 'aclaracion_pendiente': {'tipo': 'tema', 'intencion': 'funcionamiento'}, 'turnos': 1}]
+
+Tu: Hasta luego.

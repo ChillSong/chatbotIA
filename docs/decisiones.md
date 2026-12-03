@@ -339,9 +339,90 @@ Las tres son fallos del clasificador, no del gestor, y las tres se arreglarían
 con más frases de entrenamiento. En las tres, el bot responde algo razonable:
 reinicia, se describe o pide aclaración. Ninguna inventa información.
 
+## Fase 6 — API, frontend y consola
+
+### Decisión 36 — Tres interfaces sobre el mismo núcleo
+
+**Sencillo.** El bot se puede usar de tres maneras: por consola, por una página
+web o llamando directamente al servidor. Las tres hablan con el mismo código:
+ninguna tiene lógica propia de conversación.
+
+**Técnico.** `api/main.py`, `frontend/` y `cli.py` son adaptadores. Ninguno sabe
+qué son las intenciones ni las reglas: piden `GestorDialogo.responder()` y
+pintan lo que devuelve. Una prueba
+(`TestSeparacionDeCapas::test_el_nucleo_no_importa_la_api`) recorre los archivos
+de `src/` y falla si alguno importa `api` o `cli`, que es la regla 5 del
+proyecto comprobada automáticamente en vez de prometida.
+
+Ventaja práctica el día de la demostración: si el navegador falla, la consola
+sigue funcionando y se puede enseñar lo mismo.
+
+### Decisión 37 — El modelo se carga al arrancar el servidor, no en la primera petición
+
+**Sencillo.** Cargar el modelo tarda un segundo. Se hace al encender el
+servidor, para que el primer usuario no espere.
+
+**Técnico.** Se usa el `lifespan` de FastAPI. Además, si el `pipeline.joblib`
+faltara, el servidor avisa al arrancar en vez de romperse a mitad de una
+conversación delante del profesor.
+
+### Decisión 38 — Las sesiones viven en un diccionario, con límite
+
+**Sencillo.** El servidor recuerda cada conversación en memoria. Si se apaga,
+se pierden.
+
+**Técnico.** `dict[sesion_id, EstadoConversacion]`, como pide la
+especificación. Es una limitación consciente y documentada: con varios procesos
+de uvicorn cada uno tendría su propio diccionario, y un reinicio borra todo.
+Una versión real usaría Redis.
+
+Se añadió algo que la especificación no pedía y que conviene justificar: un
+límite de 500 sesiones, descartando la más antigua. Sin él, un cliente que
+genere un `sesion_id` nuevo por mensaje haría crecer la memoria del servidor sin
+fin. Son seis líneas y evitan que la demostración se quede sin memoria.
+
+### Decisión 39 — El frontend no usa ningún framework
+
+**Sencillo.** La página es HTML, CSS y JavaScript a secas. Se abre y funciona.
+
+**Técnico.** No hay React, ni Vue, ni paso de compilación, ni `node_modules`.
+El proyecto se evalúa por reproducibilidad: un compañero clona el repositorio y
+abre la página. Añadir un framework significaría añadir Node, un `package.json`
+y un build, para una interfaz de un cuadro de texto y una lista de mensajes.
+
+Detalle de seguridad: los mensajes se insertan con `textContent`, nunca con
+`innerHTML`. Si una respuesta trajera un `<`, se mostraría como texto en vez de
+interpretarse como HTML.
+
+### Decisión 40 — La casilla de depuración es parte de la interfaz, no un extra
+
+**Sencillo.** Una casilla muestra, debajo de cada respuesta, qué intención
+detectó el bot, con qué probabilidad y qué regla aplicó.
+
+**Técnico.** `POST /chat?debug=true` devuelve el diccionario completo. Es la
+forma de enseñar en la presentación que detrás hay un clasificador con
+probabilidades y un conjunto de reglas, y no un modelo generativo. Sin
+`?debug=true` el campo viaja vacío: el usuario final no lo necesita.
+
+### Decisión 41 — CORS con una lista de orígenes, no con `*`
+
+El frontend se sirve en el puerto 5500 y la API en el 8000; para el navegador
+son orígenes distintos y sin CORS bloquearía las peticiones. Se listan los
+cuatro orígenes locales en vez de abrir a `*`, que es el reflejo que hay que
+evitar aunque aquí la diferencia práctica sea nula.
+
+### Un error que encontraron las pruebas
+
+El JSON de depuración llevaba `np.str_('definicion')` en vez de `definicion`.
+scikit-learn devuelve las clases como `numpy.str_`, y ese tipo se arrastraba
+desde el clasificador hasta la respuesta HTTP y el estado del diálogo. Se
+convierten a `str` al cargar el modelo, y una prueba
+(`test_el_debug_es_json_valido_y_no_trae_tipos_de_numpy`) lo vigila.
+
 ### Siguiente paso
 
-Fase 6: `api/main.py`, `frontend/` y `cli.py`. El núcleo está completo y
-probado; faltan los tres adaptadores que lo exponen. Ninguno añade lógica: la
-API guarda un `EstadoConversacion` por sesión en memoria, la consola mantiene
-uno solo y el frontend habla con la API por HTTP.
+Fase 7: `notebooks/experimentacion.ipynb` y `src/modelo/evaluar.py`. Es la
+única fase que abre `data/test.csv`, una sola vez y en la última celda.
+**Sigue bloqueada**: el archivo no existe todavía y debe escribirlo a mano un
+integrante del equipo que no haya visto `train.csv`, siguiendo
+`docs/instrucciones_test.md`.

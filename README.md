@@ -144,7 +144,7 @@ logica.
 | 3 | Base de conocimiento JSON (411 respuestas) | Terminada |
 | 4 | Entrenamiento del clasificador (`pipeline.joblib`) | Terminada |
 | 5 | Gestor de dialogo (9 reglas de contexto) | Terminada |
-| 6 | API, frontend y consola | Pendiente |
+| 6 | API, frontend y consola | Terminada |
 | 7 | Notebook y evaluacion final | Pendiente |
 | 8 | Documentacion final | Pendiente |
 
@@ -202,3 +202,53 @@ El bot **nunca inventa**: todas las respuestas salen de los JSON de
 ```bash
 python scripts/demo_dialogo.py      # cuatro conversaciones con la regla de cada turno
 ```
+
+## Como usar el chatbot
+
+Hay tres formas, y las tres usan el mismo nucleo.
+
+### 1. Consola (la mas rapida)
+
+```bash
+python cli.py --debug
+```
+
+Comandos dentro de la conversacion: `/reiniciar`, `/debug`, `/ayuda`, `/salir`.
+
+### 2. Navegador
+
+Hacen falta dos terminales, porque son dos servidores distintos:
+
+```bash
+uvicorn api.main:app --reload            # terminal 1: la API, en el puerto 8000
+python -m http.server 5500 -d frontend   # terminal 2: la pagina, en el 5500
+```
+
+Y se abre http://127.0.0.1:5500 en el navegador. La casilla "Mostrar como
+decidio la respuesta" ensena la intencion, las probabilidades y la regla
+aplicada en cada turno.
+
+`--reload` reinicia la API al guardar un archivo; es comodo mientras se
+desarrolla y no debe usarse en produccion.
+
+### 3. La API directamente
+
+```bash
+curl -X POST "http://127.0.0.1:8000/chat?debug=true" \
+     -H "Content-Type: application/json" \
+     -d '{"sesion_id": "prueba", "mensaje": "¿que es la memoria RAM?"}'
+```
+
+| Endpoint | Que hace |
+|---|---|
+| `POST /chat` | `{"sesion_id", "mensaje"}` -> respuesta del bot; con `?debug=true`, tambien como decidio |
+| `POST /reiniciar` | `{"sesion_id"}` -> borra el contexto de esa sesion |
+| `GET /salud` | dice si el modelo esta cargado y cual es |
+
+La documentacion interactiva que genera FastAPI sola esta en
+http://127.0.0.1:8000/docs.
+
+**Limitacion conocida:** las sesiones viven en un diccionario en memoria. Si el
+servidor se reinicia, las conversaciones se pierden, y con varios procesos de
+uvicorn cada uno tendria las suyas. Es suficiente para el alcance del proyecto
+y esta documentado como tal.

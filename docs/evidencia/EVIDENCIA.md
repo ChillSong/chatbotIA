@@ -14,6 +14,9 @@ con qué decisiones. Sirve para el reporte y para la presentación.
 | `captura_metadata.png` | `modelos/metadata.json` como imagen, sin la curva del umbral |
 | `dialogo_ejemplos.txt` | Salida de `python scripts/demo_dialogo.py` (Fase 5) |
 | `captura_dialogo.png` | Cuatro conversaciones completas con la regla de cada turno |
+| `consola_ejemplos.txt` | Salida de `python cli.py --debug` (Fase 6) |
+| `captura_consola.png` | La misma sesión de consola, como imagen |
+| `captura_navegador.png` | El chatbot funcionando en el navegador, con la depuración activada |
 | `../figuras/comparacion_modelos.png` | Barras: F1 macro y accuracy de los dos modelos |
 | `../figuras/curva_umbral.png` | F1 macro en función del umbral de confianza tau |
 
@@ -118,3 +121,23 @@ Los dos turnos más útiles para la presentación:
 
 Ninguna frase de la demostración está en `train.csv`; el script lo verifica
 antes de imprimir.
+
+## Evidencia de las interfaces (Fase 6)
+
+`captura_navegador.png` es una **captura de pantalla real** del navegador (las
+demás son imágenes generadas). Muestra la misma conversación de tres turnos con
+la casilla "Mostrar cómo decidió la respuesta" activada:
+
+1. "¿qué es el procesador?" → regla **R6**, intención `definicion` (p = 0.43),
+   tema detectado `cpu`.
+2. "¿y cómo trabaja por dentro?" → regla **R6**, ningún tema en el mensaje, se
+   aplica sobre `cpu` por contexto.
+3. "¿y la RAM?" → regla **R3**: el clasificador dice `diferencias` con 0.42,
+   pero el mensaje no es más que un tema, así que hereda `funcionamiento` del
+   turno anterior y explica cómo funciona la RAM.
+
+El tercer turno es el que conviene enseñar: se ve el número que justifica la
+decisión 31 del documento de decisiones, en vivo y con el modelo real.
+
+`captura_consola.png` es la misma conversación por `python cli.py --debug`, más
+un `/reiniciar` que demuestra que el contexto se borra.

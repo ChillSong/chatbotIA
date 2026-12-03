@@ -40,3 +40,12 @@ Thumbs.db
 # NOTA: modelos/pipeline.joblib y modelos/metadata.json SI se versionan,
 # para que cualquier integrante clone el repositorio y ejecute el chatbot
 # sin tener que reentrenar el modelo.
+
+# --- Plantilla y documento de entrega (no van al repositorio) ---
+# La plantilla institucional del reporte y cualquier version del documento
+# escrito se quedan fuera, por decision del equipo.
+*.docx
+*.doc
+*.odt
+*.pdf
+Plantilla_Imagen_Corporativa*

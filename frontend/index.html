@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CompuGuía — tutor de introducción a la computación</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <div class="aplicacion">
+
+    <header class="cabecera">
+      <div>
+        <h1>CompuGuía</h1>
+        <p class="subtitulo">Tutor de introducción a la computación</p>
+      </div>
+      <div class="estado-modelo">
+        <span id="indicador" class="indicador" aria-hidden="true"></span>
+        <span id="estado-texto">Conectando…</span>
+      </div>
+    </header>
+
+    <main id="mensajes" class="mensajes" aria-live="polite" aria-label="Conversación">
+      <!-- Los mensajes los inserta app.js -->
+    </main>
+
+    <div id="sugerencias" class="sugerencias">
+      <button type="button" class="sugerencia">¿Qué es la memoria RAM?</button>
+      <button type="button" class="sugerencia">¿Para qué sirve el sistema operativo?</button>
+      <button type="button" class="sugerencia">¿En qué se diferencian hardware y software?</button>
+      <button type="button" class="sugerencia">¿De qué temas puedes hablar?</button>
+    </div>
+
+    <form id="formulario" class="entrada" autocomplete="off">
+      <input
+        id="mensaje"
+        class="campo"
+        type="text"
+        placeholder="Escribe tu pregunta sobre computación…"
+        maxlength="500"
+        aria-label="Tu mensaje">
+      <button id="enviar" class="boton-enviar" type="submit">Enviar</button>
+    </form>
+
+    <footer class="pie">
+      <button id="reiniciar" class="boton-secundario" type="button">Nueva conversación</button>
+      <label class="casilla">
+        <input id="casilla-debug" type="checkbox">
+        Mostrar cómo decidió la respuesta
+      </label>
+      <span class="nota">Clasificador propio, sin LLM</span>
+    </footer>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

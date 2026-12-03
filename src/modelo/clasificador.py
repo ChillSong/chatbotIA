@@ -69,7 +69,10 @@ class Clasificador:
                 "`python -m src.modelo.entrenar`."
             )
         self.pipeline = joblib.load(ruta_pipeline)
-        self.clases: list[str] = list(self.pipeline.classes_)
+        # Se convierten a str de Python: scikit-learn devuelve numpy.str_, que
+        # se arrastra hasta el JSON de la API y hasta el estado del dialogo,
+        # donde aparece como "np.str_('definicion')" en vez del texto limpio.
+        self.clases: list[str] = [str(clase) for clase in self.pipeline.classes_]
 
         # El umbral definitivo vive en la metadata, porque lo calculo el
         # entrenamiento. Los valores de config.py son solo el respaldo para el

@@ -195,6 +195,16 @@ def main() -> None:
             )
         )
 
+    consola = DIR_EVIDENCIA / "consola_ejemplos.txt"
+    if consola.exists():
+        generados.append(
+            captura_de_texto(
+                consola.read_text(encoding="utf-8"),
+                DIR_EVIDENCIA / "captura_consola.png",
+                "python cli.py --debug",
+            )
+        )
+
     generados.append(
         captura_de_texto(
             resumen_metadata(metadata),

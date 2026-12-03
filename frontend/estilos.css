@@ -1,0 +1,246 @@
+/* Estilos de CompuGuia.
+   CSS plano, sin framework: el proyecto no necesita una dependencia mas y asi
+   cualquiera del equipo puede leer y cambiar esto sin aprender nada nuevo. */
+
+:root {
+  --tinta: #1a1f2b;
+  --tinta-suave: #5a6477;
+  --papel: #f4f5f7;
+  --superficie: #ffffff;
+  --borde: #dfe3ea;
+  --acento: #2f6f9f;        /* el mismo azul de las figuras del reporte */
+  --acento-oscuro: #255b84;
+  --burbuja-usuario: #2f6f9f;
+  --burbuja-bot: #eef1f5;
+  --depuracion: #6b4fa0;
+  --verde: #3f8f5f;
+  --rojo: #b03030;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--papel);
+  color: var(--tinta);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.aplicacion {
+  max-width: 820px;
+  margin: 0 auto;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--superficie);
+  border-left: 1px solid var(--borde);
+  border-right: 1px solid var(--borde);
+}
+
+/* --- Cabecera --- */
+
+.cabecera {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 24px;
+  border-bottom: 1px solid var(--borde);
+}
+
+.cabecera h1 {
+  margin: 0;
+  font-size: 1.35rem;
+  letter-spacing: -0.01em;
+}
+
+.subtitulo {
+  margin: 2px 0 0;
+  color: var(--tinta-suave);
+  font-size: 0.85rem;
+}
+
+.estado-modelo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8rem;
+  color: var(--tinta-suave);
+  text-align: right;
+}
+
+.indicador {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--tinta-suave);
+  flex: 0 0 auto;
+}
+
+.indicador.conectado { background: var(--verde); }
+.indicador.error { background: var(--rojo); }
+
+/* --- Mensajes --- */
+
+.mensajes {
+  flex: 1;
+  overflow-y: auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.turno {
+  display: flex;
+  flex-direction: column;
+  max-width: 82%;
+}
+
+.turno.usuario { align-self: flex-end; align-items: flex-end; }
+.turno.bot { align-self: flex-start; }
+
+.burbuja {
+  padding: 11px 15px;
+  border-radius: 14px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.turno.usuario .burbuja {
+  background: var(--burbuja-usuario);
+  color: #fff;
+  border-bottom-right-radius: 4px;
+}
+
+.turno.bot .burbuja {
+  background: var(--burbuja-bot);
+  border-bottom-left-radius: 4px;
+}
+
+.turno.sistema {
+  align-self: center;
+  max-width: 100%;
+  color: var(--tinta-suave);
+  font-size: 0.82rem;
+  font-style: italic;
+}
+
+/* Caja de depuracion: monoespaciada a proposito, para que se distinga de la
+   respuesta y se lea como lo que es, informacion tecnica. */
+.depuracion {
+  margin-top: 6px;
+  padding: 9px 12px;
+  border-left: 3px solid var(--depuracion);
+  background: #f6f4fb;
+  border-radius: 0 8px 8px 0;
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 0.74rem;
+  line-height: 1.5;
+  color: #43355f;
+  white-space: pre-wrap;
+}
+
+.depuracion .regla { font-weight: 700; }
+
+.escribiendo { color: var(--tinta-suave); font-style: italic; }
+
+/* --- Sugerencias --- */
+
+.sugerencias {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0 24px 12px;
+}
+
+.sugerencia {
+  background: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: 999px;
+  padding: 6px 13px;
+  font-size: 0.82rem;
+  color: var(--tinta-suave);
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.sugerencia:hover {
+  border-color: var(--acento);
+  color: var(--acento);
+}
+
+.sugerencias.oculta { display: none; }
+
+/* --- Entrada --- */
+
+.entrada {
+  display: flex;
+  gap: 10px;
+  padding: 14px 24px;
+  border-top: 1px solid var(--borde);
+}
+
+.campo {
+  flex: 1;
+  padding: 11px 14px;
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  font: inherit;
+  color: inherit;
+}
+
+.campo:focus {
+  outline: 2px solid var(--acento);
+  outline-offset: -1px;
+  border-color: var(--acento);
+}
+
+.boton-enviar {
+  background: var(--acento);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 11px 22px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.boton-enviar:hover { background: var(--acento-oscuro); }
+.boton-enviar:disabled { background: var(--tinta-suave); cursor: not-allowed; }
+
+/* --- Pie --- */
+
+.pie {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 24px 18px;
+  font-size: 0.82rem;
+  color: var(--tinta-suave);
+  flex-wrap: wrap;
+}
+
+.boton-secundario {
+  background: none;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  padding: 6px 12px;
+  font: inherit;
+  color: var(--tinta-suave);
+  cursor: pointer;
+}
+
+.boton-secundario:hover { border-color: var(--acento); color: var(--acento); }
+
+.casilla { display: flex; align-items: center; gap: 6px; cursor: pointer; }
+.nota { margin-left: auto; }
+
+@media (max-width: 620px) {
+  .cabecera, .mensajes, .entrada, .pie, .sugerencias { padding-left: 14px; padding-right: 14px; }
+  .turno { max-width: 94%; }
+  .nota { display: none; }
+}
