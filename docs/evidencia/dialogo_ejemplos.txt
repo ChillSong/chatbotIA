@@ -1,0 +1,148 @@
+Modelo: svm_lineal_calibrada   tau = 0.30   margen = 0.15
+
+==============================================================================
+Cadena de contexto: el tema se arrastra solo
+==============================================================================
+
+Usuario: hola, buenas
+Bot:     ¡Hola! Estoy aquí para ayudarte a entender cómo funcionan las
+Bot:     computadoras, desde el bit hasta la computación cuántica. ¿Por dónde
+Bot:     empezamos?
+         [R9 - intencion social o fuera de dominio: no toca el tema actual]
+         intencion=saludo p=0.86 temas=- tema_actual=None
+
+Usuario: ¿qué es el procesador?
+Bot:     La CPU, o unidad central de procesamiento, es el procesador: el componente
+Bot:     que ejecuta las instrucciones de los programas. Se le llama el cerebro de
+Bot:     la computadora porque es donde se hacen los cálculos y se toman las
+Bot:     decisiones lógicas.
+         [R6 - intencion de contenido; el tema sale del mensaje o del contexto]
+         intencion=definicion p=0.43 temas=['cpu'] tema_actual=cpu
+
+Usuario: ¿y cómo trabaja por dentro?
+Bot:     Repite un ciclo de tres pasos llamado ciclo de instrucción: buscar la
+Bot:     siguiente instrucción en la memoria, decodificarla para saber qué pide y
+Bot:     ejecutarla. Luego vuelve a empezar. Lo repite miles de millones de veces
+Bot:     por segundo.
+         [R6 - intencion de contenido; el tema sale del mensaje o del contexto]
+         intencion=funcionamiento p=0.82 temas=- tema_actual=cpu
+
+Usuario: ¿en qué se distingue de la memoria RAM?
+Bot:     Diagnosticar con esta diferencia es muy útil. Si el equipo va lento con
+Bot:     muchos programas abiertos pero el procesador está casi libre, falta RAM.
+Bot:     Si va lento en una sola tarea de cálculo intenso, el límite es el
+Bot:     procesador.
+         [R7 - comparacion entre dos temas]
+         intencion=diferencias p=0.50 temas=['ram'] tema_actual=ram
+
+Usuario: gracias, quedo clarisimo
+Bot:     Para eso estoy. ¿Te explico algo más?
+         [R9 - intencion social o fuera de dominio: no toca el tema actual]
+         intencion=agradecimiento p=0.80 temas=- tema_actual=ram
+
+==============================================================================
+Elipsis: el usuario solo dice el tema nuevo
+==============================================================================
+
+Usuario: ¿cómo trabaja por dentro el procesador?
+Bot:     Repite un ciclo de tres pasos llamado ciclo de instrucción: buscar la
+Bot:     siguiente instrucción en la memoria, decodificarla para saber qué pide y
+Bot:     ejecutarla. Luego vuelve a empezar. Lo repite miles de millones de veces
+Bot:     por segundo.
+         [R6 - intencion de contenido; el tema sale del mensaje o del contexto]
+         intencion=funcionamiento p=0.77 temas=['cpu'] tema_actual=cpu
+
+Usuario: ¿y la RAM?
+Bot:     Guarda cada bit en una celda formada por un transistor y un condensador:
+Bot:     el condensador cargado es un 1, descargado un 0. Como la carga se fuga, un
+Bot:     circuito la refresca miles de veces por segundo. Por eso al cortar la
+Bot:     corriente se pierde todo.
+         [R3 - elipsis: hereda la intencion del turno anterior]
+         intencion=diferencias p=0.42 temas=['ram'] tema_actual=ram
+
+Usuario: ¿y la tarjeta grafica?
+Bot:     Trabaja en paralelo: divide la tarea en miles de piezas iguales y las
+Bot:     reparte entre sus núcleos, que ejecutan todos la misma instrucción sobre
+Bot:     datos distintos. Ese esquema se llama SIMD, una instrucción y múltiples
+Bot:     datos.
+         [R3 - elipsis: hereda la intencion del turno anterior]
+         intencion=fuera_dominio p=0.30 temas=['gpu'] tema_actual=gpu
+
+==============================================================================
+Aclaraciones: el bot pregunta en vez de adivinar
+==============================================================================
+
+Usuario: ¿y cómo trabaja por dentro?
+Bot:     ¿Sobre qué tema, exactamente? Mis temas van de los fundamentos (hardware,
+Bot:     software, bits) a los componentes, la historia y la actualidad de la
+Bot:     computación.
+         [R6 - intencion de contenido; el tema sale del mensaje o del contexto]
+         intencion=funcionamiento p=0.82 temas=- tema_actual=None
+
+Usuario: del almacenamiento
+Bot:     Un disco duro guarda los datos magnetizando puntos diminutos en platos que
+Bot:     giran a miles de revoluciones por minuto, mientras un brazo con cabezas de
+Bot:     lectura se mueve para alcanzarlos. Ese movimiento físico es la razón de su
+Bot:     lentitud: hay que esperar a que el plato gire hasta la posición correcta.
+         [R2 - completa una aclaracion que el bot habia dejado pendiente]
+         intencion=definicion p=0.18 temas=['almacenamiento'] tema_actual=almacenamiento
+
+Usuario: ¿qué hay de la nube?
+Bot:     Para no equivocarme: ¿su definición o su estado actual?
+         [R5 - dos intenciones empatadas: pregunta cual]
+         intencion=definicion p=0.40 temas=['nube'] tema_actual=nube
+
+Usuario: la definición
+Bot:     La frase la nube es un poco engañosa: no hay nada etéreo. Son centros de
+Bot:     datos muy concretos, con miles de servidores físicos, aire acondicionado y
+Bot:     un consumo eléctrico enorme, que pertenecen a alguien y están en algún
+Bot:     país.
+         [R2 - completa una aclaracion que el bot habia dejado pendiente]
+         intencion=definicion p=0.57 temas=- tema_actual=nube
+
+==============================================================================
+Limites: reinicio, fuera de dominio y falta de contenido
+==============================================================================
+
+Usuario: ¿qué es el procesador?
+Bot:     El procesador es la pieza que de verdad calcula. Todo lo demás existe para
+Bot:     alimentarlo de datos o para guardar lo que produce: la RAM le da trabajo a
+Bot:     la mano, el disco conserva lo que no está usando y la tarjeta madre lo
+Bot:     conecta con todo.
+         [R6 - intencion de contenido; el tema sale del mensaje o del contexto]
+         intencion=definicion p=0.43 temas=['cpu'] tema_actual=cpu
+
+Usuario: olvida todo y empecemos otra vez
+Bot:     Listo, borré el contexto de nuestra conversación. ¿Sobre qué tema quieres
+Bot:     aprender?
+         [R1 - reinicio: se borro todo el contexto]
+         intencion=reiniciar p=0.84 temas=- tema_actual=None
+
+Usuario: ¿y cómo trabaja por dentro?
+Bot:     ¿Sobre qué tema, exactamente? Mis temas van de los fundamentos (hardware,
+Bot:     software, bits) a los componentes, la historia y la actualidad de la
+Bot:     computación.
+         [R6 - intencion de contenido; el tema sale del mensaje o del contexto]
+         intencion=funcionamiento p=0.82 temas=- tema_actual=None
+
+Usuario: ¿cuánto cuesta un procesador bueno?
+Bot:     No puedo ayudarte con eso. Mi tema es la computación básica: cómo funciona
+Bot:     una computadora, qué hace cada parte y de dónde viene todo. Si te interesa
+Bot:     algo de ahí, pregúntame.
+         [R9 - intencion social o fuera de dominio: no toca el tema actual]
+         intencion=fuera_dominio p=0.57 temas=['cpu'] tema_actual=None
+
+Usuario: mmm pffs nrtk
+Bot:     Eso está fuera de lo que sé. Me especializo en introducción a la
+Bot:     computación: fundamentos, componentes, historia y temas actuales como la
+Bot:     inteligencia artificial. ¿Te ayudo con algo de eso?
+         [R4 - poca confianza: no adivina]
+         intencion=fuera_dominio p=0.18 temas=- tema_actual=None
+
+Usuario: cuéntame la historia de la tarjeta grafica
+Bot:     No tengo esa información de GPU, pero sí puedo darte su definición, cómo
+Bot:     funciona o qué tipos hay. ¿Cuál prefieres?
+         [R8 - la combinacion tema+intencion no existe en la base]
+         intencion=historia p=0.34 temas=['gpu'] tema_actual=gpu
+
+Ninguna frase de esta demostracion aparece en train.csv.

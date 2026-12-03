@@ -225,9 +225,123 @@ verde.
 
 Detalle y lectura de los números: `docs/evidencia/EVIDENCIA.md`.
 
+## Fase 5 — Gestor de diálogo
+
+### Decisión 29 — El estado vive aparte del gestor
+
+**Sencillo.** El bot no recuerda nada por sí mismo: la memoria de cada
+conversación está en un objeto separado. El gestor la recibe, la lee y la
+actualiza, pero no la guarda.
+
+**Técnico.** `EstadoConversacion` es una `dataclass` y `GestorDialogo` no tiene
+estado propio. Eso permite que la API atienda a muchos usuarios a la vez con un
+solo gestor y un diccionario `sesion_id -> estado`, y que las pruebas
+construyan el estado exacto que quieren probar sin simular los turnos previos.
+
+Detalle que parece menor y no lo es: `fijar_tema` no pisa `tema_anterior`
+cuando el tema no cambia. Si lo hiciera, dos preguntas seguidas sobre la RAM
+dejarían `tema_anterior = "ram"`, y el siguiente "¿en qué se diferencian?"
+compararía la RAM consigo misma.
+
+### Decisión 30 — R7 se evalúa antes que R6
+
+**Sencillo.** `diferencias` necesita dos temas; las demás intenciones, uno. Si
+se tratara como las demás, el bot buscaría un solo tema y la comparación
+quedaría coja.
+
+**Técnico.** La tabla de la especificación numera R6 antes que R7, pero R6
+cubre "intención de contenido sin tema" y `diferencias` es una intención de
+contenido. Aplicada antes, R6 tomaría `tema_actual` como único tema y entregaría
+la comparación a R8 por combinación inexistente. En el código `diferencias`
+tiene su rama propia, evaluada primero, y R6 la excluye explícitamente.
+
+### Decisión 31 — La elipsis no puede depender solo del umbral
+
+**Sencillo.** El plan decía: si el bot no está seguro y el usuario nombró un
+tema, se hereda la pregunta anterior. Al probarlo con el modelo real resultó que
+el bot sí está seguro… y se equivoca.
+
+**Técnico.** `"¿y la RAM?"` se clasifica como `diferencias` con **0.42**, por
+encima de tau = 0.30, porque train.csv contiene varias elipsis de comparación
+que empiezan igual (`"y ¿en qué se diferencian?"`). El modelo está seguro y
+equivocado, y el umbral no lo atrapa: R3 nunca se dispararía y el escenario 3 de
+la sección 10 de la especificación fallaría.
+
+La condición de R3 se amplió: se dispara si hay poca confianza **o** si el
+mensaje es una *elipsis pura*. Un mensaje es elipsis pura cuando, al quitarle
+las stopwords, no queda nada más que las palabras del tema. `"y la RAM"` deja
+`["ram"]`: cero sobrantes, es elipsis. `"hablemos de la GPU"` deja
+`["hablemos", "gpu"]`: hay un verbo que el clasificador sí puede aprovechar, y
+no se considera elipsis.
+
+Esto es una regla escrita a mano por encima del modelo, y conviene decirlo
+claro: es una desviación de la especificación, justificada por evidencia, no un
+arreglo silencioso. La alternativa —añadir frases de elipsis a train.csv y
+reentrenar— es mejor a largo plazo, pero el dataset lo revisó el equipo y está
+cerrado.
+
+### Decisión 32 — Una aclaración que no se resuelve se descarta
+
+**Sencillo.** Si el bot pregunta algo y el usuario contesta otra cosa, el bot no
+insiste: atiende lo nuevo.
+
+**Técnico.** Mantener la pendiente produciría un bucle en el que el bot repite
+la misma pregunta y la conversación no avanza. Si R2 no puede completarla, se
+borra y el mensaje sigue por las reglas normales.
+
+### Decisión 33 — No todo mensaje con un tema contesta a la pregunta del bot
+
+**Sencillo.** El bot preguntó "¿de qué tema?" y el usuario escribió "¿cuánto
+cuesta un procesador bueno?". Menciona el procesador, pero no es una respuesta:
+es una pregunta de precios, fuera del dominio.
+
+**Técnico.** Primera versión: R2 daba por resuelta la pendiente en cuanto
+detectaba un tema. La demostración mostró que entonces el bot contestaba con el
+funcionamiento de la CPU a una pregunta de precios. `_puede_completar` acepta el
+mensaje si es una elipsis pura ("del procesador"), si el clasificador no está
+seguro (lo normal en respuestas de dos palabras) o si ve una intención de
+contenido; y lo rechaza cuando el clasificador reconoce con confianza otra cosa.
+Con eso, la pregunta de precios cae en `fuera_dominio`, que es lo correcto.
+
+### Decisión 34 — Una clave general más: `aclaracion_comparacion`
+
+La especificación describe el caso "comparación incompleta" ("¿con qué quieres
+comparar la RAM?") pero no le da clave en `generales.json`. Se añadió con tres
+variantes, igual que en la Fase 3 con `aclaracion_opciones` y `sin_comparacion`.
+Son 15 claves y 45 variantes.
+
+### Decisión 35 — Dos niveles de prueba, con dos clasificadores distintos
+
+**Sencillo.** Las reglas se prueban con un clasificador de mentira que dice
+exactamente lo que la prueba quiera; las conversaciones completas, con el modelo
+de verdad.
+
+**Técnico.** `tests/test_gestor.py` inyecta un `ClasificadorFalso`. Si usara el
+modelo real, una mejora del modelo podría romper una prueba sin que ninguna
+regla hubiera cambiado, y una regla rota podría pasar inadvertida porque el
+modelo acertó por otro camino. `tests/test_conversaciones.py` sí usa el
+`pipeline.joblib` real y recorre los seis escenarios de la sección 10, con una
+comprobación que falla si alguna frase de la prueba está en train.csv. Esa
+comprobación ya obligó a cambiar cuatro frases.
+
+### Limitaciones conocidas al terminar la Fase 5
+
+Salieron de probar el bot real, no de suponer. Están en el reporte porque un
+trabajo que solo enseña lo que sale bien no es una evaluación.
+
+| Mensaje | Qué hace | Por qué |
+|---|---|---|
+| "hablemos de la GPU" | `reiniciar` (0.38) | train.csv tiene "cambiemos de tema" como reinicio; comparten la forma "hablemos/cambiemos de X" |
+| "¿qué sabes del ENIAC?" | `capacidades` (0.71) | "qué sabes" es casi literalmente cómo se pregunta por las capacidades del bot |
+| "¿qué es exactamente el procesador?" | poca confianza (0.23) | "exactamente" no aparece en train.csv y los n-gramas de caracteres lo acercan a otras clases |
+
+Las tres son fallos del clasificador, no del gestor, y las tres se arreglarían
+con más frases de entrenamiento. En las tres, el bot responde algo razonable:
+reinicia, se describe o pide aclaración. Ninguna inventa información.
+
 ### Siguiente paso
 
-Fase 5: `src/dialogo/`. El clasificador ya entrega intención, probabilidades y
-las banderas de baja confianza y ambigüedad; el detector de temas y la base de
-conocimiento están desde la Fase 3. Falta `EstadoConversacion` y las nueve
-reglas R1–R9 que deciden, con esas tres piezas, qué responder.
+Fase 6: `api/main.py`, `frontend/` y `cli.py`. El núcleo está completo y
+probado; faltan los tres adaptadores que lo exponen. Ninguno añade lógica: la
+API guarda un `EstadoConversacion` por sesión en memoria, la consola mantiene
+uno solo y el frontend habla con la API por HTTP.

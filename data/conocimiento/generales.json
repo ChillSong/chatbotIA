@@ -68,5 +68,10 @@
     "La diferencia es de tamaño y de método. Un LLM tiene miles de millones de parámetros, se entrenó con cantidades masivas de texto y genera palabra por palabra. Yo tengo un clasificador lineal entrenado con 400 frases que elige una de 16 categorías y luego saca una respuesta ya escrita de un archivo.",
     "Un LLM puede hablar de cualquier cosa y a veces se equivoca sin avisar. Yo solo puedo hablar de los temas de mi base de conocimiento, y si algo no lo tengo, lo digo. Es menos impresionante y más predecible.",
     "Un LLM se entrena con muchísima energía y datos; yo me entreno en segundos en una laptop. Son dos tecnologías distintas que resuelven problemas distintos: la mía sirve cuando el dominio es cerrado y hace falta control sobre lo que se responde."
+  ],
+  "aclaracion_comparacion": [
+    "¿Con qué quieres comparar {tema}? Dime el otro tema y te explico en qué se parecen y en qué no.",
+    "Para comparar necesito dos temas y por ahora solo tengo {tema}. ¿Contra cuál lo comparo?",
+    "Puedo comparar {tema} con otro tema, pero dime con cuál: ¿tienes alguno en mente?"
   ]
 }

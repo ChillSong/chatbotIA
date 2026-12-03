@@ -185,6 +185,16 @@ def main() -> None:
             )
         )
 
+    dialogo = DIR_EVIDENCIA / "dialogo_ejemplos.txt"
+    if dialogo.exists():
+        generados.append(
+            captura_de_texto(
+                dialogo.read_text(encoding="utf-8"),
+                DIR_EVIDENCIA / "captura_dialogo.png",
+                "python scripts/demo_dialogo.py",
+            )
+        )
+
     generados.append(
         captura_de_texto(
             resumen_metadata(metadata),

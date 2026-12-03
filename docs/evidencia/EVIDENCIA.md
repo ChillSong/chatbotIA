@@ -12,6 +12,8 @@ con qué decisiones. Sirve para el reporte y para la presentación.
 | `clasificacion_ejemplos.txt` | Salida de `python scripts/demo_clasificador.py` |
 | `captura_clasificacion.png` | La misma salida, como imagen |
 | `captura_metadata.png` | `modelos/metadata.json` como imagen, sin la curva del umbral |
+| `dialogo_ejemplos.txt` | Salida de `python scripts/demo_dialogo.py` (Fase 5) |
+| `captura_dialogo.png` | Cuatro conversaciones completas con la regla de cada turno |
 | `../figuras/comparacion_modelos.png` | Barras: F1 macro y accuracy de los dos modelos |
 | `../figuras/curva_umbral.png` | F1 macro en función del umbral de confianza tau |
 
@@ -24,6 +26,7 @@ cualquier computadora y no dependen del tamaño de la ventana de nadie.
 ```bash
 python -m src.modelo.entrenar | tee docs/evidencia/entrenamiento.txt
 python scripts/demo_clasificador.py > docs/evidencia/clasificacion_ejemplos.txt
+python scripts/demo_dialogo.py > docs/evidencia/dialogo_ejemplos.txt
 python scripts/evidencia_entrenamiento.py
 ```
 
@@ -85,3 +88,33 @@ validación cruzada. La evaluación de verdad ocurre una sola vez, en la Fase 7,
 sobre `data/test.csv`, que escribe a mano un integrante del equipo que no ha
 visto `train.csv`. Ninguna decisión de esta fase —modelo, hiperparámetros,
 umbral— se tomó mirando test.
+
+## Evidencia del gestor de diálogo (Fase 5)
+
+`captura_dialogo.png` recoge cuatro conversaciones completas y, debajo de cada
+respuesta, la regla que la produjo y por qué. Entre las cuatro se disparan las
+**nueve** reglas:
+
+| Regla | Veces | Turno donde se ve |
+|---|---|---|
+| R1 | 1 | "olvida todo y empecemos otra vez" |
+| R2 | 2 | "del almacenamiento", "la definición" |
+| R3 | 2 | "¿y la RAM?", "¿y la tarjeta grafica?" |
+| R4 | 1 | "mmm pffs nrtk" |
+| R5 | 1 | "¿qué hay de la nube?" → "¿su definición o su estado actual?" |
+| R6 | 6 | la mayoría de las preguntas normales |
+| R7 | 1 | "¿en qué se distingue de la memoria RAM?" |
+| R8 | 1 | "cuéntame la historia de la tarjeta grafica" |
+| R9 | 3 | saludo, agradecimiento, fuera de dominio |
+
+Los dos turnos más útiles para la presentación:
+
+- **Elipsis.** "¿cómo trabaja por dentro el procesador?" y luego "¿y la RAM?":
+  el bot explica el funcionamiento de la RAM. El usuario no repitió la pregunta;
+  el contexto la completó.
+- **No inventar.** "cuéntame la historia de la tarjeta grafica": la base no
+  tiene esa combinación, así que el bot lo dice y ofrece lo que sí tiene. Un
+  modelo generativo habría inventado una historia plausible.
+
+Ninguna frase de la demostración está en `train.csv`; el script lo verifica
+antes de imprimir.

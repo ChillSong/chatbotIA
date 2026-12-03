@@ -143,7 +143,7 @@ logica.
 | 2 | `train.csv` (400 frases), script de revision, `DATASET.md` | Terminada |
 | 3 | Base de conocimiento JSON (411 respuestas) | Terminada |
 | 4 | Entrenamiento del clasificador (`pipeline.joblib`) | Terminada |
-| 5 | Gestor de dialogo | Pendiente |
+| 5 | Gestor de dialogo (9 reglas de contexto) | Terminada |
 | 6 | API, frontend y consola | Pendiente |
 | 7 | Notebook y evaluacion final | Pendiente |
 | 8 | Documentacion final | Pendiente |
@@ -177,3 +177,28 @@ python scripts/evidencia_entrenamiento.py          # figuras y capturas del repo
 
 Evidencia del entrenamiento, con los numeros explicados:
 `docs/evidencia/EVIDENCIA.md`.
+
+## El gestor de dialogo
+
+`src/dialogo/` decide que responde el bot aplicando nueve reglas en orden. La
+primera que coincide gana, y la respuesta siempre trae la regla que la produjo,
+asi que cada contestacion del bot se puede explicar.
+
+| Regla | Cuando | Que hace |
+|---|---|---|
+| R1 | el usuario reinicia | borra todo el contexto |
+| R2 | habia una aclaracion pendiente y el mensaje la contesta | completa lo que faltaba |
+| R3 | el mensaje es solo un tema ("y la RAM?") | hereda la intencion del turno anterior |
+| R4 | poca confianza | sin tema: fuera de dominio; con tema: pregunta que quiere saber |
+| R5 | dos intenciones empatadas | pregunta cual de las dos |
+| R6 | intencion de contenido | usa el tema del mensaje o el del contexto |
+| R7 | diferencias | compara dos temas; si falta uno, lo pide |
+| R8 | la combinacion tema+intencion no existe | lo dice y ofrece lo que si tiene |
+| R9 | saludo, despedida, gracias, capacidades, sobre el bot | responde sin cambiar de tema |
+
+El bot **nunca inventa**: todas las respuestas salen de los JSON de
+`data/conocimiento/`. Si no tiene algo, lo dice.
+
+```bash
+python scripts/demo_dialogo.py      # cuatro conversaciones con la regla de cada turno
+```
