@@ -15,6 +15,10 @@ joblib==1.6.0
 # --- Manejo de datos y graficas ---
 pandas==3.1.2
 matplotlib==3.11.2
+# openpyxl: lo usa scripts/exportar_excel.py para generar data/train.xlsx,
+# el Excel con el que el equipo revisa las frases. El entrenamiento no lo
+# necesita: la fuente de verdad siempre es data/train.csv.
+openpyxl==3.1.5
 
 # --- API ---
 fastapi==0.165.0

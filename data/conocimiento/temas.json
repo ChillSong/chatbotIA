@@ -1,0 +1,112 @@
+{
+  "computadora": {
+    "nombre": "computadora",
+    "bloque": "fundamentos",
+    "sinonimos": ["computadora", "computador", "ordenador", "pc", "maquina", "equipo de computo", "computadoras"]
+  },
+  "hardware": {
+    "nombre": "hardware",
+    "bloque": "fundamentos",
+    "sinonimos": ["hardware", "parte fisica", "componentes fisicos", "lo fisico"]
+  },
+  "software": {
+    "nombre": "software",
+    "bloque": "fundamentos",
+    "sinonimos": ["software", "programas", "programa", "aplicaciones", "aplicacion", "apps", "parte logica"]
+  },
+  "sistema_operativo": {
+    "nombre": "sistema operativo",
+    "bloque": "fundamentos",
+    "sinonimos": ["sistema operativo", "sistemas operativos", "so", "windows", "linux", "macos", "android", "ubuntu"]
+  },
+  "bit_byte": {
+    "nombre": "bit y byte",
+    "bloque": "fundamentos",
+    "sinonimos": ["bit", "bits", "byte", "bytes", "sistema binario", "binario", "codigo binario", "kilobyte", "megabyte", "gigabyte"]
+  },
+  "cpu": {
+    "nombre": "CPU",
+    "bloque": "componentes",
+    "sinonimos": ["cpu", "procesador", "procesadores", "micro", "microprocesador", "unidad central de procesamiento"]
+  },
+  "ram": {
+    "nombre": "memoria RAM",
+    "bloque": "componentes",
+    "sinonimos": ["ram", "memoria ram", "memoria", "memoria principal", "memoria de acceso aleatorio", "memoria volatil"]
+  },
+  "almacenamiento": {
+    "nombre": "almacenamiento",
+    "bloque": "componentes",
+    "sinonimos": ["almacenamiento", "disco duro", "disco", "discos", "hdd", "ssd", "memoria secundaria", "unidad de estado solido"]
+  },
+  "tarjeta_madre": {
+    "nombre": "tarjeta madre",
+    "bloque": "componentes",
+    "sinonimos": ["tarjeta madre", "placa madre", "motherboard", "board", "placa base"]
+  },
+  "gpu": {
+    "nombre": "GPU",
+    "bloque": "componentes",
+    "sinonimos": ["gpu", "tarjeta grafica", "tarjetas graficas", "tarjeta de video", "grafica", "procesador grafico", "graficos"]
+  },
+  "perifericos": {
+    "nombre": "periféricos",
+    "bloque": "componentes",
+    "sinonimos": ["perifericos", "periferico", "teclado", "mouse", "raton", "impresora", "monitor", "pantalla", "dispositivos de entrada", "dispositivos de salida", "bocinas", "escaner"]
+  },
+  "precursores": {
+    "nombre": "precursores de la computación",
+    "bloque": "historia",
+    "sinonimos": ["precursores", "precursor", "abaco", "pascalina", "babbage", "charles babbage", "ada lovelace", "lovelace", "maquina analitica", "maquina diferencial", "telar de jacquard"]
+  },
+  "alan_turing": {
+    "nombre": "Alan Turing",
+    "bloque": "historia",
+    "sinonimos": ["turing", "alan turing", "maquina de turing", "prueba de turing", "test de turing", "bombe", "enigma"]
+  },
+  "eniac": {
+    "nombre": "ENIAC",
+    "bloque": "historia",
+    "sinonimos": ["eniac", "eckert", "mauchly", "primera computadora electronica"]
+  },
+  "generaciones": {
+    "nombre": "generaciones de computadoras",
+    "bloque": "historia",
+    "sinonimos": ["generaciones", "generacion de computadoras", "generacion", "bulbos", "valvulas", "tubos de vacio", "transistores", "transistor", "circuitos integrados", "microchip"]
+  },
+  "pc": {
+    "nombre": "computadora personal",
+    "bloque": "historia",
+    "sinonimos": ["computadora personal", "pc de escritorio", "altair", "apple ii", "ibm pc", "microcomputadora", "computadoras personales"]
+  },
+  "internet_origen": {
+    "nombre": "origen de internet",
+    "bloque": "historia",
+    "sinonimos": ["internet", "arpanet", "origen de internet", "www", "web", "red de redes", "world wide web"]
+  },
+  "inteligencia_artificial": {
+    "nombre": "inteligencia artificial",
+    "bloque": "actualidad",
+    "sinonimos": ["ia", "inteligencia artificial", "ai"]
+  },
+  "aprendizaje_automatico": {
+    "nombre": "aprendizaje automático",
+    "bloque": "actualidad",
+    "sinonimos": ["aprendizaje automatico", "machine learning", "ml", "aprendizaje de maquina", "redes neuronales", "red neuronal", "aprendizaje profundo", "deep learning"]
+  },
+  "ia_generativa": {
+    "nombre": "IA generativa y modelos de lenguaje",
+    "bloque": "actualidad",
+    "sinonimos": ["ia generativa", "llm", "llms", "modelo de lenguaje", "modelos de lenguaje", "chatgpt", "gemini", "claude", "gpt", "ia que genera"]
+  },
+  "nube": {
+    "nombre": "computación en la nube",
+    "bloque": "actualidad",
+    "sinonimos": ["nube", "cloud", "computacion en la nube", "servicios en la nube", "servidores remotos", "la nube"]
+  },
+  "computacion_cuantica": {
+    "nombre": "computación cuántica",
+    "bloque": "actualidad",
+    "sinonimos": ["cuantica", "computacion cuantica", "computadora cuantica", "computadoras cuanticas", "qubit", "qubits", "superposicion"]
+  }
+}

@@ -95,13 +95,19 @@ python -m http.server 5500 -d frontend   # http://127.0.0.1:5500
 
 | Comando | Para que sirve |
 |---|---|
-| `python scripts/revisar_dataset.py` | Revisa el dataset: duplicados, casi-duplicados y distribucion por clase |
+| `python scripts/revisar_dataset.py` | Revisa el dataset: formato, etiquetas, duplicados, casi-duplicados, distribucion por clase y variedad de temas |
+| `python scripts/exportar_excel.py` | Genera `data/train.xlsx` para revisar las frases en Excel |
+| `python scripts/exportar_excel.py --importar` | Devuelve al CSV los cambios hechos en el Excel |
 | `python -m src.modelo.entrenar` | Entrena y compara los dos modelos, elige el mejor y guarda `pipeline.joblib` y `metadata.json` |
 | `python -m src.modelo.evaluar` | Evaluacion final sobre `test.csv`. **Se ejecuta una sola vez**, al terminar el proyecto |
 | `pytest -q` | Ejecuta las pruebas automaticas |
 | `jupyter notebook notebooks/experimentacion.ipynb` | Abre el notebook de experimentacion |
 
 ## Regla importante sobre los datos
+
+**Al 2 de diciembre de 2026 `data/test.csv` todavia no existe.** Es lo unico
+que bloquea la evaluacion final. Las instrucciones para escribirlo estan en
+`docs/instrucciones_test.md`: son 80-96 frases, 1 o 2 horas.
 
 `data/test.csv` lo escribe a mano un integrante que **no vio** `data/train.csv`,
 y solo lo leen `src/modelo/evaluar.py` y la ultima celda del notebook. Ninguna
@@ -133,9 +139,9 @@ logica.
 | Fase | Contenido | Estado |
 |---|---|---|
 | 0 | Estructura, entorno, `requirements.txt`, `config.py` | Terminada |
-| 1 | Diseno conversacional (`docs/diseno_conversacional.md`) | Pendiente |
-| 2 | `train.csv`, script de revision, `DATASET.md` | Pendiente |
-| 3 | Base de conocimiento JSON | Pendiente |
+| 1 | Diseno conversacional (`docs/diseno_conversacional.md`) | Terminada |
+| 2 | `train.csv` (400 frases), script de revision, `DATASET.md` | Terminada |
+| 3 | Base de conocimiento JSON (`temas.json` hecho; faltan respuestas) | En curso |
 | 4 | Preprocesamiento y entrenamiento | Pendiente |
 | 5 | Gestor de dialogo | Pendiente |
 | 6 | API, frontend y consola | Pendiente |

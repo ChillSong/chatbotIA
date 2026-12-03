@@ -1,0 +1,401 @@
+texto,intencion
+"hola",saludo
+"qué gusto saludarte",saludo
+"buenos días",saludo
+"buenas tardes",saludo
+"buenas noches",saludo
+"qué onda",saludo
+"hey",saludo
+"holaa",saludo
+"hola, ¿qué tal?",saludo
+"buen día",saludo
+"saludos",saludo
+"ola",saludo
+"hola CompuGuía",saludo
+"hey, hola",saludo
+"buenas",saludo
+"holi",saludo
+"hola, buenas tardes",saludo
+"qué hubo",saludo
+"hola, ¿hay alguien?",saludo
+"quiúbole",saludo
+"hola, ¿me ayudas?",saludo
+"buenas tardes, necesito ayuda",saludo
+"hola, soy nuevo aquí",saludo
+"hola de nuevo",saludo
+"hola hola",saludo
+"adiós",despedida
+"nos vemos",despedida
+"ya me voy",despedida
+"hasta luego",despedida
+"bye",despedida
+"chao",despedida
+"hasta pronto",despedida
+"me retiro",despedida
+"nos vemos luego",despedida
+"gracias, adiós",despedida
+"adiós CompuGuía",despedida
+"hasta la próxima",despedida
+"nos vemos después",despedida
+"ya terminé",despedida
+"me tengo que ir",despedida
+"bye bye",despedida
+"ahí nos vemos",despedida
+"hasta mañana",despedida
+"salu2",despedida
+"me despido",despedida
+"ya estuvo, me voy",despedida
+"listo, me voy",despedida
+"eso es todo, adiós",despedida
+"adiós, que estés bien",despedida
+"ya no tengo más preguntas, adiós",despedida
+"gracias",agradecimiento
+"muchas gracias",agradecimiento
+"mil gracias",agradecimiento
+"te agradezco",agradecimiento
+"muy útil, gracias",agradecimiento
+"me sirvió mucho",agradecimiento
+"excelente, gracias",agradecimiento
+"gracias por la información",agradecimiento
+"ok gracias",agradecimiento
+"graciass",agradecimiento
+"ah, ya entendí, gracias",agradecimiento
+"perfecto, gracias",agradecimiento
+"buena explicación",agradecimiento
+"qué buena explicación, gracias",agradecimiento
+"me quedó claro, gracias",agradecimiento
+"gracias por explicarme",agradecimiento
+"súper claro, gracias",agradecimiento
+"te lo agradezco mucho",agradecimiento
+"ya entendí, gracias",agradecimiento
+"mil gracias por tu ayuda",agradecimiento
+"gracias, eso era lo que buscaba",agradecimiento
+"muy amable, gracias",agradecimiento
+"grax",agradecimiento
+"gracias, me ayudaste mucho",agradecimiento
+"buenísimo, gracias",agradecimiento
+"¿qué es la memoria RAM?",definicion
+"¿qué es el hardware?",definicion
+"¿quién fue Alan Turing?",definicion
+"¿qué es un sistema operativo?",definicion
+"defíneme el software",definicion
+"¿qué significa byte?",definicion
+"¿qué es la CPU?",definicion
+"¿a qué se refiere el machine learning?",definicion
+"¿qué es la computación en la nube?",definicion
+"explícame qué es una GPU",definicion
+"¿qué fue el ENIAC?",definicion
+"¿qué es la inteligencia artificial?",definicion
+"¿qué es la tarjeta madre?",definicion
+"¿qué son los periféricos?",definicion
+"¿qué es un disco duro?",definicion
+"¿qué es la computación cuántica?",definicion
+"¿qué es un LLM?",definicion
+"¿qué es internet?",definicion
+"¿qué es una computadora?",definicion
+"¿quiénes fueron los precursores de la computación?",definicion
+"dime qué es la IA generativa",definicion
+"¿en qué consiste el aprendizaje automático?",definicion
+"¿cuál es la definición de bit?",definicion
+"¿qué viene siendo el almacenamiento?",definicion
+"y eso, ¿qué es?",definicion
+"¿cómo funciona un procesador?",funcionamiento
+"¿cómo trabaja la memoria RAM?",funcionamiento
+"¿cómo funciona un sistema operativo?",funcionamiento
+"¿de qué manera procesa los datos la CPU?",funcionamiento
+"¿cómo funciona internet?",funcionamiento
+"¿cómo le hace la inteligencia artificial para aprender?",funcionamiento
+"¿cómo funciona la computación cuántica?",funcionamiento
+"¿cómo opera un disco duro?",funcionamiento
+"¿cómo funciona la GPU?",funcionamiento
+"¿cómo se guarda la información en binario?",funcionamiento
+"¿cómo funciona el software?",funcionamiento
+"¿cómo hacía sus cálculos el ENIAC?",funcionamiento
+"¿cómo funciona la nube?",funcionamiento
+"¿cómo trabaja un modelo de lenguaje?",funcionamiento
+"¿cómo funciona la tarjeta madre?",funcionamiento
+"¿cómo se comunican los periféricos con la computadora?",funcionamiento
+"¿cómo funciona un SSD?",funcionamiento
+"¿cómo aprende una red neuronal?",funcionamiento
+"¿cómo funciona?",funcionamiento
+"y ¿cómo funciona eso?",funcionamiento
+"¿cómo trabaja por dentro?",funcionamiento
+"¿cuál es su funcionamiento?",funcionamiento
+"¿cómo está hecho el hardware por dentro?",funcionamiento
+"¿qué proceso sigue para ejecutar un programa?",funcionamiento
+"komo funciona la ram",funcionamiento
+"¿qué tipos de software hay?",tipos
+"¿cuáles son las generaciones de computadoras?",tipos
+"¿qué clases de memoria existen?",tipos
+"¿en cuántas partes se divide el hardware?",tipos
+"¿qué tipos de almacenamiento hay?",tipos
+"¿cuáles son los tipos de periféricos?",tipos
+"¿qué tipos de sistemas operativos existen?",tipos
+"¿qué categorías de inteligencia artificial hay?",tipos
+"¿cuáles son los tipos de aprendizaje automático?",tipos
+"¿qué tipos de computadoras existen?",tipos
+"¿cuáles son los componentes de una computadora?",tipos
+"¿qué tipos de procesadores hay?",tipos
+"¿cuáles son los tipos de nube?",tipos
+"¿en qué se clasifica el software?",tipos
+"¿qué variedades de tarjeta gráfica existen?",tipos
+"¿cuántos tipos hay?",tipos
+"¿qué tipos existen?",tipos
+"¿cuáles son sus clases?",tipos
+"¿en cuántas categorías se divide?",tipos
+"¿cuáles son las unidades de medida de los bytes?",tipos
+"¿cuáles son las partes de la tarjeta madre?",tipos
+"¿qué clases de redes neuronales hay?",tipos
+"¿qué tipos de modelos de lenguaje existen?",tipos
+"¿qué tipos de computadoras cuánticas hay?",tipos
+"clasifícame los periféricos",tipos
+"dame ejemplos de periféricos",ejemplos
+"¿por ejemplo?",ejemplos
+"¿como cuáles?",ejemplos
+"menciona algunos ejemplos de software",ejemplos
+"nómbrame tres sistemas operativos",ejemplos
+"dame ejemplos de dispositivos de entrada",ejemplos
+"¿cuáles, por ejemplo?",ejemplos
+"dame un ejemplo de hardware",ejemplos
+"ejemplos de aplicaciones de la inteligencia artificial",ejemplos
+"menciona ejemplos de modelos de lenguaje",ejemplos
+"dame ejemplos de servicios en la nube",ejemplos
+"¿qué ejemplos hay de programas?",ejemplos
+"nómbrame algunas computadoras de la primera generación",ejemplos
+"dame ejemplos de tarjetas gráficas",ejemplos
+"ejemplos de dispositivos de almacenamiento",ejemplos
+"dame algunos ejemplos",ejemplos
+"ponme un ejemplo",ejemplos
+"dame ejemplos concretos de uso del machine learning",ejemplos
+"menciona ejemplos de sistemas operativos móviles",ejemplos
+"alguno ejemplos mas",ejemplos
+"¿qué ejemplos me puedes dar de periféricos de salida?",ejemplos
+"dame 3 ejemplos de procesadores",ejemplos
+"ejemplos porfa",ejemplos
+"¿algún ejemplo de computadora cuántica?",ejemplos
+"dime ejemplos de precursores de la computación",ejemplos
+"¿cuál es la diferencia entre la RAM y el disco duro?",diferencias
+"¿en qué se diferencian el hardware y el software?",diferencias
+"¿qué es mejor, HDD o SSD?",diferencias
+"¿en qué se distinguen?",diferencias
+"no entiendo cuál es la diferencia",diferencias
+"¿el hardware y el software son lo mismo?",diferencias
+"diferencia entre CPU y GPU",diferencias
+"¿en qué se diferencia la inteligencia artificial del aprendizaje automático?",diferencias
+"¿cuál es la diferencia entre bit y byte?",diferencias
+"compara la RAM con el almacenamiento",diferencias
+"¿en qué se diferencia la IA generativa de la inteligencia artificial?",diferencias
+"¿qué diferencia hay entre una computadora normal y una cuántica?",diferencias
+"¿cuál es la diferencia entre los bulbos y los transistores?",diferencias
+"¿cuál es la diferencia entre la nube y un disco duro?",diferencias
+"¿en qué se diferencia de la CPU?",diferencias
+"y ¿en qué se diferencian?",diferencias
+"¿cuál es la diferencia?",diferencias
+"¿son lo mismo?",diferencias
+"¿qué diferencia hay?",diferencias
+"compáralos",diferencias
+"diferencia entre sistema operativo y software",diferencias
+"¿en qué se distingue un periférico de entrada de uno de salida?",diferencias
+"¿cuál es mejor, la RAM o el SSD?",diferencias
+"diferencias entre internet y la web",diferencias
+"en ke se diferencian",diferencias
+"¿cuándo se inventó la computadora?",historia
+"¿quién creó la primera computadora?",historia
+"¿cómo nació internet?",historia
+"¿en qué año salió el ENIAC?",historia
+"¿cuál es el origen de la computación?",historia
+"¿quién inventó el mouse?",historia
+"¿cuándo apareció la primera computadora personal?",historia
+"¿quién desarrolló el primer sistema operativo?",historia
+"¿cuál es la historia de la inteligencia artificial?",historia
+"¿cuándo se inventó el transistor?",historia
+"¿quién construyó la máquina analítica?",historia
+"¿en qué año se creó ARPANET?",historia
+"¿cuándo surgió el aprendizaje automático?",historia
+"¿cuál es el origen del sistema binario?",historia
+"¿quién inventó la tarjeta gráfica?",historia
+"¿cuándo se empezó a usar el disco duro?",historia
+"y ¿quién lo inventó?",historia
+"¿cuándo se creó?",historia
+"¿cuál es su origen?",historia
+"¿quién fue el primero en hacerlo?",historia
+"¿cuándo apareció?",historia
+"¿cómo surgió todo esto?",historia
+"¿en qué época se usó eso?",historia
+"¿quién estuvo detrás de ese invento?",historia
+"kuando se invento la ram",historia
+"¿para qué sirve la GPU?",utilidad
+"¿por qué es importante el sistema operativo?",utilidad
+"¿de qué me sirve saber binario?",utilidad
+"¿qué ventajas tiene la computación en la nube?",utilidad
+"¿para qué se usa la memoria RAM?",utilidad
+"¿por qué es importante la inteligencia artificial?",utilidad
+"¿para qué sirve la tarjeta madre?",utilidad
+"¿de qué sirve el disco duro?",utilidad
+"¿qué beneficios tiene el aprendizaje automático?",utilidad
+"¿por qué importa la velocidad del procesador?",utilidad
+"¿para qué sirven los periféricos?",utilidad
+"¿cuál es la utilidad de la computación cuántica?",utilidad
+"¿por qué es útil un modelo de lenguaje?",utilidad
+"¿para qué sirve internet?",utilidad
+"¿qué utilidad tiene el software?",utilidad
+"¿por qué importa?",utilidad
+"¿para qué sirve?",utilidad
+"¿de qué sirve eso?",utilidad
+"y ¿para qué lo usan?",utilidad
+"¿qué ventajas tiene?",utilidad
+"¿cuál es su importancia?",utilidad
+"¿por qué debería aprender esto?",utilidad
+"¿para qué me serviría conocer el hardware?",utilidad
+"¿qué tan útil es la IA generativa?",utilidad
+"pa que sirve",utilidad
+"cuéntame algo curioso",dato_curioso
+"¿un dato interesante del ENIAC?",dato_curioso
+"dime algo que no sepa",dato_curioso
+"algo sorprendente de la computación",dato_curioso
+"dame un dato curioso de Alan Turing",dato_curioso
+"¿cuál es el dato más curioso de la RAM?",dato_curioso
+"algo interesante sobre internet",dato_curioso
+"cuéntame una curiosidad del sistema binario",dato_curioso
+"dato curioso de la inteligencia artificial",dato_curioso
+"dime algo raro sobre las primeras computadoras",dato_curioso
+"algo chido que sepas de las tarjetas gráficas",dato_curioso
+"¿una anécdota de Turing?",dato_curioso
+"cuéntame algo curioso del disco duro",dato_curioso
+"dame una curiosidad de la computación cuántica",dato_curioso
+"¿qué dato interesante tienes?",dato_curioso
+"sorpréndeme",dato_curioso
+"algo curioso",dato_curioso
+"dime una curiosidad",dato_curioso
+"algo interesante",dato_curioso
+"cuéntame un dato random de los periféricos",dato_curioso
+"¿hay algo curioso de eso?",dato_curioso
+"dame un dato loco sobre la IA generativa",dato_curioso
+"algo que poca gente sepa del software",dato_curioso
+"curiosidades de la tarjeta madre",dato_curioso
+"dato curioso porfavor",dato_curioso
+"¿qué hay de nuevo en inteligencia artificial?",actualidad
+"¿cuál es el futuro de la computación cuántica?",actualidad
+"¿cómo va la IA generativa ahora?",actualidad
+"¿qué tan avanzado está el machine learning?",actualidad
+"¿qué se espera en los próximos años para la computación?",actualidad
+"¿cómo está la computación en la nube actualmente?",actualidad
+"¿qué novedades hay en procesadores?",actualidad
+"¿hacia dónde va la inteligencia artificial?",actualidad
+"¿qué está pasando hoy con los modelos de lenguaje?",actualidad
+"¿cuál es el estado actual de las tarjetas gráficas?",actualidad
+"¿qué tendencias hay en almacenamiento?",actualidad
+"¿qué sigue después de esto?",actualidad
+"¿cómo está eso ahora?",actualidad
+"¿qué hay de nuevo?",actualidad
+"¿cuál es la tendencia actual?",actualidad
+"¿qué se viene?",actualidad
+"¿qué tan actual es eso?",actualidad
+"¿qué está de moda en computación?",actualidad
+"¿cómo se usa hoy en día la inteligencia artificial?",actualidad
+"¿qué avances recientes hay en computación cuántica?",actualidad
+"¿qué pasa actualmente con internet?",actualidad
+"¿cuál es el panorama actual del software?",actualidad
+"¿qué esperan los expertos para los próximos años?",actualidad
+"¿qué tan rápido avanza la tecnología ahora?",actualidad
+"komo va eso hoy",actualidad
+"¿qué sabes?",capacidades
+"¿en qué me ayudas?",capacidades
+"ayuda",capacidades
+"¿de qué temas puedes hablar?",capacidades
+"¿qué puedo preguntarte?",capacidades
+"¿cuáles son tus temas?",capacidades
+"¿qué puedes hacer?",capacidades
+"¿qué temas cubres?",capacidades
+"¿qué me puedes explicar?",capacidades
+"¿sobre qué puedo preguntar?",capacidades
+"¿qué información tienes?",capacidades
+"¿en qué me puedes apoyar?",capacidades
+"dime qué sabes hacer",capacidades
+"¿qué tipo de preguntas respondes?",capacidades
+"¿cuáles son tus funciones?",capacidades
+"help",capacidades
+"¿qué más sabes?",capacidades
+"¿qué otras cosas sabes?",capacidades
+"menú",capacidades
+"opciones",capacidades
+"¿de qué puedes hablarme?",capacidades
+"¿hasta dónde llega tu conocimiento?",capacidades
+"¿qué temas manejas?",capacidades
+"¿puedes ayudarme con mi tarea de computación?",capacidades
+"¿qué cosas puedo preguntarte?",capacidades
+"¿eres una IA?",sobre_el_bot
+"¿tú cómo funcionas?",sobre_el_bot
+"¿eres ChatGPT?",sobre_el_bot
+"¿quién te hizo?",sobre_el_bot
+"¿eres un robot?",sobre_el_bot
+"¿qué modelo usas?",sobre_el_bot
+"¿eres humano?",sobre_el_bot
+"¿eres un bot?",sobre_el_bot
+"¿quién te programó?",sobre_el_bot
+"¿cómo te hicieron?",sobre_el_bot
+"¿eres un LLM?",sobre_el_bot
+"¿usas inteligencia artificial?",sobre_el_bot
+"¿estás conectado a internet?",sobre_el_bot
+"¿eres GPT?",sobre_el_bot
+"¿eres como Claude?",sobre_el_bot
+"¿qué tecnología usas?",sobre_el_bot
+"¿cómo fuiste entrenado?",sobre_el_bot
+"¿eres real?",sobre_el_bot
+"¿tienes sentimientos?",sobre_el_bot
+"¿con qué te hicieron?",sobre_el_bot
+"¿qué eres exactamente?",sobre_el_bot
+"¿eres una persona?",sobre_el_bot
+"¿de dónde sacas tus respuestas?",sobre_el_bot
+"¿eres una red neuronal?",sobre_el_bot
+"¿cuál es tu nombre?",sobre_el_bot
+"empecemos de nuevo",reiniciar
+"olvida lo anterior",reiniciar
+"reinicia",reiniciar
+"borra todo",reiniciar
+"cambiemos de tema",reiniciar
+"desde cero",reiniciar
+"reiniciar",reiniciar
+"empecemos otra vez",reiniciar
+"olvida todo",reiniciar
+"limpia el contexto",reiniciar
+"quiero empezar de nuevo",reiniciar
+"resetea",reiniciar
+"nueva conversación",reiniciar
+"olvídate de lo que hablamos",reiniciar
+"comencemos de nuevo",reiniciar
+"ya no quiero hablar de eso, empecemos otra vez",reiniciar
+"borra lo que dijimos",reiniciar
+"hagamos como si no hubiéramos hablado",reiniciar
+"reinicia la conversación",reiniciar
+"quiero cambiar de tema por completo",reiniciar
+"olvida el tema anterior",reiniciar
+"empezar de cero",reiniciar
+"resetear todo",reiniciar
+"ya mejor empecemos de nuevo",reiniciar
+"reinicia porfavor",reiniciar
+"¿quién ganó el partido?",fuera_dominio
+"receta de pozole",fuera_dominio
+"mi laptop no prende",fuera_dominio
+"¿cómo hago un ciclo for en Python?",fuera_dominio
+"¿qué laptop me recomiendas?",fuera_dominio
+"¿cuánto cuesta un procesador?",fuera_dominio
+"¿qué clima va a hacer mañana?",fuera_dominio
+"se me borró un archivo, ¿cómo lo recupero?",fuera_dominio
+"¿cuál es la capital de Francia?",fuera_dominio
+"cuéntame un chiste",fuera_dominio
+"¿qué hora es?",fuera_dominio
+"¿cómo se dice hola en japonés?",fuera_dominio
+"mi computadora está muy lenta, ¿qué hago?",fuera_dominio
+"¿dónde compro una tarjeta gráfica barata?",fuera_dominio
+"¿qué películas hay en el cine?",fuera_dominio
+"¿cuál es el mejor equipo de futbol?",fuera_dominio
+"¿cómo curar la gripe?",fuera_dominio
+"¿qué precio tiene una RAM de 16 GB?",fuera_dominio
+"dame el código para ordenar una lista",fuera_dominio
+"¿quién va a ganar las elecciones?",fuera_dominio
+"¿cómo instalo Windows en mi PC?",fuera_dominio
+"¿me puedes hacer mi tarea de matemáticas?",fuera_dominio
+"¿qué significa soñar con agua?",fuera_dominio
+"hazme un poema",fuera_dominio
+"mi teclado no escribe la letra a",fuera_dominio
