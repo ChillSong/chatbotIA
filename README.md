@@ -141,7 +141,7 @@ logica.
 | 0 | Estructura, entorno, `requirements.txt`, `config.py` | Terminada |
 | 1 | Diseno conversacional (`docs/diseno_conversacional.md`) | Terminada |
 | 2 | `train.csv` (400 frases), script de revision, `DATASET.md` | Terminada |
-| 3 | Base de conocimiento JSON (`temas.json` hecho; faltan respuestas) | En curso |
+| 3 | Base de conocimiento JSON (411 respuestas) | Terminada |
 | 4 | Preprocesamiento y entrenamiento | Pendiente |
 | 5 | Gestor de dialogo | Pendiente |
 | 6 | API, frontend y consola | Pendiente |

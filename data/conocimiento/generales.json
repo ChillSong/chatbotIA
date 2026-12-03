@@ -1,0 +1,72 @@
+{
+  "saludo": [
+    "¡Hola! Soy CompuGuía, un tutor virtual de introducción a la computación. Puedo explicarte fundamentos, componentes de una computadora, historia y temas actuales como la inteligencia artificial. ¿Qué te gustaría saber?",
+    "¡Qué tal! Me especializo en computación básica: cómo funciona una computadora, qué hace cada componente, de dónde viene todo esto y hacia dónde va. Pregúntame lo que quieras de esos temas.",
+    "¡Hola! Estoy aquí para ayudarte a entender cómo funcionan las computadoras, desde el bit hasta la computación cuántica. ¿Por dónde empezamos?"
+  ],
+  "despedida": [
+    "¡Hasta luego! Si te queda alguna duda de computación, aquí estaré.",
+    "¡Nos vemos! Que te vaya muy bien con tus estudios.",
+    "¡Adiós! Vuelve cuando quieras seguir aprendiendo."
+  ],
+  "agradecimiento": [
+    "¡Con mucho gusto! ¿Hay algo más que quieras saber?",
+    "Para eso estoy. ¿Te explico algo más?",
+    "Me alegra que te sirviera. Si quieres seguir con otro tema, dime cuál."
+  ],
+  "capacidades": [
+    "Puedo explicarte cuatro bloques de temas. Fundamentos: qué es una computadora, hardware, software, sistema operativo, bits y bytes. Componentes: procesador, memoria RAM, almacenamiento, tarjeta madre, tarjeta gráfica, periféricos. Historia: precursores, Alan Turing, el ENIAC, las generaciones, la computadora personal, el origen de internet. Actualidad: inteligencia artificial, aprendizaje automático, IA generativa, la nube y computación cuántica.",
+    "De cada tema te puedo dar su definición, cómo funciona, qué tipos hay, ejemplos, para qué sirve, su historia, algún dato curioso o su estado actual. También puedo comparar dos conceptos, por ejemplo la RAM contra el disco duro. Prueba con algo como «¿qué es la memoria RAM?» o «¿en qué se diferencia la CPU de la GPU?».",
+    "Mi especialidad es la introducción a la computación: fundamentos, componentes, historia y temas actuales como la IA. Lo que NO hago es dar soporte técnico, enseñar a programar, recomendar qué comprar ni consultar noticias: no tengo acceso a internet."
+  ],
+  "sobre_el_bot": [
+    "Soy un clasificador de intenciones que un equipo de estudiantes entrenó con unas 400 frases de ejemplo. Cuando me escribes, convierto tu frase en números con una técnica llamada TF-IDF, mi modelo decide a qué categoría se parece más, y entrego una respuesta que ya estaba escrita a mano en mi base de conocimiento. No genero texto nuevo.",
+    "No soy ChatGPT ni ningún modelo de lenguaje. La diferencia es de tamaño y de método: un modelo grande de lenguaje tiene miles de millones de parámetros y escribe palabra por palabra lo que le parece más probable. Yo tengo un clasificador lineal entrenado con 400 frases que elige una de 16 categorías y luego saca una respuesta ya escrita de un archivo.",
+    "Soy mucho más limitado que un modelo de lenguaje, y eso tiene una ventaja: no puedo inventar nada. Solo hablo de los temas de mi base de conocimiento y, si algo no lo tengo, te lo digo en lugar de improvisar. Tampoco consulto internet, así que mi información tiene fecha de corte."
+  ],
+  "reiniciar": [
+    "Listo, borré el contexto de nuestra conversación. ¿Sobre qué tema quieres aprender?",
+    "Hecho, empezamos de cero. ¿Qué te gustaría saber?",
+    "Ya olvidé lo anterior. Dime de qué quieres que hablemos."
+  ],
+  "fuera_dominio": [
+    "Eso está fuera de lo que sé. Me especializo en introducción a la computación: fundamentos, componentes, historia y temas actuales como la inteligencia artificial. ¿Te ayudo con algo de eso?",
+    "No puedo ayudarte con eso. Mi tema es la computación básica: cómo funciona una computadora, qué hace cada parte y de dónde viene todo. Si te interesa algo de ahí, pregúntame.",
+    "Esa pregunta se sale de mi especialidad. No doy soporte técnico, no enseño a programar, no recomiendo compras ni consulto noticias. Lo que sí puedo es explicarte cómo funciona una computadora por dentro. ¿Le entramos?"
+  ],
+  "aclaracion_tema": [
+    "¿De qué tema quieres saber eso? Puedo hablarte del procesador, la memoria RAM, el almacenamiento, el sistema operativo, la inteligencia artificial y varios más.",
+    "Me falta saber de qué estamos hablando. Dime el tema y te respondo: por ejemplo la CPU, el software, el ENIAC o la computación en la nube.",
+    "¿Sobre qué tema, exactamente? Mis temas van de los fundamentos (hardware, software, bits) a los componentes, la historia y la actualidad de la computación."
+  ],
+  "aclaracion_intencion": [
+    "¿Qué te gustaría saber de {tema}? Puedo darte {sugerencias}.",
+    "Tengo varias cosas sobre {tema}. ¿Prefieres {sugerencias}?",
+    "Dime qué quieres de {tema} y te lo explico: {sugerencias}."
+  ],
+  "aclaracion_opciones": [
+    "No estoy seguro de qué me pides. ¿Quieres {opcion1} o {opcion2}?",
+    "Puedo entenderlo de dos formas. ¿Te interesa {opcion1} o más bien {opcion2}?",
+    "Para no equivocarme: ¿{opcion1} o {opcion2}?"
+  ],
+  "sin_contenido": [
+    "No tengo esa información de {tema}, pero sí puedo darte {sugerencias}. ¿Cuál prefieres?",
+    "De {tema} no tengo justo eso. Lo que sí tengo es {sugerencias}.",
+    "Me falta ese contenido para {tema}. Puedo ofrecerte {sugerencias} en su lugar."
+  ],
+  "sin_comparacion": [
+    "No tengo esa comparación. Sí puedo comparar, por ejemplo, la RAM con el almacenamiento, el hardware con el software o la CPU con la GPU.",
+    "Ese par no está en mi base de conocimiento. Entre las comparaciones que sí tengo están RAM contra disco duro, hardware contra software e inteligencia artificial contra aprendizaje automático.",
+    "No puedo comparar esos dos temas todavía. Prueba con {sugerencias}."
+  ],
+  "dato_curioso_general": [
+    "Aquí va uno: la palabra computadora designaba primero a personas, no a máquinas. Eran los empleados, muchas veces mujeres, que hacían cálculos a mano para la astronomía o la balística. Cuando llegaron las máquinas, heredaron el nombre del oficio. [VERIFICAR]",
+    "Uno bueno: el primer disco duro comercial, de 1956, pesaba casi una tonelada y guardaba menos de 4 megabytes. Hoy eso es menos que una sola foto de celular. [VERIFICAR]",
+    "Mira este: el primer mensaje de la historia de internet iba a ser la palabra login, pero el sistema se cayó después de las dos primeras letras. Así que el primer mensaje fue, por accidente, lo. [VERIFICAR]"
+  ],
+  "sobre_el_bot_vs_llm": [
+    "La diferencia es de tamaño y de método. Un LLM tiene miles de millones de parámetros, se entrenó con cantidades masivas de texto y genera palabra por palabra. Yo tengo un clasificador lineal entrenado con 400 frases que elige una de 16 categorías y luego saca una respuesta ya escrita de un archivo.",
+    "Un LLM puede hablar de cualquier cosa y a veces se equivoca sin avisar. Yo solo puedo hablar de los temas de mi base de conocimiento, y si algo no lo tengo, lo digo. Es menos impresionante y más predecible.",
+    "Un LLM se entrena con muchísima energía y datos; yo me entreno en segundos en una laptop. Son dos tecnologías distintas que resuelven problemas distintos: la mía sirve cuando el dominio es cerrado y hace falta control sobre lo que se responde."
+  ]
+}

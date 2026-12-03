@@ -1,0 +1,82 @@
+{
+  "almacenamiento|ram": [
+    "La RAM es la memoria de trabajo: muy rápida, pero se borra al apagar el equipo. El almacenamiento es el archivero: más lento, mucho más grande y conserva los datos. La RAM sostiene lo que estás usando ahora; el disco guarda lo que quieres conservar.",
+    "Tres diferencias. Volatilidad: la RAM pierde todo sin corriente, el disco no. Velocidad: la RAM es entre cien y mil veces más rápida. Capacidad: el disco es mucho más grande por el mismo precio. Por eso se necesitan las dos y no una sola.",
+    "Cuando abres un archivo, se copia del almacenamiento a la RAM para que el procesador trabaje con él; cuando lo guardas, se escribe de vuelta al almacenamiento. Si no guardas, lo que escribiste solo existe en la memoria volátil y un corte de luz se lo lleva."
+  ],
+  "hardware|software": [
+    "El hardware es lo físico, lo que puedes tocar: procesador, memoria, teclado. El software son las instrucciones, los programas. El hardware da la capacidad de calcular y el software decide qué calcular. Ninguno sirve sin el otro.",
+    "Una analogía útil: el hardware es el cuerpo y el software es lo que ese cuerpo sabe hacer. Cambiar el software convierte la misma máquina en un procesador de texto o en una consola de videojuegos; cambiar el hardware cambia de qué es capaz.",
+    "Se distinguen también en lo práctico. El hardware se desgasta, se rompe y hay que reemplazarlo; el software no se desgasta, se copia sin costo y se corrige con una actualización. Por eso una falla de hardware suele costar dinero y una de software, tiempo."
+  ],
+  "cpu|gpu": [
+    "La CPU tiene pocos núcleos muy potentes y versátiles: sirve para cualquier tarea y es la mejor cuando los pasos dependen uno del otro. La GPU tiene miles de núcleos simples: es muchísimo más rápida cuando hay que hacer la misma operación sobre montones de datos a la vez.",
+    "Una comparación común: la CPU es un equipo pequeño de especialistas y la GPU una multitud enorme de ayudantes que hacen todos lo mismo. Para resolver un problema complicado paso a paso, conviene el especialista; para pintar dos millones de píxeles, la multitud.",
+    "En la práctica se reparten el trabajo. La CPU dirige el programa, atiende el sistema operativo y hace la lógica; la GPU se encarga de gráficos, video y del cálculo masivo del entrenamiento de modelos de inteligencia artificial, que es básicamente multiplicar matrices grandes."
+  ],
+  "aprendizaje_automatico|inteligencia_artificial": [
+    "La inteligencia artificial es el campo completo; el aprendizaje automático es una de sus ramas. Toda técnica de aprendizaje automático es inteligencia artificial, pero no toda la inteligencia artificial aprende: los sistemas de reglas escritas a mano también son IA.",
+    "Es una relación de todo a parte. La IA abarca desde sistemas expertos con reglas hasta planificadores y búsqueda; el aprendizaje automático es específicamente el enfoque en el que el sistema ajusta sus parámetros a partir de datos en lugar de recibir reglas.",
+    "Hoy se usan casi como sinónimos porque el aprendizaje automático domina el campo, pero no lo son. Un programa que juega ajedrez explorando movimientos con reglas de evaluación escritas por humanos es inteligencia artificial y no aprende nada."
+  ],
+  "ia_generativa|inteligencia_artificial": [
+    "La IA generativa es un subconjunto de la inteligencia artificial: la parte que produce contenido nuevo en lugar de clasificar o predecir. Un detector de spam es inteligencia artificial y no es generativo; un modelo que escribe texto sí lo es.",
+    "La diferencia está en la salida. La IA tradicional elige entre opciones existentes o estima un número; la generativa construye algo que no estaba en sus datos, pieza por pieza: texto, imagen, audio o video.",
+    "Yo soy un buen ejemplo de la distinción. Soy inteligencia artificial, porque uso un clasificador entrenado, pero no soy generativo: elijo una respuesta escrita a mano de un archivo, no la redacto. Por eso no puedo inventarme datos."
+  ],
+  "almacenamiento|nube": [
+    "El almacenamiento local está en tu equipo: es tuyo, funciona sin internet y es rápido. El de la nube está en el centro de datos de un proveedor: se llega a él desde cualquier dispositivo, pero depende de la conexión y de confiar en un tercero.",
+    "La diferencia principal es quién tiene el disco. En local controlas el medio físico y asumes el riesgo de perderlo o de que se rompa. En la nube el proveedor se encarga de las copias y el hardware, y tú asumes depender de él, de su precio y de su política de privacidad.",
+    "No son excluyentes, y la buena práctica es combinarlos. Una regla usada para respaldos es tener tres copias, en dos medios distintos y una de ellas fuera del lugar físico, lo cual mezcla naturalmente almacenamiento local y en la nube."
+  ],
+  "computacion_cuantica|computadora": [
+    "Una computadora clásica trabaja con bits, que son 0 o 1. Una cuántica trabaja con cúbits, que hasta el momento de medirlos están en una combinación de ambos. No es que la cuántica sea una versión rápida de la clásica: resuelve otro tipo de problemas con otro método.",
+    "La diferencia no es de velocidad sino de clase de problema. Para escribir, navegar o jugar, una computadora cuántica es inútil; para simular moléculas o factorizar números enormes, podría ser incomparablemente mejor. Convivirán, no se reemplazarán.",
+    "En lo práctico la diferencia es brutal: una computadora clásica funciona sobre tu escritorio a temperatura ambiente y casi no falla. Una cuántica necesita refrigeración cercana al cero absoluto, es frágil y comete muchos errores que hay que corregir. [VERIFICAR]"
+  ],
+  "sistema_operativo|software": [
+    "El sistema operativo es un tipo de software, el más importante: el que administra la máquina y sirve de base para todos los demás. Cuando decimos software en general nos referimos a cualquier programa; el sistema operativo es el que manda.",
+    "Es una relación de jerarquía. Las aplicaciones no hablan con el hardware: le piden al sistema operativo, y él decide y traduce. Por eso puedes cerrar un programa colgado pero no puedes cerrar el sistema operativo sin apagar todo.",
+    "Dicho con categorías: el sistema operativo es software de sistema; Word o un navegador son software de aplicación. Los dos son software, pero uno administra los recursos y el otro los consume."
+  ],
+  "cpu|ram": [
+    "El procesador calcula; la RAM recuerda lo que se está calculando. Son complementarios: un procesador sin memoria no tendría con qué trabajar, y memoria sin procesador serían datos que nadie usa.",
+    "La analogía del escritorio funciona bien. El procesador es el trabajador y la RAM es la superficie del escritorio: si el escritorio es pequeño, el trabajador pasa el tiempo yendo y viniendo al archivero, por rápido que sea.",
+    "Diagnosticar con esta diferencia es muy útil. Si el equipo va lento con muchos programas abiertos pero el procesador está casi libre, falta RAM. Si va lento en una sola tarea de cálculo intenso, el límite es el procesador."
+  ],
+  "eniac|precursores": [
+    "Los precursores eran máquinas mecánicas, de engranajes y palancas, o electromecánicas con relés. El ENIAC fue electrónico, con bulbos, sin partes móviles en el cálculo: eso lo hizo miles de veces más rápido. Es el salto de la mecánica a la electrónica. [VERIFICAR]",
+    "La diferencia es de tecnología, no de idea. Babbage ya había diseñado una máquina programable de propósito general en el siglo XIX; el ENIAC fue la primera en lograrlo con electrónica y funcionando de verdad. [VERIFICAR]",
+    "También cambia la escala de velocidad. Las máquinas mecánicas hacían unas pocas operaciones por segundo como mucho; el ENIAC hacía miles. Lo que a una persona con calculadora le tomaba horas, él lo resolvía en segundos. [VERIFICAR]"
+  ],
+  "aprendizaje_automatico|ia_generativa": [
+    "La IA generativa se construye con aprendizaje automático: es una aplicación suya, no algo distinto. El aprendizaje automático es el método (ajustar parámetros con datos) y lo generativo es el objetivo (producir contenido nuevo).",
+    "El aprendizaje automático incluye muchísimas tareas que no generan nada: clasificar correo, predecir precios, agrupar clientes. La parte generativa es la que, en lugar de etiquetar, construye una salida nueva pieza por pieza.",
+    "Dicho de otro modo: todos los modelos generativos actuales son modelos de aprendizaje automático, pero la mayoría de los modelos de aprendizaje automático no son generativos. Yo mismo soy aprendizaje automático y no soy generativo."
+  ],
+  "computadora|pc": [
+    "Computadora es el término general: cualquier máquina programable, desde una supercomputadora hasta el chip de un microondas. Computadora personal es una categoría concreta: la pensada para que la use una sola persona, barata y pequeña como para estar en un escritorio. [VERIFICAR]",
+    "La distinción es histórica más que técnica. Antes de los años setenta, las computadoras eran recursos institucionales que se compartían por turnos. La computadora personal fue la idea de que una máquina pudiera pertenecer a un individuo. [VERIFICAR]",
+    "Toda computadora personal es una computadora, pero no al contrario. Un servidor, un teléfono y el sistema de control de un automóvil son computadoras y no son computadoras personales."
+  ],
+  "alan_turing|eniac": [
+    "Turing aportó la teoría y el ENIAC fue una máquina concreta. Turing definió qué significa calcular y qué puede calcularse en principio; el ENIAC fue una de las primeras máquinas electrónicas que lo hizo en la práctica. Son el plano y el edificio. [VERIFICAR]",
+    "No están directamente relacionados: Turing trabajó en Reino Unido, con la máquina Colossus para descifrar códigos, y el ENIAC se construyó en Estados Unidos para calcular trayectorias de artillería. Coinciden en la época, no en el proyecto. [VERIFICAR]",
+    "La diferencia de tipo de aporte es la lección interesante. El de Turing sigue vigente ochenta años después, porque es matemático; el ENIAC quedó obsoleto en una década, porque era ingeniería de su momento. [VERIFICAR]"
+  ],
+  "gpu|ram": [
+    "La RAM del sistema es la memoria de trabajo del procesador principal. La memoria de video (VRAM) de la tarjeta gráfica es la memoria de trabajo de la GPU: está junto al chip gráfico, es más rápida para su tipo de acceso y guarda texturas, modelos y la imagen que se está construyendo.",
+    "Son memorias separadas con dueños distintos. Si una GPU se queda sin su propia memoria, tiene que pedir datos por el bus a la RAM del sistema, que es mucho más lento, y el desempeño se cae. Por eso la cantidad de VRAM importa tanto en juegos y en modelos de IA.",
+    "Las GPU integradas son la excepción: no tienen memoria propia y toman una parte de la RAM del sistema. Es más barato y consume menos, pero también mucho más lento, porque comparten el mismo camino de datos."
+  ],
+  "internet_origen|nube": [
+    "Internet es la red que conecta las computadoras del mundo. La nube es un modelo de negocio y de arquitectura que funciona sobre esa red: usar los servidores de alguien más en lugar de los propios. Internet es el camino; la nube es un servicio que llega por ese camino.",
+    "La relación es de dependencia: sin internet no hay nube, pero internet existió veinte años antes de que se hablara de nube. El correo electrónico y la web ya funcionaban mucho antes. [VERIFICAR]",
+    "Confundirlas es común y tiene una consecuencia práctica. Si tu conexión a internet falla, la nube deja de estar disponible para ti aunque los servidores estén perfectamente encendidos del otro lado."
+  ],
+  "hardware|perifericos": [
+    "Los periféricos son un tipo de hardware: el que sirve para comunicar la computadora con el exterior. Todo periférico es hardware, pero el procesador, la RAM y la tarjeta madre son hardware y no son periféricos.",
+    "La distinción es por función y por ubicación. El hardware central procesa y almacena; los periféricos reciben datos del mundo o los entregan. Teclado, mouse, pantalla e impresora son periféricos; CPU y memoria son el núcleo.",
+    "La frontera no es perfectamente nítida. Una tarjeta gráfica está dentro del gabinete y procesa, así que no se suele llamar periférico, pero su función es producir la salida de video. Las clasificaciones son herramientas didácticas, no verdades absolutas."
+  ]
+}

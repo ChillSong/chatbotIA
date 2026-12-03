@@ -1,0 +1,581 @@
+{
+  "computadora": {
+    "definicion": [
+      "Una computadora es una máquina electrónica que recibe datos, los procesa siguiendo instrucciones y entrega un resultado. Lo que la hace especial no es ser rápida, sino ser programable: la misma máquina sirve para escribir, calcular o ver video, solo cambiando las instrucciones.",
+      "Es un equipo capaz de ejecutar secuencias de instrucciones sobre datos de forma automática. Trabaja en cuatro pasos: entrada, procesamiento, almacenamiento y salida. Por eso una sola computadora puede hacer tareas tan distintas entre sí.",
+      "Piensa en una computadora como una máquina de propósito general: no está hecha para una tarea, sino para seguir cualquier receta de instrucciones que le demos. Esa capacidad de cambiar de tarea sin cambiar de máquina es la idea central de la computación."
+    ],
+    "funcionamiento": [
+      "Funciona con el ciclo de entrada, proceso, salida. Los datos entran por el teclado o el mouse, el procesador los trabaja usando la memoria RAM como mesa de trabajo, y el resultado sale por la pantalla o la impresora. Todo se guarda y se mueve como números binarios.",
+      "El procesador repite sin parar un ciclo de tres pasos: buscar la siguiente instrucción en la memoria, interpretarla y ejecutarla. Lo hace miles de millones de veces por segundo, y de esa repetición tan simple salen todas las cosas complejas que vemos en pantalla.",
+      "Por dentro todo son señales eléctricas que representan unos y ceros. El sistema operativo reparte el trabajo entre los componentes, el procesador calcula, la RAM guarda lo que se está usando y el disco conserva lo demás cuando se apaga."
+    ],
+    "tipos": [
+      "Por tamaño y uso se suelen agrupar en supercomputadoras (cálculo científico enorme), servidores (atienden a muchos usuarios), computadoras personales de escritorio y portátiles, y dispositivos móviles como tabletas y teléfonos, que también son computadoras completas.",
+      "Hay varias clasificaciones. Por su forma: escritorio, laptop, tableta, teléfono. Por su potencia y propósito: supercomputadora, servidor, computadora personal y sistema embebido, como el que trae un microondas o un automóvil.",
+      "Una clasificación útil es por propósito. Las de propósito general, como tu laptop, sirven para cualquier tarea. Las de propósito específico, llamadas sistemas embebidos, están dentro de otros aparatos y hacen una sola cosa muy bien."
+    ],
+    "historia": [
+      "La historia moderna arranca en los años cuarenta con máquinas electrónicas como el ENIAC, aunque la idea viene de mucho antes, del ábaco y de las máquinas mecánicas de Pascal y Babbage. Lo que cambió en el siglo XX fue pasar de engranajes a electrónica. [VERIFICAR]",
+      "Se cuenta en generaciones. Primero bulbos, luego transistores, después circuitos integrados y finalmente microprocesadores, que son los que permitieron que una computadora cupiera en un escritorio y después en un bolsillo. [VERIFICAR]",
+      "El concepto es anterior a la máquina: Charles Babbage diseñó en el siglo XIX una máquina programable que nunca llegó a construir del todo, y Ada Lovelace escribió cómo programarla. La electrónica solo hizo realidad esa idea un siglo después. [VERIFICAR]"
+    ],
+    "utilidad": [
+      "Sirve para automatizar trabajo con información: calcular, escribir, comunicar, diseñar, guardar y buscar. Su valor está en hacer en segundos tareas repetitivas que a una persona le tomarían horas, y en hacerlas sin equivocarse.",
+      "Nos permite manejar cantidades de datos imposibles a mano y repetir un proceso idéntico millones de veces. De ahí vienen cosas tan distintas como el pronóstico del clima, los videojuegos y los sistemas bancarios.",
+      "Importa porque es una herramienta de propósito general. La misma máquina resuelve problemas de medicina, de música o de logística, y eso explica por qué la computación acabó metida en casi todas las actividades humanas."
+    ],
+    "dato_curioso": [
+      "La palabra computadora designaba primero a personas, no a máquinas: eran los empleados, muchas veces mujeres, que hacían cálculos a mano para la astronomía o la balística. Cuando llegaron las máquinas, heredaron el nombre del oficio. [VERIFICAR]",
+      "Un teléfono actual es muchísimo más potente que las computadoras que usó la NASA para las misiones Apolo. Lo que llevas en el bolsillo habría sido impensable como supercomputadora hace sesenta años. [VERIFICAR]",
+      "Por dentro, una computadora solo sabe distinguir si pasa corriente o no pasa. Absolutamente todo (textos, música, fotos, video) se construye sobre esa única distinción entre dos estados."
+    ]
+  },
+  "hardware": {
+    "definicion": [
+      "El hardware es todo lo que puedes tocar de una computadora: el procesador, la memoria, el disco, la pantalla, el teclado. Es la parte física, la máquina en sí, a diferencia de los programas, que son el software.",
+      "Son los componentes materiales del equipo, tanto los internos (CPU, RAM, tarjeta madre, almacenamiento) como los externos (monitor, teclado, mouse, impresora). Si se cae al suelo y se rompe, era hardware.",
+      "Es el cuerpo de la computadora. El hardware da la capacidad física de calcular, recordar y mostrar; el software decide qué hacer con esa capacidad. Ninguno de los dos sirve sin el otro."
+    ],
+    "tipos": [
+      "Se divide en cuatro grupos según su función: procesamiento (el CPU), memoria (RAM y almacenamiento), entrada (teclado, mouse, micrófono) y salida (pantalla, bocinas, impresora). Algunos dispositivos, como una pantalla táctil, son de entrada y salida a la vez.",
+      "Una división común es hardware interno y externo. El interno va dentro del gabinete: tarjeta madre, procesador, memoria, disco, fuente de poder. El externo son los periféricos que se conectan por fuera.",
+      "También se clasifica en hardware básico, el que la computadora necesita para arrancar (tarjeta madre, procesador, RAM, fuente), y hardware complementario, el que agrega capacidades pero no es indispensable, como una impresora o una tarjeta de sonido."
+    ],
+    "ejemplos": [
+      "Ejemplos de hardware: el procesador, la memoria RAM, el disco duro o SSD, la tarjeta madre, la tarjeta gráfica, la fuente de poder, el teclado, el mouse y el monitor.",
+      "Dentro del gabinete: tarjeta madre, CPU, RAM, almacenamiento, ventiladores. Por fuera: monitor, teclado, mouse, bocinas, impresora, cámara web. Todo eso es hardware.",
+      "Si lo puedes sostener en la mano, es hardware. Una memoria USB, un cable HDMI, una tarjeta gráfica y un ventilador son ejemplos igual de válidos que el procesador."
+    ],
+    "utilidad": [
+      "El hardware es el que pone los límites reales de lo que la computadora puede hacer: cuánta información maneja a la vez, qué tan rápido calcula y cuánto puede guardar. El software nunca puede ir más allá de lo que el hardware permite.",
+      "Conocerlo sirve para entender por qué un equipo se siente lento y qué parte conviene mejorar. Si se traba al abrir muchas pestañas, el cuello de botella suele ser la RAM; si tarda en abrir programas, el almacenamiento.",
+      "Importa porque es la base de todo lo demás. Cualquier programa, por bien hecho que esté, termina traducido en operaciones que ejecuta un procesador físico sobre datos guardados en memoria física."
+    ],
+    "funcionamiento": [
+      "Los componentes se comunican a través de la tarjeta madre, que funciona como un sistema de carreteras llamadas buses. El procesador pide datos, la memoria los entrega, el disco los conserva, y todo se coordina con señales eléctricas sincronizadas por un reloj interno.",
+      "Cada pieza hace una cosa y se la pasa a la siguiente. La fuente convierte la corriente de la pared en voltajes que los componentes toleran, el procesador calcula, la RAM sostiene los datos en uso y los periféricos traducen entre el mundo físico y los números binarios.",
+      "Todo el hardware opera con dos estados eléctricos, que interpretamos como 0 y 1. Los transistores, que son interruptores diminutos, se combinan para formar compuertas lógicas, y esas compuertas forman los circuitos que suman, comparan y recuerdan."
+    ]
+  },
+  "software": {
+    "definicion": [
+      "El software son los programas: las instrucciones que le dicen al hardware qué hacer. No se puede tocar, aunque sí se puede guardar y copiar. El sistema operativo, el navegador y los videojuegos son software.",
+      "Es la parte lógica de la computadora, el conjunto de instrucciones y datos que hacen útil a la máquina. Si el hardware es el cuerpo, el software es lo que ese cuerpo sabe hacer.",
+      "Son las órdenes escritas que la computadora ejecuta. Una misma máquina se convierte en máquina de escribir, en consola de videojuegos o en estudio de música según el software que le cargues."
+    ],
+    "tipos": [
+      "Se clasifica en tres grandes tipos. Software de sistema, que administra la máquina, como el sistema operativo y los controladores. Software de aplicación, el que usa la gente para tareas concretas. Y software de programación, las herramientas para crear más software.",
+      "La división clásica es software de base o de sistema, que hace funcionar el equipo, y software de aplicación, que resuelve necesidades del usuario. Algunos autores agregan el software de desarrollo como una tercera categoría.",
+      "Otra clasificación útil es por licencia: software libre, que se puede usar, estudiar, modificar y compartir, y software privativo, cuyo código no se puede ver ni modificar. Es una distinción legal, no técnica."
+    ],
+    "ejemplos": [
+      "Ejemplos de software: Windows y Linux (sistemas operativos), Chrome y Firefox (navegadores), Word y LibreOffice (procesadores de texto), Photoshop y GIMP (edición de imagen), y cualquier aplicación de tu teléfono.",
+      "De sistema: Windows, macOS, Android, los controladores de la impresora. De aplicación: Excel, Spotify, WhatsApp, un videojuego. De programación: Visual Studio Code, el compilador de Python.",
+      "El sistema operativo que usas ahora mismo es software, igual que el navegador con el que lees esto y el programa que ejecuta este chatbot."
+    ],
+    "utilidad": [
+      "El software es el que convierte una máquina de propósito general en una herramienta concreta. Sin software, el hardware es un montón de componentes encendidos sin nada que hacer.",
+      "Sirve para automatizar tareas y resolver problemas sin tener que construir una máquina nueva cada vez. Cambias el programa y la misma computadora hace algo completamente distinto, lo cual es muchísimo más barato que cambiar el hardware.",
+      "Importa porque es donde vive la inteligencia del sistema. Las mejoras más grandes en lo que puede hacer una computadora han venido del software tanto como de los componentes."
+    ],
+    "funcionamiento": [
+      "Un programa está escrito por personas en un lenguaje de programación, que es legible para nosotros. Luego se traduce a instrucciones que el procesador entiende, y queda guardado como un archivo. Al abrirlo, el sistema operativo lo carga en la RAM y el procesador empieza a ejecutar sus instrucciones una por una.",
+      "El software no hace nada por sí mismo: es una lista de órdenes esperando. Cuando lo ejecutas, esas órdenes pasan a la memoria y el procesador las va leyendo y obedeciendo, millones de veces por segundo.",
+      "Funciona por capas. Tu aplicación le pide cosas al sistema operativo, el sistema operativo se las pide al hardware, y el resultado regresa por el mismo camino. Cada capa oculta la complejidad de la de abajo."
+    ]
+  },
+  "sistema_operativo": {
+    "definicion": [
+      "El sistema operativo es el programa principal que administra toda la computadora. Reparte el procesador entre los programas, organiza la memoria, maneja los archivos y traduce entre las aplicaciones y el hardware. Windows, Linux, macOS y Android son sistemas operativos.",
+      "Es el software que hace de intermediario entre tú, tus programas y el hardware. Gracias a él, una aplicación no necesita saber qué marca de disco o de impresora tienes: le pide el servicio al sistema operativo y este se encarga.",
+      "Piensa en él como el administrador del edificio. No hace el trabajo de los inquilinos, pero reparte los recursos, lleva las cuentas, resuelve los conflictos y nadie podría vivir ahí sin él."
+    ],
+    "funcionamiento": [
+      "Hace cuatro trabajos a la vez: administra procesos (decide qué programa usa el procesador y por cuánto tiempo), administra memoria (le asigna a cada programa su espacio y evita que se pisen), administra archivos (organiza el disco en carpetas) y administra dispositivos (habla con la impresora, la red, la pantalla).",
+      "El procesador solo puede atender una cosa por núcleo a la vez, así que el sistema operativo va alternando entre los programas tan rápido que parecen correr simultáneamente. Ese reparto por turnos se llama planificación.",
+      "Cuando enciendes el equipo, un programa pequeño en la tarjeta madre carga el sistema operativo en la RAM y le entrega el control. Desde ahí el sistema operativo arranca sus servicios y queda esperando: cada vez que un programa necesita algo del hardware, hace una llamada al sistema y el sistema responde."
+    ],
+    "tipos": [
+      "Por la cantidad de usuarios y tareas: monousuario o multiusuario, monotarea o multitarea. Los actuales son todos multitarea. Por su ámbito: de escritorio (Windows, macOS), móviles (Android, iOS), de servidor (Linux Server) y de tiempo real, para máquinas industriales.",
+      "Una división práctica es por familia. La familia Windows, la familia Unix (que incluye Linux y macOS) y los sistemas móviles, que en realidad derivan también de Unix. Android está construido sobre el núcleo de Linux.",
+      "También se clasifican por cómo se distribuyen: de código abierto, como Linux, que cualquiera puede revisar y modificar, y de código cerrado, como Windows y macOS."
+    ],
+    "ejemplos": [
+      "Ejemplos de sistemas operativos: Windows, Linux (con distribuciones como Ubuntu, Debian o Fedora), macOS, Android, iOS y, en servidores, variantes de Linux y de BSD.",
+      "De escritorio: Windows 11, macOS y Ubuntu. Móviles: Android e iOS. De servidor: Ubuntu Server y Red Hat Enterprise Linux. Históricos, que ya no se usan pero marcaron época: MS-DOS y las primeras versiones de Unix.",
+      "El que estás usando ahora mismo es uno. Si es una computadora, probablemente Windows, macOS o alguna distribución de Linux; si es un teléfono, Android o iOS."
+    ],
+    "utilidad": [
+      "Sin sistema operativo tendrías que escribir, en cada programa, el código para hablar con tu modelo exacto de disco, de pantalla y de impresora. El sistema operativo resuelve eso una vez para todos y ofrece una interfaz común.",
+      "Sirve para que varios programas convivan sin estorbarse y para protegerte: decide qué puede hacer cada aplicación, impide que una se meta en la memoria de otra y pide permisos antes de dar acceso a tus archivos.",
+      "Es importante porque es la base de la seguridad y de la comodidad. Las cuentas de usuario, los permisos, la papelera, las actualizaciones y el poder cerrar un programa colgado son todos servicios del sistema operativo."
+    ]
+  },
+  "bit_byte": {
+    "definicion": [
+      "Un bit es la unidad mínima de información: vale 0 o 1, nada más. Un byte es un grupo de 8 bits, y con esos 8 bits se pueden representar 256 valores distintos, suficientes para guardar una letra. Todo lo que hay en una computadora está hecho de bits.",
+      "El bit (de binary digit, dígito binario) es la pieza más pequeña de información que una computadora maneja: encendido o apagado. Como con un solo bit se puede decir muy poco, se agrupan de ocho en ocho, y ese grupo es el byte.",
+      "Bit y byte son unidades de información, como el gramo y el kilogramo lo son de masa. El bit es el dígito binario individual; el byte son ocho bits juntos, que es el tamaño que históricamente se necesitó para representar un carácter."
+    ],
+    "funcionamiento": [
+      "El sistema binario funciona como el decimal, pero con dos dígitos en lugar de diez. En decimal cada posición vale una potencia de 10; en binario, una potencia de 2. Así, 1011 en binario es 8 más 0 más 2 más 1, o sea 11 en decimal.",
+      "Se usa binario porque es lo que el hardware puede distinguir sin ambigüedad: pasa corriente o no pasa. Dos estados son fáciles de diferenciar aunque la señal se degrade un poco; diez niveles distintos de voltaje serían frágiles y caros.",
+      "Para guardar algo que no es un número, se usa una tabla de equivalencias. En el código ASCII, por ejemplo, la letra A es el número 65, que en binario es 01000001. Las imágenes, el sonido y el video hacen lo mismo: se convierten en números y los números en bits."
+    ],
+    "tipos": [
+      "Las unidades se construyen multiplicando: 1 byte son 8 bits, 1 kilobyte son 1000 bytes, 1 megabyte son 1000 kilobytes, 1 gigabyte son 1000 megabytes y 1 terabyte son 1000 gigabytes. Existen además el kibibyte, mebibyte y gibibyte, que multiplican por 1024 en lugar de 1000. [VERIFICAR]",
+      "Hay dos familias de prefijos y ahí nace una confusión común. Los decimales (kB, MB, GB) multiplican por 1000 y los usan los fabricantes de discos. Los binarios (KiB, MiB, GiB) multiplican por 1024 y los usa el sistema operativo. Por eso un disco de 1 TB aparece con menos capacidad en la computadora. [VERIFICAR]",
+      "Más allá del byte: kilobyte, megabyte, gigabyte, terabyte, petabyte. Cada salto es de mil veces (o de 1024, según el prefijo). Un texto plano son kilobytes, una foto megabytes, una película gigabytes."
+    ],
+    "utilidad": [
+      "Sirve para entender de qué tamaño son las cosas y por qué caben o no caben. Saber que una foto son megabytes y un video gigabytes explica de inmediato por qué se llena la memoria del teléfono.",
+      "Entender el binario es entender por qué las computadoras son como son: por qué la memoria viene en potencias de dos, por qué hay límites extraños como los 4 GB de los sistemas de 32 bits y por qué todo acaba siendo números.",
+      "Es útil en la práctica para interpretar velocidades de internet. Los planes se anuncian en megabits por segundo y los archivos se miden en megabytes; como un byte son 8 bits, hay que dividir entre 8 para saber cuánto vas a tardar en descargar algo."
+    ],
+    "dato_curioso": [
+      "La palabra bit la propuso el estadístico John Tukey, y Claude Shannon la popularizó en 1948 al fundar la teoría de la información. Con ese artículo quedó establecido que la información se puede medir, igual que la longitud o el peso. [VERIFICAR]",
+      "Un byte no siempre fueron 8 bits. En las primeras computadoras hubo bytes de 6, 7 y 9 bits, y solo se estandarizó en 8 con el IBM System/360. Por eso en las normas técnicas se usa el término octeto, que no tiene ambigüedad. [VERIFICAR]",
+      "Medio byte, es decir 4 bits, se llama nibble, que en inglés significa mordisquito. Es un chiste de ingenieros: si un byte es un bocado (bite), la mitad es un mordisquito."
+    ]
+  },
+  "cpu": {
+    "definicion": [
+      "La CPU, o unidad central de procesamiento, es el procesador: el componente que ejecuta las instrucciones de los programas. Se le llama el cerebro de la computadora porque es donde se hacen los cálculos y se toman las decisiones lógicas.",
+      "Es el chip principal del equipo. Su trabajo es leer instrucciones de la memoria, interpretarlas y ejecutarlas, una tras otra, a una velocidad de miles de millones de operaciones por segundo.",
+      "El procesador es la pieza que de verdad calcula. Todo lo demás existe para alimentarlo de datos o para guardar lo que produce: la RAM le da trabajo a la mano, el disco conserva lo que no está usando y la tarjeta madre lo conecta con todo."
+    ],
+    "funcionamiento": [
+      "Repite un ciclo de tres pasos llamado ciclo de instrucción: buscar la siguiente instrucción en la memoria, decodificarla para saber qué pide y ejecutarla. Luego vuelve a empezar. Lo repite miles de millones de veces por segundo.",
+      "Por dentro tiene tres partes principales. La unidad de control dirige la operación y decide qué se hace cuándo. La unidad aritmético-lógica (ALU) hace las sumas, restas y comparaciones. Y los registros son espacios de memoria diminutos y ultrarrápidos donde guarda los datos del momento.",
+      "Trabaja al ritmo de un reloj interno: cada tic permite avanzar un paso. Un procesador de 3 GHz da tres mil millones de tics por segundo. Como ir al disco o a la RAM es lentísimo comparado con su velocidad, tiene memorias caché muy pequeñas y muy rápidas con los datos que más usa."
+    ],
+    "tipos": [
+      "Se distinguen por su arquitectura y su destino. Por arquitectura, las dos familias dominantes son x86 (en computadoras de escritorio y portátiles) y ARM (en teléfonos y cada vez más en laptops, por su bajo consumo). Por destino: de escritorio, móviles, de servidor y embebidos.",
+      "También se clasifican por número de núcleos. Un núcleo es un procesador completo dentro del chip: los hay de 2, 4, 8 y muchos más. Más núcleos permiten hacer varias cosas de verdad al mismo tiempo, no solo alternando por turnos.",
+      "Otra distinción importante es la cantidad de bits que maneja a la vez, lo que llamamos arquitectura de 32 o de 64 bits. Los de 64 bits pueden direccionar muchísima más memoria, razón por la cual se abandonaron los de 32."
+    ],
+    "utilidad": [
+      "Sirve para ejecutar absolutamente todo lo que hace la computadora. Su velocidad determina qué tan rápido responde el equipo en tareas que dependen de cálculo, como comprimir un archivo, compilar un programa o aplicar un filtro.",
+      "Importa porque es el componente que no se puede sustituir con nada: la RAM se puede ampliar y el disco se puede cambiar, pero si el procesador no alcanza, el equipo no alcanza. Aun así, no siempre es el cuello de botella.",
+      "Entender qué hace el procesador sirve para diagnosticar. Si el equipo se siente lento pero el procesador está casi sin trabajo, el problema está en otra parte, normalmente en la memoria o en el almacenamiento."
+    ],
+    "ejemplos": [
+      "Ejemplos de procesadores actuales: las familias Intel Core y AMD Ryzen en computadoras de escritorio y portátiles, los Apple de la serie M en las Mac, y los Qualcomm Snapdragon en teléfonos Android. [VERIFICAR]",
+      "Históricos: el Intel 4004, considerado el primer microprocesador comercial; el Intel 8086, que dio nombre a la arquitectura x86; y el Motorola 68000, que usaron las primeras Macintosh. [VERIFICAR]",
+      "En el mundo de los sistemas pequeños hay procesadores que cuestan menos de un dólar y están dentro de lavadoras, controles de televisión y juguetes. También son CPU, solo que mucho más simples."
+    ],
+    "dato_curioso": [
+      "Un procesador moderno contiene decenas de miles de millones de transistores en una pastilla del tamaño de una uña. Los detalles más finos de su estructura se miden en nanómetros, es decir millonésimas de milímetro. [VERIFICAR]",
+      "La señal eléctrica dentro de un procesador se mueve cerca de la velocidad de la luz, y aun así esa velocidad es una limitante real de diseño: en un ciclo de reloj a 3 GHz, la luz apenas recorre unos diez centímetros. Por eso los componentes tienen que estar tan juntos. [VERIFICAR]",
+      "Los procesadores no calientan por rozamiento, como un motor, sino porque cada vez que un transistor cambia de estado disipa un poquito de energía. Multiplicado por miles de millones de cambios por segundo, eso es suficiente calor para necesitar un ventilador."
+    ]
+  },
+  "ram": {
+    "definicion": [
+      "La memoria RAM es la memoria de trabajo de la computadora: ahí se guarda temporalmente lo que estás usando en este momento. Es muy rápida, pero volátil: al apagar el equipo se borra todo lo que tenía.",
+      "RAM significa memoria de acceso aleatorio, y el nombre viene de que se puede leer cualquier dato directamente, sin recorrer los anteriores. Es la mesa de trabajo del procesador: ahí tiene a la mano los programas abiertos y sus datos.",
+      "Es el espacio donde viven los programas mientras corren. Cuando abres una aplicación, se copia del disco a la RAM, porque el procesador necesita acceder a ella muchísimo más rápido de lo que el disco puede dar."
+    ],
+    "funcionamiento": [
+      "Guarda cada bit en una celda formada por un transistor y un condensador: el condensador cargado es un 1, descargado un 0. Como la carga se fuga, un circuito la refresca miles de veces por segundo. Por eso al cortar la corriente se pierde todo.",
+      "El procesador le pide un dato indicando su dirección, y la RAM lo entrega en unas pocas decenas de nanosegundos. Esa dirección es lo que permite el acceso aleatorio: no hay que buscar secuencialmente, se va directo a la celda.",
+      "Trabaja como intermediaria entre el disco, que es lento pero permanente, y el procesador, que es rapidísimo. Cuando la RAM se llena, el sistema operativo empieza a usar el disco como memoria de apoyo, y ahí es donde todo se siente lentísimo."
+    ],
+    "utilidad": [
+      "Sirve para tener varias cosas abiertas al mismo tiempo sin que el equipo se arrastre. Mientras más RAM, más programas y más pestañas caben en la mesa de trabajo antes de que el sistema tenga que empezar a recurrir al disco.",
+      "Importa porque es el cuello de botella más común en equipos que se sienten lentos. Si al abrir varias aplicaciones el equipo se traba pero el procesador no está saturado, lo que falta casi siempre es memoria.",
+      "Su utilidad es de velocidad, no de capacidad: no guarda nada a largo plazo. Sirve para que el procesador no tenga que esperar al disco, que es entre cien y mil veces más lento."
+    ],
+    "tipos": [
+      "La más común en computadoras es la DRAM, y dentro de ella la SDRAM de tipo DDR, que ha ido por generaciones: DDR3, DDR4 y DDR5, cada una más rápida y de menor consumo. En teléfonos se usan variantes de bajo consumo llamadas LPDDR. [VERIFICAR]",
+      "Hay dos familias. La DRAM (dinámica) necesita refrescarse constantemente, es más lenta y más barata, y es la que se usa como memoria principal. La SRAM (estática) no necesita refresco y es mucho más rápida y cara, por eso solo se usa para las memorias caché del procesador.",
+      "Por formato físico, los módulos de escritorio se llaman DIMM y los de portátil SO-DIMM, que son más cortos. No son intercambiables, y ese es un detalle práctico importante al ampliar memoria."
+    ],
+    "dato_curioso": [
+      "La RAM pierde sus datos al apagarse, pero no instantáneamente: si se enfría mucho, la información puede sobrevivir varios minutos. Eso dio origen a una técnica forense llamada ataque de arranque en frío, que permite recuperar claves de cifrado de un equipo recién apagado. [VERIFICAR]",
+      "El ENIAC no tenía nada parecido a la RAM actual. La memoria de las primeras computadoras se construyó con cosas asombrosas: tubos llenos de mercurio, tambores magnéticos giratorios y pantallas de rayos catódicos usadas como almacenamiento. [VERIFICAR]",
+      "Cada celda de RAM es un transistor y un condensador, y un módulo de 8 GB tiene del orden de decenas de miles de millones de celdas. Todas se refrescan miles de veces por segundo, todo el tiempo que la computadora está encendida."
+    ]
+  },
+  "almacenamiento": {
+    "definicion": [
+      "El almacenamiento es donde se guarda la información de forma permanente: tus archivos, los programas y el sistema operativo. A diferencia de la RAM, conserva los datos cuando se apaga el equipo. Los dos tipos más comunes son el disco duro (HDD) y la unidad de estado sólido (SSD).",
+      "También se le llama memoria secundaria. Es más lenta que la RAM pero mucho más grande y no es volátil, así que ahí vive todo lo que quieres conservar.",
+      "Es el archivero de la computadora: guarda todo a largo plazo, aunque sacar cosas de él sea más lento que tenerlas en la mesa de trabajo. Cuando abres un archivo, en realidad se copia del almacenamiento a la RAM."
+    ],
+    "tipos": [
+      "Los dos principales son el disco duro mecánico (HDD), que guarda los datos magnéticamente en platos que giran, y la unidad de estado sólido (SSD), que los guarda en memoria flash sin partes móviles. El SSD es mucho más rápido y resistente a golpes; el HDD cuesta menos por gigabyte.",
+      "Por tecnología: magnético (disco duro, cinta), de estado sólido (SSD, memoria USB, tarjetas de memoria) y óptico (CD, DVD, Blu-ray). Por ubicación: interno, externo y en la nube.",
+      "Dentro de los SSD hay dos formatos que importan. Los SATA, que usan el mismo cable que un disco duro y heredan su límite de velocidad, y los NVMe, que se conectan directo al bus PCI Express y son varias veces más rápidos. [VERIFICAR]"
+    ],
+    "funcionamiento": [
+      "Un disco duro guarda los datos magnetizando puntos diminutos en platos que giran a miles de revoluciones por minuto, mientras un brazo con cabezas de lectura se mueve para alcanzarlos. Ese movimiento físico es la razón de su lentitud: hay que esperar a que el plato gire hasta la posición correcta.",
+      "Un SSD guarda cada bit como carga eléctrica atrapada en una celda de memoria flash. No hay nada que gire ni que se mueva, así que puede acceder a cualquier dato casi instantáneamente. En cambio, cada celda soporta un número limitado de escrituras.",
+      "En los dos casos el sistema operativo no ve platos ni celdas, sino una lista ordenada de bloques numerados. Un sistema de archivos, como NTFS o ext4, lleva el índice de qué bloques forman cada archivo y en qué carpeta está."
+    ],
+    "utilidad": [
+      "Sirve para que tu trabajo siga existiendo después de apagar la computadora. Es la única parte del equipo cuyo contenido es verdaderamente tuyo y, por lo mismo, la única que de verdad conviene respaldar.",
+      "Su velocidad determina cuánto tardan en arrancar el sistema y los programas. Cambiar un disco duro por un SSD es, con diferencia, la mejora que más se nota en un equipo viejo, más que ampliar la RAM o cambiar el procesador.",
+      "Importa entender la diferencia con la RAM para no perder trabajo: mientras no guardes un archivo, solo existe en la memoria volátil, y un corte de luz se lo lleva."
+    ],
+    "dato_curioso": [
+      "El primer disco duro comercial fue el IBM 350, de 1956. Pesaba cerca de una tonelada, era del tamaño de dos refrigeradores y guardaba unos 3.75 megabytes, menos que una sola foto de celular. [VERIFICAR]",
+      "Los SSD tienen un número limitado de escrituras por celda, así que su controlador reparte el desgaste moviendo los datos por dentro para que ninguna celda se gaste antes que las demás. La técnica se llama nivelación de desgaste. [VERIFICAR]",
+      "Las cintas magnéticas, que parecen una tecnología muerta, siguen usándose hoy para respaldos de muy largo plazo. Son lentísimas para buscar un archivo, pero baratas, duraderas y no se pueden borrar desde la red."
+    ]
+  },
+  "tarjeta_madre": {
+    "definicion": [
+      "La tarjeta madre es la placa principal donde se conectan todos los componentes: el procesador, la memoria, el almacenamiento y las tarjetas de expansión. Es la que permite que todas las piezas se comuniquen entre sí.",
+      "También se le llama placa madre o motherboard. Es el circuito impreso grande que ocupa el fondo del gabinete y que sirve de base y de sistema de comunicaciones para el resto del hardware.",
+      "Piensa en ella como la red de calles de una ciudad: no es ningún edificio en particular, pero sin ella ningún edificio podría comunicarse con otro. Esas calles se llaman buses."
+    ],
+    "funcionamiento": [
+      "Lleva impresas rutas de cobre llamadas buses, por donde viajan los datos, las direcciones y las señales de control entre los componentes. El chipset coordina ese tráfico y decide quién habla con quién y cuándo.",
+      "Tiene un conjunto de conectores con funciones fijas: el zócalo del procesador, las ranuras de memoria, las ranuras PCI Express para tarjetas, los conectores SATA y M.2 para almacenamiento y los puertos externos. Cada uno está cableado a una parte específica del chipset.",
+      "Guarda además un programa pequeño en un chip de memoria no volátil, el BIOS o UEFI, que es lo primero que se ejecuta al encender. Ese programa revisa que el hardware esté presente y después carga el sistema operativo desde el almacenamiento."
+    ],
+    "tipos": [
+      "Se clasifican por tamaño, lo que se llama factor de forma: ATX es la grande y estándar, Micro-ATX es intermedia y Mini-ITX es la compacta, para gabinetes pequeños. El tamaño determina cuántas ranuras de expansión y de memoria tiene.",
+      "También se distinguen por el zócalo del procesador que admiten, que determina qué familia de CPU se le puede poner, y por su chipset, que define qué funciones adicionales ofrece.",
+      "En equipos portátiles y teléfonos no hay tarjetas madre intercambiables: la placa se diseña a medida del aparato y el procesador suele venir soldado, por eso no se pueden actualizar componentes."
+    ],
+    "utilidad": [
+      "Sirve para conectar y coordinar todo. Además, es la que define qué se le puede poner al equipo: cuánta memoria acepta, qué procesadores admite y cuántas tarjetas o discos le caben.",
+      "Importa al momento de armar o ampliar una computadora, porque es el componente que limita a los demás. Un procesador nuevo no sirve si el zócalo de la tarjeta madre no lo acepta.",
+      "También es importante por los puertos: el USB, la red, el audio y el video que usas todos los días salen de ella."
+    ]
+  },
+  "gpu": {
+    "definicion": [
+      "La GPU, o unidad de procesamiento gráfico, es un procesador especializado en hacer muchísimos cálculos sencillos al mismo tiempo. Nació para dibujar gráficos, pero hoy también se usa para inteligencia artificial y cálculo científico.",
+      "Es el chip de la tarjeta gráfica. A diferencia del procesador principal, que tiene pocos núcleos muy potentes, la GPU tiene miles de núcleos simples que trabajan en paralelo.",
+      "Es un procesador hecho para la repetición masiva. Si hay que aplicar la misma operación a dos millones de píxeles, la GPU la hace en todos casi a la vez, mientras un CPU los iría recorriendo en grupos pequeños."
+    ],
+    "funcionamiento": [
+      "Trabaja en paralelo: divide la tarea en miles de piezas iguales y las reparte entre sus núcleos, que ejecutan todos la misma instrucción sobre datos distintos. Ese esquema se llama SIMD, una instrucción y múltiples datos.",
+      "Para dibujar una escena en 3D sigue una secuencia llamada cadena de renderizado: transforma los vértices de los objetos al punto de vista de la cámara, descubre qué píxeles cubre cada triángulo y calcula el color de cada píxel. Son millones de operaciones independientes, perfectas para repartir.",
+      "Tiene su propia memoria de video (VRAM), muy rápida y cercana al chip, porque mover tantos datos por el bus principal sería demasiado lento. El procesador le manda las órdenes y la GPU trabaja de forma bastante autónoma."
+    ],
+    "utilidad": [
+      "Sirve para todo lo que implique repetir el mismo cálculo sobre muchísimos datos: videojuegos, edición de video, modelado 3D, simulaciones y, muy especialmente, entrenar modelos de inteligencia artificial.",
+      "Importa porque hay tareas en las que es entre decenas y cientos de veces más rápida que un procesador normal. El entrenamiento de las redes neuronales modernas sería inviable sin ellas: es básicamente multiplicar matrices enormes, que es justo lo que una GPU hace mejor.",
+      "No sirve para todo. En tareas que son una cadena de pasos dependientes, donde cada resultado hace falta para el siguiente, la GPU no aporta nada y el procesador principal es mejor."
+    ],
+    "tipos": [
+      "Por ubicación hay dos clases. La GPU integrada viene dentro del procesador, comparte la RAM del sistema y consume poco. La dedicada es un chip aparte en su propia tarjeta, con su propia memoria, y es mucho más potente.",
+      "Por destino: gráficas de consumo para juegos, gráficas profesionales para diseño e ingeniería, y aceleradores de centro de datos, que ni siquiera tienen salida de video porque solo se usan para cálculo e inteligencia artificial.",
+      "Los fabricantes principales de GPU dedicadas son NVIDIA y AMD, e Intel entró más recientemente a ese mercado. En móviles predominan los diseños de Qualcomm, ARM y Apple. [VERIFICAR]"
+    ]
+  },
+  "perifericos": {
+    "definicion": [
+      "Los periféricos son los dispositivos que se conectan a la computadora para comunicarla con el exterior. El teclado y el mouse le dan información, la pantalla y las bocinas la entregan, y todos juntos hacen posible que una persona la use.",
+      "Son el hardware que no forma parte del núcleo de procesamiento pero permite la entrada y la salida de información. La computadora podría calcular sin ellos, pero nadie podría darle órdenes ni ver los resultados.",
+      "Son los sentidos y la voz de la computadora. Por los periféricos de entrada percibe el mundo y por los de salida se expresa."
+    ],
+    "tipos": [
+      "Se clasifican en tres grupos. De entrada: teclado, mouse, micrófono, cámara, escáner. De salida: monitor, bocinas, impresora, proyector. Y de entrada y salida a la vez: pantalla táctil, memoria USB, tarjeta de red, audífonos con micrófono.",
+      "Algunos autores agregan una cuarta categoría, los periféricos de almacenamiento, como las memorias USB y los discos externos, porque guardan información además de recibirla y entregarla.",
+      "Otra distinción práctica es por el tipo de conexión. Los alámbricos se enchufan por USB, HDMI o el conector de audio; los inalámbricos usan Bluetooth, wifi o radiofrecuencia con su propio receptor. La diferencia importa para la latencia: un cable siempre responde mas rapido que una conexión inalambrica."
+    ],
+    "ejemplos": [
+      "De entrada: teclado, mouse, micrófono, cámara web, escáner, lector de huella, palanca de juego. De salida: monitor, bocinas, audífonos, impresora, proyector. De entrada y salida: pantalla táctil, memoria USB, tarjeta de red.",
+      "Los más comunes son el teclado, el mouse y el monitor: con esos tres se puede usar una computadora completa. A partir de ahí se agregan según la necesidad: impresora, cámara, tableta de dibujo, micrófono.",
+      "Un control de videojuegos, un lector de código de barras, un sensor de temperatura y una impresora 3D son todos periféricos, aunque no se parezcan en nada entre sí."
+    ],
+    "funcionamiento": [
+      "Cada periférico habla su propio idioma físico, así que necesita un traductor. Un controlador, que es software, convierte las señales del dispositivo en datos que el sistema operativo entiende, y al revés.",
+      "Se conectan por un puerto (USB, HDMI, Bluetooth) y el sistema operativo los detecta y carga su controlador. A partir de ahí, las aplicaciones no hablan con el dispositivo directamente: le piden al sistema operativo, que es lo que permite que cualquier programa funcione con cualquier teclado.",
+      "Por dentro convierten entre magnitudes físicas y números. Un micrófono mide la presión del aire miles de veces por segundo y la convierte en números; una bocina hace exactamente el proceso inverso."
+    ],
+    "utilidad": [
+      "Sirven para que la computadora y el mundo real se comuniquen. Sin ellos, el equipo podría calcular pero no habría forma de darle datos ni de conocer los resultados.",
+      "Importan porque son la parte del sistema que la gente toca, y por eso determinan en gran medida si una computadora es cómoda o incómoda de usar. Un teclado malo arruina un equipo potente.",
+      "Su utilidad más amplia es la accesibilidad: lectores de pantalla, teclados adaptados, conmutadores y sintetizadores de voz son periféricos que hacen que una computadora pueda usarla alguien con discapacidad visual o motriz."
+    ]
+  },
+  "precursores": {
+    "definicion": [
+      "Los precursores de la computación son las personas y las máquinas que prepararon el camino antes de que existiera la electrónica. Van desde el ábaco hasta las máquinas mecánicas del siglo XIX, y entre sus figuras clave están Blaise Pascal, Charles Babbage y Ada Lovelace. [VERIFICAR]",
+      "Son los inventos y pensadores que plantearon la idea de calcular con máquinas siglos antes de que fuera posible hacerlo con electricidad. Su aporte no fue tecnológico sino conceptual: la noción de que el cálculo se puede automatizar. [VERIFICAR]",
+      "Se llama así a la etapa mecánica de la computación. Son máquinas de engranajes, palancas y tarjetas perforadas que ya hacían lo que después harían los circuitos: seguir un procedimiento paso a paso sin intervención humana. [VERIFICAR]"
+    ],
+    "historia": [
+      "La secuencia va así: el ábaco, usado desde la antigüedad para contar; la Pascalina de Blaise Pascal en 1642, que sumaba y restaba con engranajes; la máquina de Leibniz, que además multiplicaba; el telar de Jacquard en 1804, que se programaba con tarjetas perforadas; y las máquinas de Charles Babbage, ya en el siglo XIX. [VERIFICAR]",
+      "Charles Babbage diseñó en 1837 la Máquina Analítica, que tenía ya las partes de una computadora moderna: una unidad de cálculo, una memoria, entrada por tarjetas perforadas y salida impresa. No logró construirla por limitaciones de fabricación y de financiamiento de su época. [VERIFICAR]",
+      "Ada Lovelace, matemática y colaboradora de Babbage, escribió en 1843 unas notas sobre la Máquina Analítica que incluían un procedimiento para calcular números de Bernoulli. Por eso se la considera la primera persona en escribir un programa, y fue quien vio que la máquina podría manipular símbolos, no solo números. [VERIFICAR]"
+    ],
+    "utilidad": [
+      "Estudiarlos sirve para ver que la computación es una idea antes que un aparato. Babbage y Lovelace describieron una computadora programable un siglo antes de que la electrónica permitiera construirla.",
+      "Importan porque muestran de dónde vienen conceptos que seguimos usando: el programa almacenado, las instrucciones condicionales y los bucles aparecen ya en los diseños del siglo XIX. [VERIFICAR]",
+      "También sirven como advertencia histórica: tener la idea correcta no basta si la tecnología de fabricación no está lista. La Máquina Analítica era correcta en el diseño e imposible en la práctica de su tiempo."
+    ],
+    "dato_curioso": [
+      "El telar de Jacquard, de 1804, se programaba con tarjetas perforadas para tejer dibujos complicados. Esas mismas tarjetas perforadas se usaron después en censos y en las primeras computadoras: la industria textil le dio a la computación su primer medio de programación. [VERIFICAR]",
+      "La Máquina Diferencial de Babbage se construyó finalmente, pero casi dos siglos después: el Museo de Ciencias de Londres la armó siguiendo sus planos originales, y funcionó. El diseño era correcto, le faltaba la manufactura de su época. [VERIFICAR]",
+      "Ada Lovelace era hija del poeta Lord Byron. Fue ella, y no Babbage, quien se dio cuenta de que la máquina podría trabajar con cualquier cosa representable como símbolos (música, por ejemplo) y no solo con números. [VERIFICAR]"
+    ]
+  },
+  "alan_turing": {
+    "definicion": [
+      "Alan Turing fue un matemático británico, considerado uno de los fundadores de la informática y de la inteligencia artificial. Definió el modelo teórico de lo que una computadora puede calcular y trabajó descifrando los códigos alemanes durante la Segunda Guerra Mundial. [VERIFICAR]",
+      "Fue el matemático que formalizó qué significa calcular. Su máquina de Turing, de 1936, es un modelo teórico, no un aparato, y sigue siendo la base para decidir qué problemas una computadora puede resolver y cuáles no. [VERIFICAR]",
+      "Turing es a la computación lo que Euclides a la geometría: no construyó las máquinas, estableció los fundamentos de lo que son capaces de hacer. También propuso la primera forma concreta de preguntar si una máquina piensa. [VERIFICAR]"
+    ],
+    "historia": [
+      "En 1936 publicó el artículo donde aparece la máquina de Turing y demuestra que hay problemas que ninguna computadora podrá resolver nunca. Durante la guerra trabajó en Bletchley Park descifrando los mensajes cifrados con la máquina Enigma, y en 1950 propuso la prueba de Turing. Murió en 1954. [VERIFICAR]",
+      "Su trabajo en Bletchley Park ayudó a descifrar las comunicaciones de la marina alemana; se estima que acortó la guerra, aunque la cifra exacta de cuánto se discute entre historiadores. Fue perseguido judicialmente por su homosexualidad, y recibió un perdón oficial del gobierno británico décadas después de su muerte. [VERIFICAR]",
+      "La secuencia es: 1936, la máquina de Turing y el problema de la parada; 1939 a 1945, criptoanálisis de Enigma; 1950, el artículo donde propone la prueba de Turing para la inteligencia de las máquinas. [VERIFICAR]"
+    ],
+    "utilidad": [
+      "Su aporte sirve de cimiento teórico: gracias a él sabemos que hay un límite a lo que cualquier computadora puede calcular, por potente que sea, y ese límite no es tecnológico sino matemático.",
+      "La prueba de Turing sigue siendo útil como punto de partida para discutir la inteligencia artificial, aunque hoy se la critica mucho: mide la capacidad de imitar a una persona en conversación, que no es lo mismo que comprender.",
+      "Importa también como referencia ética en la historia de la ciencia: su persecución y su muerte son un recordatorio de lo que se pierde cuando se margina a las personas por quienes son."
+    ],
+    "dato_curioso": [
+      "La máquina de Turing no es un aparato, es un experimento mental: una cinta infinita, un cabezal que lee y escribe símbolos y una tabla de reglas. Con algo tan simple se puede calcular cualquier cosa que cualquier computadora pueda calcular. [VERIFICAR]",
+      "Turing demostró que existe un problema sin solución algorítmica: el problema de la parada, que consiste en decidir si un programa cualquiera terminará o se quedará dando vueltas para siempre. Ningún programa puede resolverlo en todos los casos. [VERIFICAR]",
+      "Además de matemático, era corredor de fondo de alto nivel y llegó a tiempos cercanos a los de nivel olímpico en maratón. Contaba que corría los kilómetros entre su casa y el trabajo para despejarse. [VERIFICAR]"
+    ]
+  },
+  "eniac": {
+    "definicion": [
+      "El ENIAC fue una de las primeras computadoras electrónicas de propósito general, terminada en 1945 en la Universidad de Pensilvania. Usaba bulbos en lugar de piezas mecánicas, lo que la hacía miles de veces más rápida que todo lo anterior. [VERIFICAR]",
+      "Siglas de Electronic Numerical Integrator and Computer. Fue construida por John Presper Eckert y John Mauchly para calcular tablas de tiro de artillería del ejército de Estados Unidos, y marcó el paso de la computación mecánica a la electrónica. [VERIFICAR]",
+      "Era una máquina enorme, de unas 30 toneladas y cerca de 18 000 bulbos, que ocupaba una habitación completa. Se la considera el inicio de la primera generación de computadoras. [VERIFICAR]"
+    ],
+    "historia": [
+      "Se desarrolló en secreto durante la Segunda Guerra Mundial y se presentó públicamente en 1946. Su propósito original era calcular trayectorias de proyectiles, un trabajo que a una persona con calculadora le tomaba horas y que el ENIAC hacía en segundos. [VERIFICAR]",
+      "Programarlo no era escribir código: había que reconfigurar físicamente cables y conmutadores, y un cambio de programa podía llevar días. Ese problema motivó la idea del programa almacenado en memoria, que es como funcionan todas las computadoras desde entonces. [VERIFICAR]",
+      "Hubo máquinas anteriores con otras características: la Z3 de Konrad Zuse en Alemania era programable pero electromecánica, y la Colossus británica era electrónica pero de propósito específico. Por eso al ENIAC se le suele llamar la primera electrónica de propósito general, con todas esas aclaraciones. [VERIFICAR]"
+    ],
+    "dato_curioso": [
+      "Las primeras programadoras del ENIAC fueron seis mujeres (entre ellas Jean Bartik y Betty Holberton) que aprendieron a programarlo estudiando sus diagramas, sin manuales ni lenguajes de programación, porque no existían. Durante décadas su trabajo quedó sin crédito. [VERIFICAR]",
+      "Se cuenta que al encenderlo bajaba la intensidad de las luces del barrio de Filadelfia donde estaba. Consumía del orden de 150 kilovatios. [VERIFICAR]",
+      "Sus bulbos se quemaban tan seguido que tenían técnicos dedicados a reemplazarlos. Esa fragilidad fue una de las razones por las que el transistor cambió todo. [VERIFICAR]"
+    ],
+    "utilidad": [
+      "Su importancia es histórica: demostró que la electrónica servía para computar, y que una máquina de propósito general podía atacar problemas distintos sin ser rediseñada.",
+      "Sirvió además para hacer evidente el problema que había que resolver después. Reprogramarlo era tan penoso que de ahí salió la arquitectura de programa almacenado, en la que las instrucciones viven en la memoria igual que los datos.",
+      "Estudiarlo sirve para dimensionar el avance: aquella máquina de 30 toneladas hacía menos operaciones por segundo que la calculadora de un teléfono actual. [VERIFICAR]"
+    ]
+  },
+  "generaciones": {
+    "definicion": [
+      "Las generaciones de computadoras son las etapas en que se divide su historia según la tecnología con la que estaban hechos sus circuitos: bulbos, transistores, circuitos integrados y microprocesadores. Cada salto las hizo más pequeñas, más rápidas y más baratas. [VERIFICAR]",
+      "Es una forma de ordenar la historia de la computación por su componente electrónico principal. No son fechas exactas ni fronteras limpias: es una clasificación didáctica, y los autores no coinciden del todo en los límites. [VERIFICAR]",
+      "Son los grandes períodos tecnológicos de las computadoras. Van del bulbo de los años cuarenta al microprocesador, y a veces se añade una quinta generación asociada a la inteligencia artificial y el procesamiento en paralelo. [VERIFICAR]"
+    ],
+    "tipos": [
+      "Primera generación (años cuarenta y cincuenta): bulbos o tubos de vacío; máquinas enormes, calientes y frágiles, como el ENIAC. Segunda (finales de los cincuenta y sesenta): transistores; mucho más pequeñas y confiables. Tercera (sesenta y setenta): circuitos integrados, varios transistores en un solo chip. Cuarta (desde los setenta): microprocesadores, toda la CPU en un chip, lo que hizo posible la computadora personal. [VERIFICAR]",
+      "A las cuatro clásicas se suele agregar una quinta generación, que no se define por un componente sino por una ambición: procesamiento en paralelo e inteligencia artificial. Es la más discutida de todas, porque el criterio cambia de tecnología a objetivo. [VERIFICAR]",
+      "El patrón de cada salto es el mismo: el componente se hace más pequeño, consume menos, falla menos y cuesta menos. De ahí salen la miniaturización y la caída de precios que llevaron la computación del laboratorio al bolsillo. [VERIFICAR]"
+    ],
+    "historia": [
+      "El cambio decisivo fue el transistor, inventado en los Laboratorios Bell en 1947, que reemplazó al bulbo por algo mucho más pequeño, confiable y de bajo consumo. Luego vino el circuito integrado, a finales de los cincuenta, que permitió poner muchos transistores juntos en una pastilla. [VERIFICAR]",
+      "En 1971 Intel presentó el 4004, considerado el primer microprocesador comercial: la unidad central completa en un solo chip. Eso abrió la puerta a la computadora personal en los años setenta y ochenta. [VERIFICAR]",
+      "La historia se puede leer como una sola tendencia sostenida: meter más transistores en menos espacio, década tras década. Esa tendencia se describió como ley de Moore, que no es una ley física sino una observación empírica sobre el ritmo de la industria. [VERIFICAR]"
+    ],
+    "dato_curioso": [
+      "El término bug, que usamos para los errores de programación, se asocia a un insecto real: en 1947 el equipo de Grace Hopper encontró una polilla atorada en un relé de la computadora Mark II y la pegó en el cuaderno de registro. La palabra ya se usaba antes en ingeniería, pero esa anécdota la fijó en la informática. [VERIFICAR]",
+      "La ley de Moore, formulada en 1965, predijo que el número de transistores por chip se duplicaría cada cierto número de meses. Se cumplió durante décadas, pero más como profecía autocumplida que como ley natural: la industria la tomó como meta de planeación. [VERIFICAR]",
+      "Las computadoras de la primera generación se programaban cableando y moviendo conmutadores. La idea de que las instrucciones puedan guardarse en la memoria, igual que los datos, es lo que hizo posible el software tal como lo conocemos. [VERIFICAR]"
+    ]
+  },
+  "pc": {
+    "definicion": [
+      "La computadora personal es una computadora pensada para que la use una sola persona, lo bastante barata y pequeña para estar en una casa o en un escritorio. Su aparición en los años setenta y ochenta sacó la computación de los centros de cómputo. [VERIFICAR]",
+      "Es el tipo de computadora de uso individual, por oposición a las grandes máquinas compartidas que la precedieron. Incluye tanto las de escritorio como las portátiles. [VERIFICAR]",
+      "Más que un avance técnico, fue un cambio de idea: dejar de considerar la computadora un recurso institucional costoso que se reparte por turnos, y tratarla como un objeto personal. [VERIFICAR]"
+    ],
+    "historia": [
+      "La etapa de los aficionados empieza con el Altair 8800 en 1975, que se vendía en kit para armar. Luego llegaron máquinas listas para usar como la Apple II en 1977 y la IBM PC en 1981, que estableció el estándar que después todos copiaron. [VERIFICAR]",
+      "La IBM PC de 1981 fue decisiva porque su arquitectura era abierta: otros fabricantes pudieron hacer equipos compatibles. De ahí salieron los clones, la competencia de precios y el dominio de la plataforma x86. [VERIFICAR]",
+      "El Macintosh de 1984 popularizó la interfaz gráfica con ventanas, iconos y mouse, que venía de investigaciones del centro de Xerox en Palo Alto. Antes de eso, usar una computadora era escribir comandos de texto. [VERIFICAR]"
+    ],
+    "utilidad": [
+      "Su aparición cambió quién podía usar una computadora. Pasó de ser un recurso de empresas, gobiernos y universidades a una herramienta de trabajo y estudio individual.",
+      "Sirvió para crear el mercado del software de consumo: cuando hay millones de máquinas iguales en manos de personas, vale la pena escribir programas para ellas. Esa escala es lo que hizo posible la industria del software. [VERIFICAR]",
+      "Importa porque es el antecedente directo del teléfono inteligente: la misma idea de computación personal, llevada un paso más allá. Entender la computadora personal explica por qué esperamos que un aparato sea nuestro, se configure a nuestro gusto y guarde nuestros datos."
+    ],
+    "dato_curioso": [
+      "La hoja de cálculo fue la aplicación que convenció a las empresas de comprar computadoras personales. VisiCalc, de 1979, hacía en minutos lo que un contador tardaba días en recalcular a mano, y por sí sola vendió una enorme cantidad de Apple II. [VERIFICAR]",
+      "El mouse se inventó bastante antes de que se volviera común: Douglas Engelbart lo presentó en 1968, en una demostración donde también mostró el hipertexto y la videoconferencia. Tardó más de quince años en llegar al escritorio de la gente. [VERIFICAR]",
+      "IBM permitió que su PC fuera copiable casi por descuido: subcontrató el sistema operativo y usó componentes de catálogo. Eso le costó el control de la plataforma que ella misma había creado. [VERIFICAR]"
+    ]
+  },
+  "internet_origen": {
+    "definicion": [
+      "Internet es una red de redes: millones de redes de computadoras conectadas entre sí que se entienden gracias a un conjunto común de reglas, los protocolos TCP/IP. No tiene dueño ni centro, y eso es parte de su diseño.",
+      "Es la infraestructura mundial que conecta computadoras para intercambiar datos. Conviene no confundirla con la web: internet es la red, y la web es uno de los servicios que funcionan sobre ella, como también el correo electrónico.",
+      "Es un acuerdo técnico más que una cosa. Lo que la hace funcionar es que todas las redes del mundo aceptaron hablar el mismo idioma para pasarse paquetes de datos, sin necesidad de una autoridad central que los dirija."
+    ],
+    "historia": [
+      "Su antecesora fue ARPANET, una red financiada por el departamento de defensa de Estados Unidos que conectó sus primeros nodos en 1969. La idea era conectar centros de investigación y compartir recursos de cómputo entre universidades. [VERIFICAR]",
+      "En 1983 ARPANET adoptó los protocolos TCP/IP, que es el momento en que empieza a existir internet tal como la conocemos: una red capaz de interconectar redes distintas. En 1989 Tim Berners-Lee propuso en el CERN la World Wide Web, y a partir de los años noventa el uso se volvió masivo. [VERIFICAR]",
+      "Es común escuchar que se diseñó para sobrevivir a un ataque nuclear. La realidad es más modesta: la conmutación de paquetes se investigó por robustez y por eficiencia en el uso de líneas costosas, y la motivación inmediata de ARPANET fue compartir recursos entre investigadores. [VERIFICAR]"
+    ],
+    "funcionamiento": [
+      "La información no viaja de un tirón: se parte en paquetes pequeños, cada uno con la dirección de destino. Los paquetes pueden tomar rutas distintas y llegar desordenados, y el protocolo TCP los vuelve a armar en el orden correcto y pide de nuevo los que se perdieron.",
+      "Cada dispositivo conectado tiene una dirección IP. Los enrutadores van pasando los paquetes de red en red, cada uno decidiendo solo el siguiente salto, sin conocer la ruta completa. Esa decisión local y distribuida es lo que permite que la red crezca sin límite central.",
+      "Cuando escribes una dirección, el sistema de nombres de dominio (DNS) traduce ese nombre a una dirección IP numérica. Después tu navegador pide la página con el protocolo HTTP y el servidor responde."
+    ],
+    "dato_curioso": [
+      "El primer mensaje enviado por ARPANET iba a ser la palabra login, pero el sistema se cayó después de las dos primeras letras. El primer mensaje de la historia de internet fue, por accidente, lo. [VERIFICAR]",
+      "Internet y la web no son lo mismo y hay veinte años de diferencia entre ellas: la red empezó a funcionar en 1969 y la web se propuso en 1989. El correo electrónico es más antiguo que la web. [VERIFICAR]",
+      "La web nació para resolver un problema concreto y modesto: que los físicos del CERN pudieran compartir documentos entre sistemas incompatibles. Berners-Lee la liberó sin patentarla, y esa decisión es una de las razones de que se extendiera tan rápido. [VERIFICAR]"
+    ]
+  },
+  "inteligencia_artificial": {
+    "definicion": [
+      "La inteligencia artificial es el área de la computación que busca que las máquinas resuelvan tareas que asociamos con la inteligencia humana: reconocer imágenes, entender lenguaje, tomar decisiones o jugar. No es una sola técnica, sino un conjunto grande de métodos distintos.",
+      "Es la disciplina que estudia cómo construir sistemas capaces de percibir su entorno y actuar para alcanzar un objetivo. Abarca desde reglas escritas a mano hasta modelos que aprenden de datos.",
+      "En la práctica, hoy la mayor parte de lo que llamamos inteligencia artificial son programas que encuentran patrones en muchísimos datos y los usan para predecir. No hay comprensión ni intención: hay estadística a gran escala."
+    ],
+    "tipos": [
+      "Una división clásica es por alcance. La IA estrecha o específica resuelve una tarea concreta, y es toda la que existe hoy. La IA general, capaz de cualquier tarea intelectual humana, es hipotética. Y la superinteligencia es especulación.",
+      "Por técnica se distinguen dos grandes enfoques. El simbólico, basado en reglas y lógica escritas por personas, que dominó hasta los años ochenta. Y el conexionista o de aprendizaje automático, basado en que el sistema ajuste sus parámetros a partir de datos, que es el que domina ahora.",
+      "Por tarea: visión por computadora, procesamiento de lenguaje natural, reconocimiento de voz, sistemas de recomendación, robótica y planificación. Este chatbot pertenece al procesamiento de lenguaje natural, en su variante más sencilla."
+    ],
+    "funcionamiento": [
+      "Depende del enfoque. En los sistemas basados en reglas, una persona escribe las condiciones y el programa las aplica. En los de aprendizaje automático, el programa recibe muchos ejemplos ya resueltos y ajusta sus parámetros internos hasta acertar en ellos, con la esperanza de acertar también en casos nuevos.",
+      "Lo que hace la mayoría de los sistemas actuales es estimar probabilidades. Ante una entrada nueva, calculan qué respuesta es más probable según los patrones que vieron en el entrenamiento, y devuelven la de mayor probabilidad.",
+      "Puedo explicarlo con mi propio caso, que es el más honesto. Yo recibí 400 frases de ejemplo, cada una con su etiqueta. Convertí cada frase en una lista de números según qué palabras contiene y un modelo matemático aprendió qué palabras pesan a favor de cada intención. Eso es todo: no entiendo lo que dices, calculo a qué categoría se parece más."
+    ],
+    "utilidad": [
+      "Sirve para automatizar tareas donde las reglas son demasiado difusas para escribirlas a mano. Nadie puede enumerar todas las reglas que distinguen la foto de un gato de la de un perro, pero un sistema puede aprenderlas con suficientes ejemplos.",
+      "Se usa hoy en traducción, diagnóstico médico de apoyo, detección de fraude, recomendaciones, conducción asistida y búsqueda. Su ventaja es la escala: puede revisar millones de casos sin cansarse.",
+      "Importa conocer también sus límites. Hereda los sesgos de los datos con que se entrenó, no explica sus decisiones con facilidad y falla de maneras raras ante situaciones que no se parecen a nada de lo que vio."
+    ],
+    "historia": [
+      "El término inteligencia artificial se acuñó en 1956, en una reunión de investigadores en el Dartmouth College. Las primeras décadas se dominaron por el enfoque de reglas y lógica, con mucho optimismo sobre lo pronto que se resolvería el problema. [VERIFICAR]",
+      "Hubo dos períodos de desilusión y recorte de fondos, llamados inviernos de la IA, cuando los resultados no alcanzaron las promesas. El resurgimiento llegó con el aprendizaje profundo, apoyado en tres cosas que antes no existían: muchísimos datos, GPU para calcular y mejores algoritmos de entrenamiento. [VERIFICAR]",
+      "La idea es anterior al nombre: Alan Turing ya se preguntaba en 1950 si una máquina podía pensar, y propuso una prueba conversacional para decidirlo. [VERIFICAR]"
+    ],
+    "actualidad": [
+      "A finales de 2026 la inteligencia artificial está dominada por los modelos grandes de lenguaje y los modelos multimodales, que trabajan con texto, imagen, audio y video a la vez. El debate público se ha movido de si funciona a cómo regularla, cuánta energía consume y qué hacer con su efecto en el empleo. [VERIFICAR]",
+      "El panorama a finales de 2026 tiene dos tendencias claras: modelos cada vez más grandes por un lado, y modelos pequeños y eficientes que corren en el propio dispositivo por el otro. También hay mucho trabajo en agentes, es decir sistemas que no solo responden sino que ejecutan tareas de varios pasos. [VERIFICAR]",
+      "Hacia dónde va a finales de 2026, con toda la prudencia de que las predicciones en este campo envejecen muy rápido: más integración en herramientas de uso diario, más regulación, y una discusión abierta sobre evaluación y confiabilidad, porque medir qué tan bueno es un modelo resultó más difícil de lo esperado. [VERIFICAR]"
+    ],
+    "dato_curioso": [
+      "El primer programa que superó a los campeones humanos en un juego complejo no fue el ajedrez sino las damas. Y en el ajedrez, cuando Deep Blue venció a Kaspárov en 1997, no lo hizo pensando como un humano: evaluaba muchísimas más posiciones por segundo. [VERIFICAR]",
+      "Hay una regla informal llamada paradoja de Moravec: lo que a las personas nos resulta difícil (jugar ajedrez, integrar funciones) le resulta fácil a las máquinas, y lo que a nosotros nos resulta trivial (caminar por una habitación desordenada, reconocer una cara de perfil) les resulta muy difícil. [VERIFICAR]",
+      "Yo mismo soy un ejemplo útil de lo poco que hace falta para parecer inteligente: 400 frases y un modelo lineal bastan para sostener una conversación sobre un tema cerrado. No entiendo nada de lo que me dices, solo mido parecidos."
+    ]
+  },
+  "aprendizaje_automatico": {
+    "definicion": [
+      "El aprendizaje automático, o machine learning, es la rama de la inteligencia artificial donde el programa no recibe reglas escritas, sino ejemplos. A partir de ellos ajusta sus parámetros hasta encontrar patrones que le permitan responder ante casos nuevos.",
+      "Es el enfoque de programar mostrando en lugar de programar diciendo. En vez de escribir las condiciones para reconocer una pregunta de definición, le das al sistema cien preguntas de definición etiquetadas y él deduce qué tienen en común.",
+      "Es, en el fondo, estadística aplicada a gran escala: ajustar una función a unos datos de forma que también funcione con datos que no vio. La palabra aprender es una metáfora cómoda, no una descripción literal."
+    ],
+    "tipos": [
+      "Hay tres grandes tipos. Supervisado: los ejemplos vienen con la respuesta correcta, como en este chatbot. No supervisado: no hay respuestas, el sistema busca estructura por su cuenta, como al agrupar clientes parecidos. Y por refuerzo: el sistema actúa, recibe premio o castigo y ajusta su conducta, como al aprender a jugar.",
+      "Dentro del supervisado, dos tareas. Clasificación, cuando la respuesta es una categoría de una lista cerrada (es lo que hago yo: elegir una de 16 intenciones). Y regresión, cuando la respuesta es un número continuo, como predecir un precio.",
+      "También se distingue por la técnica: regresión logística, máquinas de vectores de soporte, árboles de decisión, bosques aleatorios y redes neuronales. Las redes neuronales profundas son solo una de las opciones, no todo el campo."
+    ],
+    "funcionamiento": [
+      "Tiene tres pasos. Primero se representan los datos como números, porque el modelo solo sabe calcular. Después se entrena: el modelo hace predicciones, se mide su error y se ajustan sus parámetros para reducirlo, repitiendo muchas veces. Y al final se evalúa con datos que nunca vio, que es la única medida honesta de si aprendió o solo memorizó.",
+      "La parte delicada es no memorizar. Un modelo que acierta perfectamente en sus ejemplos de entrenamiento y falla en los nuevos ha sobreajustado: aprendió el ruido de esos datos concretos en lugar de la regla general. Por eso se separa siempre un conjunto de prueba y no se toca hasta el final.",
+      "En mi caso funcionó así: cada frase se convirtió en un vector donde cada posición indica el peso de una palabra o de una secuencia de letras. El modelo aprendió un coeficiente por cada palabra y cada intención, y para clasificar suma esos coeficientes y ve qué intención gana."
+    ],
+    "utilidad": [
+      "Sirve cuando las reglas existen pero no se pueden escribir. Reconocer voz, detectar fraude, filtrar correo basura y traducir son problemas donde nadie puede enumerar las condiciones, pero hay montañas de ejemplos.",
+      "Importa porque cambia el trabajo del programador: en lugar de escribir la lógica, hay que conseguir datos buenos, representarlos bien y medir con honestidad. La calidad del resultado depende más de los datos que del algoritmo.",
+      "Conviene conocer también cuándo NO usarlo. Si las reglas son claras y pocas, un programa normal es más barato, más rápido, más fácil de corregir y perfectamente explicable."
+    ],
+    "historia": [
+      "La idea viene de mediados del siglo XX: el perceptrón de Frank Rosenblatt, de 1957, ya era una red neuronal de una capa que aprendía de ejemplos. Un libro de 1969 de Minsky y Papert mostró sus límites y el interés en redes neuronales cayó por años. [VERIFICAR]",
+      "El algoritmo de retropropagación, popularizado en los años ochenta, permitió entrenar redes de varias capas. Pero el despegue real llegó mucho después, cuando hubo suficientes datos y suficiente poder de cálculo con GPU, alrededor de 2012. [VERIFICAR]",
+      "La historia del campo es un buen ejemplo de cómo una idea puede ser correcta y prematura: casi todos los conceptos del aprendizaje profundo existían décadas antes de que fueran prácticos. [VERIFICAR]"
+    ],
+    "actualidad": [
+      "A finales de 2026 el aprendizaje automático está dominado por el aprendizaje profundo y la arquitectura transformer, pero con un interés creciente en modelos eficientes: lograr lo mismo con menos datos, menos parámetros y menos energía. También gana peso el aprendizaje por refuerzo aplicado al ajuste de modelos de lenguaje. [VERIFICAR]",
+      "Dos temas abiertos a finales de 2026: la interpretabilidad, es decir poder explicar por qué un modelo decidió lo que decidió, y la evaluación, porque medir de verdad la capacidad de un modelo resultó mucho más difícil que entrenarlo. [VERIFICAR]",
+      "Una tendencia práctica a finales de 2026 es llevar los modelos al dispositivo: que corran en el teléfono o la laptop en lugar de en un servidor, por privacidad, costo y latencia. [VERIFICAR]"
+    ]
+  },
+  "ia_generativa": {
+    "definicion": [
+      "La IA generativa es la que produce contenido nuevo: texto, imágenes, audio o video. Los modelos grandes de lenguaje (LLM) son su caso más conocido: generan texto prediciendo, una y otra vez, qué fragmento de palabra viene después.",
+      "Son modelos entrenados para generar, no para clasificar. Un clasificador elige una opción de una lista cerrada; un generador construye una salida nueva pieza por pieza, y por eso puede producir cosas que nadie escribió antes.",
+      "LLM significa modelo grande de lenguaje. Son redes neuronales con miles de millones de parámetros, entrenadas con cantidades enormes de texto, cuya tarea de entrenamiento es sorprendentemente simple: adivinar la siguiente palabra."
+    ],
+    "funcionamiento": [
+      "Un modelo de lenguaje parte el texto en fragmentos llamados tokens y, dado todo lo anterior, calcula la probabilidad de cada token posible como continuación. Elige uno, lo agrega y repite. Toda la aparente comprensión sale de hacer eso millones de veces con muy buenas probabilidades.",
+      "Se construyen con la arquitectura transformer, cuyo mecanismo central es la atención: para cada palabra, el modelo pesa cuánto importan todas las demás palabras del contexto. Eso le permite resolver referencias y mantener coherencia a lo largo de un texto.",
+      "El entrenamiento tiene dos fases. Primero el preentrenamiento, donde el modelo lee cantidades masivas de texto y solo aprende a predecir la siguiente palabra. Después el ajuste, donde se le enseña a seguir instrucciones y a comportarse de cierta manera, muchas veces usando retroalimentación humana."
+    ],
+    "utilidad": [
+      "Sirve para redactar, resumir, traducir, programar, explicar y conversar sobre temas abiertos. Su fuerza es la flexibilidad: no hay que entrenar uno nuevo para cada tarea.",
+      "Su límite más importante es que puede equivocarse con total seguridad. Como genera lo que resulta probable y no lo que consta como cierto, puede inventar datos, citas o referencias con una redacción impecable. A eso se le llama alucinación.",
+      "Conviene compararlo conmigo, porque la diferencia es justo lo que conviene entender. Yo no genero texto: elijo una respuesta escrita a mano por el equipo. Soy muchísimo más limitado, pero no puedo inventar nada, y cuando no sé algo lo digo en lugar de improvisar."
+    ],
+    "actualidad": [
+      "A finales de 2026 los modelos generativos son multimodales de forma habitual: el mismo modelo trabaja con texto, imágenes, audio y video. Lo que más se mueve es el uso de modelos como agentes, que planean y ejecutan tareas de varios pasos con herramientas, en lugar de solo responder. [VERIFICAR]",
+      "Los temas de discusión a finales de 2026 son los derechos de autor del material de entrenamiento, la detección de contenido generado, el consumo de energía de los centros de datos y la fiabilidad: cómo saber cuándo confiar en una respuesta. [VERIFICAR]",
+      "Una tendencia a finales de 2026 es la de los modelos pequeños. En lugar de ir siempre a lo más grande, se busca que modelos modestos y especializados corran en el propio dispositivo con buen desempeño en tareas concretas. [VERIFICAR]"
+    ],
+    "ejemplos": [
+      "Ejemplos de modelos generativos de texto: ChatGPT de OpenAI, Claude de Anthropic, Gemini de Google y Llama de Meta. De imagen: Stable Diffusion, Midjourney y DALL-E. Todos construyen su salida pieza por pieza, y por eso pueden producir cosas que nadie escribió antes. [VERIFICAR]",
+      "La IA generativa no es solo chat. Hay modelos que generan código, música, voz sintética, modelos 3D y video. Todos comparten la idea de construir la salida pieza por pieza. [VERIFICAR]",
+      "Si usaste un asistente que te escribió un correo, un corrector que reformuló tu párrafo o una aplicación que convirtió tu texto en imagen, usaste IA generativa. [VERIFICAR]"
+    ]
+  },
+  "nube": {
+    "definicion": [
+      "La computación en la nube es usar computadoras de alguien más a través de internet, en lugar de tener el equipo propio. Cuando guardas fotos en línea o un sitio vive en un servidor rentado, eso es la nube.",
+      "Es un modelo donde el cómputo y el almacenamiento se ofrecen como servicio y se pagan por uso, igual que la luz o el agua. No compras el servidor, rentas su capacidad el tiempo que la necesitas.",
+      "La frase la nube es un poco engañosa: no hay nada etéreo. Son centros de datos muy concretos, con miles de servidores físicos, aire acondicionado y un consumo eléctrico enorme, que pertenecen a alguien y están en algún país."
+    ],
+    "tipos": [
+      "Por modelo de servicio hay tres niveles. Infraestructura como servicio (IaaS): te rentan la máquina y tú instalas todo. Plataforma como servicio (PaaS): te dan el entorno listo y solo subes tu programa. Software como servicio (SaaS): usas la aplicación terminada, como el correo web.",
+      "Por modelo de despliegue: nube pública, compartida entre muchos clientes; nube privada, dedicada a una sola organización; e híbrida, que combina las dos para dejar los datos sensibles en casa y el resto afuera.",
+      "Hay además una tendencia llamada computación en el borde, que es la idea contraria: procesar los datos cerca de donde se generan en lugar de mandarlos a un centro de datos lejano, para ganar velocidad de respuesta."
+    ],
+    "utilidad": [
+      "Sirve para no tener que comprar y mantener servidores. Permite empezar pequeño, crecer de golpe si hace falta y pagar solo lo que se usa, lo cual baja mucho la barrera de entrada para un proyecto nuevo.",
+      "Su mayor ventaja es la elasticidad: si tu sitio recibe de pronto cien veces más visitas, puedes levantar más capacidad en minutos y quitarla después. Con servidores propios habría que comprar hardware para el pico y desperdiciarlo el resto del año.",
+      "Tiene desventajas reales que conviene nombrar: dependes de un proveedor y de tu conexión, los costos pueden crecer sin que lo notes, y tus datos están en una infraestructura que no controlas, con las implicaciones legales y de privacidad que eso trae."
+    ],
+    "funcionamiento": [
+      "Se basa en la virtualización: un servidor físico muy potente se divide en muchas máquinas virtuales independientes, y cada cliente recibe una. Así el proveedor aprovecha el hardware al máximo y tú obtienes algo que se comporta como una computadora propia.",
+      "Hoy se usan además contenedores, que son más ligeros que las máquinas virtuales porque comparten el núcleo del sistema operativo. Un orquestador decide en qué servidor físico corre cada contenedor y lo mueve si hace falta.",
+      "Lo que tú ves como un servicio siempre disponible es en realidad trabajo repartido entre muchas máquinas y varios centros de datos, con copias de los datos en distintos lugares. Si una máquina falla, otra toma su lugar sin que lo notes."
+    ],
+    "actualidad": [
+      "A finales de 2026 el crecimiento de la nube está muy marcado por la inteligencia artificial: la demanda de GPU para entrenar e inferir modelos es uno de los motores principales del gasto en centros de datos, con su consecuente discusión sobre consumo de energía y agua. [VERIFICAR]",
+      "Dos tendencias a finales de 2026: la computación en el borde, que acerca el procesamiento al usuario, y la preocupación por la dependencia de un solo proveedor, que empuja a arquitecturas que puedan moverse entre nubes. [VERIFICAR]",
+      "También hay a finales de 2026 un movimiento de regreso parcial: algunas empresas que lo habían llevado todo a la nube están trayendo de vuelta ciertas cargas a servidores propios por costo. No es una vuelta atrás general, pero muestra que la nube no siempre sale más barata. [VERIFICAR]"
+    ]
+  },
+  "computacion_cuantica": {
+    "definicion": [
+      "La computación cuántica usa propiedades de la física cuántica para calcular de una manera distinta. Su unidad es el cúbit, que a diferencia del bit no está solo en 0 o en 1, sino que puede estar en una combinación de los dos hasta que se mide.",
+      "Es un modelo de cómputo basado en superposición y entrelazamiento. No es una computadora normal más rápida: es una máquina que resuelve cierto tipo de problemas con un enfoque completamente diferente, y que para la mayoría de las tareas cotidianas no sirve de nada.",
+      "Es un campo todavía experimental. Existen máquinas reales y funcionan, pero son frágiles, pequeñas y propensas a errores. Conviene tener cuidado con lo que se promete sobre ellas."
+    ],
+    "funcionamiento": [
+      "Un cúbit puede estar en superposición, es decir en una combinación de 0 y 1 con cierta probabilidad para cada uno. Varios cúbits entrelazados forman un estado conjunto donde no se pueden describir por separado. Un algoritmo cuántico manipula esas probabilidades para que, al medir, la respuesta correcta sea la más probable.",
+      "La clave no es probar todas las respuestas a la vez, como suele decirse. Es usar interferencia: hacer que los caminos que llevan a respuestas equivocadas se cancelen entre sí y los que llevan a la correcta se refuercen. Al medir, el estado se colapsa a un solo valor.",
+      "El gran problema práctico es la decoherencia: el estado cuántico es tan delicado que cualquier vibración, calor o campo magnético lo destruye. Por eso estas máquinas se mantienen a temperaturas cercanas al cero absoluto y hace falta corrección de errores, que a su vez consume muchísimos cúbits."
+    ],
+    "utilidad": [
+      "Sirve para un conjunto reducido pero valioso de problemas: simular moléculas y materiales, ciertos problemas de optimización y la factorización de números grandes. No sirve para navegar, escribir ni jugar.",
+      "Su aplicación más citada es la simulación química, porque las moléculas son sistemas cuánticos y una computadora clásica las simula con mucho esfuerzo. Podría ayudar en diseño de materiales, catalizadores y fármacos.",
+      "Importa por un motivo incómodo: el algoritmo de Shor permitiría romper el cifrado que hoy protege las comunicaciones en internet. Por eso ya se está migrando a criptografía resistente a computadoras cuánticas, antes de que existan máquinas capaces de hacerlo. [VERIFICAR]"
+    ],
+    "actualidad": [
+      "A finales de 2026 la computación cuántica sigue en etapa experimental. Hay avances reales en corrección de errores y en el número de cúbits, pero no existe una máquina que resuelva un problema práctico mejor que las clásicas de forma indiscutible y sostenida. Conviene desconfiar de los anuncios demasiado entusiastas. [VERIFICAR]",
+      "El trabajo principal a finales de 2026 está en la corrección de errores, no en sumar cúbits: un cúbit lógico confiable requiere muchos cúbits físicos, y ese es el cuello de botella para llegar a algo útil. [VERIFICAR]",
+      "Mientras las máquinas maduran, a finales de 2026 ya está en marcha la migración a criptografía post-cuántica: algoritmos que resisten a un atacante con computadora cuántica, y que se están estandarizando y adoptando por precaución. [VERIFICAR]"
+    ],
+    "dato_curioso": [
+      "Los procesadores cuánticos actuales operan a temperaturas de milikelvin, más frías que el espacio exterior. Las fotos de esas máquinas, con forma de candelabro dorado, son en realidad el sistema de refrigeración: el chip es diminuto y está en la punta de abajo. [VERIFICAR]",
+      "No se puede copiar un estado cuántico: es un resultado demostrado, el teorema de no clonación. De ahí sale la criptografía cuántica, donde cualquier intento de espiar la comunicación la altera y se nota. [VERIFICAR]",
+      "Medir un cúbit lo destruye: al observarlo, deja de estar en superposición y queda en 0 o en 1. Por eso un algoritmo cuántico solo puede medir al final, y hay que diseñarlo para que en ese momento la respuesta correcta sea la probable."
+    ]
+  }
+}

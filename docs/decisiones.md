@@ -324,3 +324,141 @@ clasificador se entrena desde cero con estas frases.
 
 Fase 3: `respuestas.json`, `comparaciones.json` y `generales.json`. `temas.json`
 ya está hecho. Después, Fase 4: el entrenamiento.
+
+---
+
+## Fase 3 — Base de conocimiento
+
+**Fecha:** 2 de diciembre de 2026
+**Entregables:** `respuestas.json`, `comparaciones.json`, `generales.json`,
+`CONOCIMIENTO.md`, `src/conocimiento/base.py`, 39 pruebas nuevas
+
+### Qué se construyó
+
+| Archivo | Contenido |
+|---|---|
+| `data/conocimiento/respuestas.json` | 22 temas, 107 combinaciones tema+intención, **321 variantes** |
+| `data/conocimiento/comparaciones.json` | 16 pares, 48 variantes |
+| `data/conocimiento/generales.json` | 14 claves, 42 variantes |
+| `data/conocimiento/CONOCIMIENTO.md` | Inventario, criterios de redacción, qué falta verificar y con qué fuentes |
+| `src/conocimiento/base.py` | `BaseConocimiento` y `RegistroDeUso` |
+| `tests/test_base_conocimiento.py` | 39 pruebas: integridad del contenido y comportamiento de la clase |
+
+**411 respuestas escritas a mano en total.** Se superan los mínimos: cada tema
+tiene `definicion` más 2 intenciones (el promedio real es casi 5), hay 16
+comparaciones contra un mínimo de 10, y las 11 claves generales obligatorias
+están completas.
+
+### Decisión 16 — El contenido vive en JSON, no en código
+
+**Sencillo:** corregir una respuesta o agregar un tema es editar un archivo de
+texto. No hay que tocar Python ni reentrenar nada.
+
+**Técnico:** el clasificador aprende a reconocer **intenciones**, que es un
+problema de aprendizaje; el contenido de las respuestas es un **dato**. Separar
+las dos cosas significa que un integrante sin acceso al código puede mejorar
+las respuestas, y que un cambio de contenido no puede romper el modelo.
+`BaseConocimiento` es la única puerta de entrada a esos archivos: el gestor de
+diálogo le pregunta a ella y nunca abre un JSON por su cuenta.
+
+### Decisión 17 — Las claves de comparación se ordenan alfabéticamente
+
+**Sencillo:** la comparación entre RAM y disco duro se guarda una sola vez, no
+dos.
+
+**Técnico:** `clave_par()` ordena los dos ids antes de unirlos con `|`, así que
+"RAM y disco" y "disco y RAM" producen la misma clave `almacenamiento|ram`. Sin
+eso habría que guardar los 16 pares dos veces, o arriesgarse a que la mitad de
+las preguntas no encontraran respuesta. Hay una prueba que falla si una clave
+del JSON no está ordenada, porque una clave mal ordenada queda **inalcanzable**
+sin dar ningún error visible.
+
+### Decisión 18 — `RegistroDeUso` evita repetir variantes
+
+**Sencillo:** el bot recuerda qué respuestas acaba de dar y escoge otra.
+
+**Técnico:** la especificación pide 3 variantes por combinación. Si se eligiera
+al azar entre las 3, repetiría la misma una de cada tres veces. `RegistroDeUso`
+recuerda las últimas `MEMORIA_VARIANTES` (2) usadas por clave y las evita
+mientras queden otras; al agotarlas, reinicia el registro de esa clave. Usa un
+`random.Random` con semilla fija, de modo que la elección es reproducible y se
+puede escribir una prueba sobre ella.
+
+### Decisión 19 — El bot se explica a sí mismo como ejemplo
+
+En `inteligencia_artificial.funcionamiento`,
+`aprendizaje_automatico.funcionamiento`, `ia_generativa.utilidad` y las claves
+`sobre_el_bot`, el bot usa su propio funcionamiento como caso de estudio:
+
+> "Yo recibí 400 frases de ejemplo, cada una con su etiqueta. (…) Eso es todo:
+> no entiendo lo que dices, calculo a qué categoría se parece más."
+
+Es deliberado y es el momento más valioso de la demo: permite explicar la
+diferencia entre un clasificador TF-IDF y un modelo de lenguaje señalando el
+sistema que está en pantalla. Una prueba verifica que `sobre_el_bot` mencione
+que es un clasificador y niegue ser un modelo de lenguaje.
+
+### Decisión 20 — Se desmienten mitos a propósito
+
+Varias respuestas corrigen afirmaciones muy repetidas y falsas o exageradas:
+que internet se diseñó para sobrevivir a un ataque nuclear, que una computadora
+cuántica prueba todas las respuestas a la vez, que el ENIAC fue sin matices la
+primera computadora, que la ley de Moore es una ley física, y que internet y la
+web son lo mismo. Un tutor que repite mitos hace daño, y estos son justo los que
+un profesor puede preguntar.
+
+### Decisión 21 — Desviación consciente del criterio de longitud
+
+La especificación pide respuestas **de 2 a 4 oraciones**. La prueba automática
+acepta **de 1 a 5 oraciones y de 22 a 75 palabras**, y es una desviación
+consciente, no un descuido.
+
+El motivo: 47 respuestas de `tipos` y `ejemplos` son enumeraciones, y en
+español natural una enumeración es una sola oración larga. Partirla para
+cumplir la letra de la regla produce frases peores ("Hay tres tipos. Son A, B y
+C.") que la enumeración con punto y coma. Se decidió cumplir el **propósito** de
+la regla (ni escueta ni muro de texto) y medirlo en palabras, que es lo que de
+verdad protege de los dos extremos. Queda documentado en `CONOCIMIENTO.md` §5.
+
+Las dos respuestas que sí estaban genuinamente cortas (17 y 20 palabras) se
+reescribieron.
+
+### Lo que las pruebas encontraron
+
+| Hallazgo | Corrección |
+|---|---|
+| Clave de intención inventada: `diferencias_con_este_bot` en `ia_generativa`. El clasificador solo puede producir una de las 16 intenciones, así que ese contenido era **inalcanzable** | Retirada; su contenido pasó a `generales.sobre_el_bot_vs_llm` |
+| `inteligencia_artificial.actualidad[2]` no llevaba referencia temporal, lo que viola la regla del proyecto | Se le agregó "a finales de 2026" |
+| 4 respuestas por debajo del mínimo de palabras | Reescritas |
+
+### Verificación pendiente: 119 marcas de `[VERIFICAR]`
+
+**119 de las 411 variantes (29 %) están marcadas.** La marca significa que
+contienen una fecha, una cifra o una afirmación histórica que un humano debe
+confirmar con fuentes.
+
+Dos pruebas automáticas lo vigilan: una falla si un texto tiene un año concreto
+sin marcar, y otra falla si una respuesta de `actualidad` no lleva `[VERIFICAR]`
+o no lleva referencia temporal explícita.
+
+`CONOCIMIENTO.md` §4 trae el procedimiento, el orden de preferencia de fuentes
+(primarias, museos e instituciones, libros de texto establecidos, y wikis solo
+como punto de partida) y una tabla vacía para registrar cada verificación.
+**Ninguna de las 119 se ha verificado todavía.** Las marcas que queden el día
+de la entrega son honestas: dicen "esto no lo hemos corroborado", que es mejor
+que afirmarlo sin respaldo.
+
+### Decisión 22 — Tres claves generales añadidas
+
+A las 11 obligatorias se sumaron `aclaracion_opciones` (regla R5: "¿quieres X o
+Y?"), `sin_comparacion` (regla R7: el par no existe) y `sobre_el_bot_vs_llm`.
+Las dos primeras las necesitan reglas del gestor que no tenían clave propia en
+la especificación; sin ellas, R5 y R7 no tendrían con qué responder.
+
+### Siguiente paso
+
+Fase 4: `src/modelo/entrenar.py`. El preprocesamiento ya está hecho desde la
+Fase 2, así que falta construir el `Pipeline` con el `FeatureUnion`, comparar
+regresión logística contra SVM lineal calibrada con `GridSearchCV`, calcular el
+umbral de confianza con `cross_val_predict` sobre train y guardar
+`pipeline.joblib` y `metadata.json`.
