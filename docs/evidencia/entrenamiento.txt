@@ -16,14 +16,14 @@ Validacion cruzada: StratifiedKFold(5, shuffle=True, random_state=42) - identica
     F1 macro   0.7420 +/- 0.0232
     accuracy   0.7450 +/- 0.0322
     log-loss   1.5063
-    tiempo     2.56 s
+    tiempo     3.16 s
     parametros {'caracteristicas__caracteres': 'TfidfVectorizer', 'caracteristicas__palabras__min_df': 1, 'clasificador__C': 1}
 
 [svm_lineal_calibrada] buscando en 16 combinaciones x 5 particiones...
     F1 macro   0.7381 +/- 0.0316
     accuracy   0.7475 +/- 0.0429
     log-loss   1.0247
-    tiempo     0.96 s
+    tiempo     1.11 s
     parametros {'caracteristicas__caracteres': 'TfidfVectorizer', 'caracteristicas__palabras__min_df': 1, 'clasificador__estimator__C': 1}
 
 ------------------------------------------------------------------------
@@ -36,8 +36,10 @@ Calculando el umbral de confianza tau con cross_val_predict (solo train)...
   tau definitivo: 0.30
   margen de ambiguedad: 0.15
 
-Tiempo de inferencia: 1.98 ms por frase
+Tiempo de inferencia: 2.26 ms por frase
 
+Guardado: modelos/comparacion/regresion_logistica.joblib
+Guardado: modelos/comparacion/svm_lineal_calibrada.joblib
 Guardado: modelos/pipeline.joblib
 Guardado: modelos/metadata.json
 

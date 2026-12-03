@@ -74,7 +74,7 @@
         "desviacion": 0.0322
       },
       "log_loss_cv": 1.5063,
-      "segundos_entrenamiento": 2.56
+      "segundos_entrenamiento": 3.16
     },
     {
       "nombre": "svm_lineal_calibrada",
@@ -92,10 +92,14 @@
         "desviacion": 0.0429
       },
       "log_loss_cv": 1.0247,
-      "segundos_entrenamiento": 0.96
+      "segundos_entrenamiento": 1.11
     }
   ],
-  "milisegundos_por_frase": 1.98,
+  "milisegundos_por_frase": 2.26,
+  "pipelines_comparados": {
+    "regresion_logistica": "modelos/comparacion/regresion_logistica.joblib",
+    "svm_lineal_calibrada": "modelos/comparacion/svm_lineal_calibrada.joblib"
+  },
   "versiones": {
     "python": "3.11.15",
     "scikit-learn": "1.9.1",
@@ -103,6 +107,6 @@
     "pandas": "3.1.2",
     "joblib": "1.6.0"
   },
-  "fecha": "2026-12-03 04:25:36 UTC",
+  "fecha": "2026-12-03 20:43:34 UTC",
   "nota_test": "Ninguna decision de esta fase se tomo mirando data/test.csv. El umbral se calculo con cross_val_predict sobre train."
 }

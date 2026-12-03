@@ -41,6 +41,12 @@ RUTA_GENERALES = DIR_CONOCIMIENTO / "generales.json"
 
 # Modelo entrenado
 RUTA_PIPELINE = DIR_MODELOS / "pipeline.joblib"
+
+# Los dos modelos candidatos, cada uno con sus mejores hiperparametros, se
+# guardan aparte. El elegido es ademas pipeline.joblib. Tenerlos los dos
+# permite que la evaluacion final dibuje las matrices de confusion de ambos
+# sin volver a entrenar (seccion 7 de CLAUDE.md).
+DIR_COMPARACION = DIR_MODELOS / "comparacion"
 RUTA_METADATA = DIR_MODELOS / "metadata.json"
 
 # ---------------------------------------------------------------------------

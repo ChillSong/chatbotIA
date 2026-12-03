@@ -419,10 +419,90 @@ desde el clasificador hasta la respuesta HTTP y el estado del diálogo. Se
 convierten a `str` al cargar el modelo, y una prueba
 (`test_el_debug_es_json_valido_y_no_trae_tipos_de_numpy`) lo vigila.
 
+## Fase 7 — Notebook y evaluación final
+
+Esta fase se entrega **completa y a la espera de un solo archivo**:
+`data/test.csv`, que escribe a mano un integrante del equipo. El código de
+evaluación está escrito y probado; el cuaderno corre de principio a fin. En
+cuanto el archivo exista, la última celda produce los resultados finales sin
+tocar nada más.
+
+### Decisión 42 — Los dos modelos se guardan, no solo el ganador
+
+**Sencillo.** La especificación pide las matrices de confusión de **los dos**
+clasificadores. Si solo se guardara el ganador, habría que volver a entrenar el
+otro para dibujarla.
+
+**Técnico.** `entrenar.py` guarda ahora cada candidato con sus mejores
+hiperparámetros en `modelos/comparacion/<nombre>.joblib`, además del elegido en
+`modelos/pipeline.joblib`. `evaluar.py` recorre esa carpeta. Reentrenar para
+evaluar sería reproducible, pero evaluar un modelo que no es exactamente el que
+se comparó introduce una diferencia sutil y evitable.
+
+### Decisión 43 — `evaluar.py` se probó sin gastar el conjunto de prueba
+
+**Sencillo.** El programa de evaluación se ejecuta una sola vez en todo el
+proyecto, el día de la entrega. Si tuviera un error, se descubriría en el peor
+momento posible. Así que se probó con un archivo falso.
+
+**Técnico.** `tests/test_evaluar.py` construye un `test.csv` inventado de diez
+frases en un directorio temporal y redirige ahí las salidas. Comprueba que el
+programa corre de principio a fin, que dibuja una matriz por modelo, que la
+lista de errores contiene solo fallos y que el resumen JSON coincide con lo
+devuelto. Las métricas de ese archivo falso no significan nada y no se miran:
+lo que se prueba es la tubería, no el modelo.
+
+Esto **no** viola la regla 1: `data/test.csv` no se abre, no se crea y no se
+lee. Una prueba verifica además que ningún módulo de `src/` fuera de
+`evaluar.py` menciona `RUTA_TEST`.
+
+### Decisión 44 — El cuaderno usa el código del proyecto, no una copia
+
+**Sencillo.** El cuaderno importa las funciones de `src/` en vez de repetirlas.
+Lo que se ve ahí es exactamente lo que ejecuta el chatbot.
+
+**Técnico.** Es la diferencia entre un cuaderno que documenta el proyecto y uno
+que es un proyecto paralelo que se desincroniza en cuanto alguien cambia algo.
+`Restart & Run All` tarda unos 11 segundos y vuelve a hacer la búsqueda en
+rejilla completa: los números del cuaderno no están copiados a mano.
+
+El cuaderno **no sobrescribe** `modelos/pipeline.joblib`. Ejecutarlo no puede
+cambiar el modelo que usa el chatbot.
+
+### Decisión 45 — Las matrices de la sección 6 son de validación cruzada, no de prueba
+
+**Sencillo.** El cuaderno enseña qué confunde el clasificador antes de llegar al
+conjunto de prueba. Esas matrices salen de la validación cruzada sobre
+entrenamiento.
+
+**Técnico.** `cross_val_predict`: cada predicción la hizo un modelo que no vio
+esa frase, así que son honestas y sirven para entender los errores mientras
+todavía se puede actuar. Las matrices sobre test están en la última celda y son
+otra cosa: la medición final, que no retroalimenta ninguna decisión.
+
+La sección 6 contrasta además las confusiones observadas contra las **siete
+hipótesis registradas antes de entrenar** en `docs/diseno_conversacional.md`
+§7. Eso convierte el análisis de errores en una prueba de hipótesis en vez de
+una lectura improvisada; `evaluar.py` repite el mismo contraste sobre test.
+
+### Decisión 46 — Sin `test.csv`, el cuaderno termina igual
+
+La última celda captura el `SystemExit` de `evaluar()` e imprime la explicación.
+Si fallara, el cuaderno no cumpliría "corre de principio a fin con Restart &
+Run All", que es el criterio de terminación de la fase. Tal como está, corre
+hoy y producirá los resultados finales en cuanto exista el archivo, sin cambiar
+una línea.
+
 ### Siguiente paso
 
-Fase 7: `notebooks/experimentacion.ipynb` y `src/modelo/evaluar.py`. Es la
-única fase que abre `data/test.csv`, una sola vez y en la última celda.
-**Sigue bloqueada**: el archivo no existe todavía y debe escribirlo a mano un
-integrante del equipo que no haya visto `train.csv`, siguiendo
-`docs/instrucciones_test.md`.
+Dos cosas, en este orden:
+
+1. **Un integrante del equipo escribe `data/test.csv`** siguiendo
+   `docs/instrucciones_test.md`, sin haber visto `train.csv`. Después:
+   `python -m src.modelo.evaluar`, o reejecutar el cuaderno. Son 1–2 horas de
+   trabajo humano y es lo único que bloquea los resultados finales.
+2. **Fase 8:** README final, `docs/conversaciones_ejemplo.md` y el apoyo para
+   el reporte, ya con los números de la evaluación.
+
+Queda pendiente también verificar las 119 marcas `[VERIFICAR]` de la base de
+conocimiento, empezando por el bloque de historia.

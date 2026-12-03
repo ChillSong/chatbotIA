@@ -41,6 +41,7 @@ from sklearn.pipeline import FeatureUnion, Pipeline
 from sklearn.svm import LinearSVC
 
 from src.config import (
+    DIR_COMPARACION,
     DIR_MODELOS,
     MARGEN_AMBIGUEDAD,
     N_PARTICIONES_CV,
@@ -442,6 +443,16 @@ def entrenar() -> dict[str, Any]:
     DIR_MODELOS.mkdir(parents=True, exist_ok=True)
     joblib.dump(pipeline, RUTA_PIPELINE)
 
+    # Los dos candidatos se guardan tambien por separado. La evaluacion final
+    # necesita los dos para dibujar las dos matrices de confusion, y sin esto
+    # habria que reentrenar el perdedor solo para eso.
+    DIR_COMPARACION.mkdir(parents=True, exist_ok=True)
+    for resultado in resultados:
+        joblib.dump(
+            resultado.busqueda.best_estimator_,
+            DIR_COMPARACION / f"{resultado.nombre}.joblib",
+        )
+
     metadata = {
         "modelo_elegido": ganador.nombre,
         "motivo_de_la_seleccion": motivo,
@@ -462,6 +473,9 @@ def entrenar() -> dict[str, Any]:
         },
         "modelos_comparados": [r.como_dict() for r in resultados],
         "milisegundos_por_frase": round(milisegundos, 2),
+        "pipelines_comparados": {
+            r.nombre: f"modelos/comparacion/{r.nombre}.joblib" for r in resultados
+        },
         "versiones": {
             "python": sys.version.split()[0],
             "scikit-learn": sklearn.__version__,
@@ -479,6 +493,8 @@ def entrenar() -> dict[str, Any]:
         json.dumps(metadata, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
     )
 
+    for resultado in resultados:
+        print(f"Guardado: modelos/comparacion/{resultado.nombre}.joblib")
     print(f"Guardado: {RUTA_PIPELINE.relative_to(RUTA_PIPELINE.parent.parent)}")
     print(f"Guardado: {RUTA_METADATA.relative_to(RUTA_METADATA.parent.parent)}")
     print()

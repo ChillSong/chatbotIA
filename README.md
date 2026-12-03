@@ -145,7 +145,7 @@ logica.
 | 4 | Entrenamiento del clasificador (`pipeline.joblib`) | Terminada |
 | 5 | Gestor de dialogo (9 reglas de contexto) | Terminada |
 | 6 | API, frontend y consola | Terminada |
-| 7 | Notebook y evaluacion final | Pendiente |
+| 7 | Notebook y `evaluar.py` | Codigo listo; **falta `data/test.csv`** |
 | 8 | Documentacion final | Pendiente |
 
 ## El modelo entrenado
@@ -252,3 +252,28 @@ http://127.0.0.1:8000/docs.
 servidor se reinicia, las conversaciones se pierden, y con varios procesos de
 uvicorn cada uno tendria las suyas. Es suficiente para el alcance del proyecto
 y esta documentado como tal.
+
+## La evaluacion final (Fase 7)
+
+El cuaderno `notebooks/experimentacion.ipynb` recorre las ocho secciones del
+experimento y corre de principio a fin con *Kernel -> Restart & Run All* (unos
+11 segundos). Importa las funciones de `src/`, asi que lo que muestra es
+exactamente lo que ejecuta el chatbot, y **no sobrescribe** el modelo guardado.
+
+```bash
+jupyter notebook notebooks/experimentacion.ipynb
+python -m src.modelo.evaluar        # la evaluacion final, por separado
+```
+
+`src/modelo/evaluar.py` es el unico modulo que abre `data/test.csv`, una sola
+vez. Produce accuracy, precision, recall y F1 macro de los dos modelos, el
+reporte por intencion, una matriz de confusion por modelo en `docs/figuras/`, la
+lista de errores en `docs/evidencia/errores_test.csv` y el contraste de las
+confusiones observadas contra las hipotesis que se escribieron antes de
+entrenar.
+
+> **Falta `data/test.csv`.** Lo escribe a mano un integrante del equipo que no
+> haya visto `data/train.csv`, siguiendo `docs/instrucciones_test.md` (unas
+> 1-2 horas). No se genera por programa a proposito: un conjunto de prueba
+> escrito por quien hizo el de entrenamiento mide el parecido entre ambos, no
+> lo que el modelo hara con frases nuevas. Sin el no hay metricas finales.
