@@ -269,6 +269,28 @@ jupyter notebook notebooks/experimentacion.ipynb
 python -m src.modelo.evaluar        # la evaluacion final, por separado
 ```
 
+### Ejecutar el cuaderno en Google Colab
+
+Colab abre el `.ipynb` solo, sin el resto del proyecto, y el cuaderno importa
+`src/`. Hay dos formas de darle los archivos:
+
+```python
+# A) desde el repositorio
+!git clone <url-del-repositorio> /content/compuguia
+
+# B) desde un zip subido al panel de archivos de Colab
+!unzip -q compuguia.zip -d /content/compuguia
+```
+
+Despues, instalar las dependencias fijas y ejecutar todo:
+
+```python
+!pip install -q -r /content/compuguia/requirements.txt
+```
+
+La celda de rutas detecta Colab y busca el proyecto en `/content`; si no lo
+encuentra, se detiene con estas mismas instrucciones en pantalla.
+
 `src/modelo/evaluar.py` es el unico modulo que abre `data/test.csv`, una sola
 vez. Produce accuracy, precision, recall y F1 macro de los dos modelos, el
 reporte por intencion, una matriz de confusion por modelo en `docs/figuras/`, la

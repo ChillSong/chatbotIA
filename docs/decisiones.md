@@ -573,3 +573,20 @@ las métricas finales y las matrices de confusión sobre datos nuevos.
 
 Queda pendiente también verificar las 119 marcas `[VERIFICAR]` de la base de
 conocimiento, empezando por el bloque de historia.
+
+## 52. El cuaderno detecta Colab y explica como darle el proyecto
+
+El enunciado pide que el notebook sea compatible con Jupyter **o** Google Colab.
+Colab abre solo el `.ipynb`, sin `src/`, asi que los imports fallaban con un
+`ModuleNotFoundError` que no dice que hacer. La celda de rutas ahora detecta
+Colab, busca el proyecto en `/content` y, si no esta, se detiene con las
+instrucciones de clonado o descompresion. El README las repite en la seccion
+"Ejecutar el cuaderno en Google Colab".
+
+Se descarto subir el proyecto a PyPI o usar `pip install -e` desde el cuaderno:
+mas piezas que explicar para el mismo resultado.
+
+Verificado con ejecucion completa sin intervencion:
+`jupyter nbconvert --to notebook --execute notebooks/experimentacion.ipynb`
+corre las 40 celdas en unos 9 segundos, 0 errores. Las salidas guardadas en el
+repositorio son las de esa ejecucion.
