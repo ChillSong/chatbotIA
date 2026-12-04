@@ -314,7 +314,7 @@
     ],
     "dato_curioso": [
       "El telar de Jacquard, de 1804, se programaba con tarjetas perforadas para tejer dibujos complicados. Esas mismas tarjetas perforadas se usaron después en censos y en las primeras computadoras: la industria textil le dio a la computación su primer medio de programación. [VERIFICAR]",
-      "La Máquina Diferencial de Babbage se construyó finalmente, pero casi dos siglos después: el Museo de Ciencias de Londres la armó siguiendo sus planos originales, y funcionó. El diseño era correcto, le faltaba la manufactura de su época. [VERIFICAR]",
+      "La Máquina Diferencial nº 2 de Babbage, diseñada entre 1847 y 1849, se construyó por fin siglo y medio después: el Museo de Ciencias de Londres terminó la sección de cálculo en 1991 y la impresora en 2002, siguiendo sus planos originales. Funcionó. El diseño era correcto; le faltaba la manufactura de su época. [VERIFICAR]",
       "Ada Lovelace era hija del poeta Lord Byron. Fue ella, y no Babbage, quien se dio cuenta de que la máquina podría trabajar con cualquier cosa representable como símbolos (música, por ejemplo) y no solo con números. [VERIFICAR]"
     ]
   },
@@ -337,12 +337,12 @@
     "dato_curioso": [
       "La máquina de Turing no es un aparato, es un experimento mental: una cinta infinita, un cabezal que lee y escribe símbolos y una tabla de reglas. Con algo tan simple se puede calcular cualquier cosa que cualquier computadora pueda calcular. [VERIFICAR]",
       "Turing demostró que existe un problema sin solución algorítmica: el problema de la parada, que consiste en decidir si un programa cualquiera terminará o se quedará dando vueltas para siempre. Ningún programa puede resolverlo en todos los casos. [VERIFICAR]",
-      "Además de matemático, era corredor de fondo de alto nivel y llegó a tiempos cercanos a los de nivel olímpico en maratón. Contaba que corría los kilómetros entre su casa y el trabajo para despejarse. [VERIFICAR]"
+      "Además de matemático, era corredor de fondo de buen nivel: en 1947 corrió el maratón en 2 horas 46 minutos y 3 segundos, unos once minutos más lento que el ganador de los Juegos Olímpicos de Londres 1948. Corría largas distancias para despejarse, a veces hasta sus reuniones de trabajo. [VERIFICAR]"
     ]
   },
   "eniac": {
     "definicion": [
-      "El ENIAC fue una de las primeras computadoras electrónicas de propósito general, terminada en 1945 en la Universidad de Pensilvania. Usaba bulbos en lugar de piezas mecánicas, lo que la hacía miles de veces más rápida que todo lo anterior. [VERIFICAR]",
+      "El ENIAC fue una de las primeras computadoras electrónicas de propósito general, terminada en 1945 en la Universidad de Pensilvania y presentada en público en febrero de 1946. Usaba bulbos en lugar de piezas mecánicas, lo que la hacía unas mil veces más rápida que las máquinas electromecánicas anteriores. [VERIFICAR]",
       "Siglas de Electronic Numerical Integrator and Computer. Fue construida por John Presper Eckert y John Mauchly para calcular tablas de tiro de artillería del ejército de Estados Unidos, y marcó el paso de la computación mecánica a la electrónica. [VERIFICAR]",
       "Era una máquina enorme, de unas 30 toneladas y cerca de 18 000 bulbos, que ocupaba una habitación completa. Se la considera el inicio de la primera generación de computadoras. [VERIFICAR]"
     ],

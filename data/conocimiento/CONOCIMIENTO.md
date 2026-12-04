@@ -147,6 +147,29 @@ Una prueba automática vigila esto: `tests/test_base_conocimiento.py` falla si
 una respuesta contiene un año concreto y no está marcada, y falla si una
 respuesta de `actualidad` no lleva `[VERIFICAR]` o no lleva referencia temporal.
 
+### Revisión documental del bloque de historia (3 de diciembre de 2026)
+
+Se contrastaron contra fuentes las afirmaciones cuantitativas del bloque de
+historia. **Las marcas `[VERIFICAR]` se conservan**: la regla del proyecto pide
+que un integrante del equipo confirme cada dato, y esta revisión solo le deja
+el trabajo hecho a medias. Resultado:
+
+| Afirmación | Resultado | Fuente |
+|---|---|---|
+| ENIAC: ~18 000 bulbos, ~30 toneladas, 150 kW, terminado 1945, presentado en febrero de 1946 | Confirmado. El recuento preciso es 17 468 bulbos; "cerca de 18 000" es la cifra redondeada que usa la propia UPenn | Penn Engineering, *Celebrating Penn Engineering History: ENIAC*; Smithsonian NMAH |
+| Máquina Diferencial de Babbage construida por el Museo de Ciencias de Londres | **Corregido.** Decía "casi dos siglos después"; el diseño es de 1847-1849 y la sección de cálculo se terminó en 1991, con la impresora en 2002: siglo y medio | Science Museum Group, ficha del objeto; Computer History Museum, *The Babbage Engine* |
+| ENIAC "miles de veces más rápida que todo lo anterior" | **Corregido** a "unas mil veces más rápida que las máquinas electromecánicas anteriores" | Comparativas con el Harvard Mark I |
+| Turing corredor de fondo | **Precisado.** 2:46:03 en 1947, unos once minutos más lento que el ganador del maratón olímpico de Londres 1948 | MacTutor, *Turing as a runner*; resultados oficiales de Londres 1948 |
+| Primer mensaje de ARPANET: "lo", 29 de octubre de 1969, UCLA a SRI | Confirmado. El emisor fue Charley Kline, bajo Leonard Kleinrock; el sistema se cayó tras dos letras | NPR; UCLA Alumni; ICANN |
+| VisiCalc (1979) impulsó la venta de Apple II | Confirmado en lo esencial: ~700 000 copias en seis años, ~1 millón en total. La afirmación del texto es cualitativa y no depende de la cifra exacta | V&A Museum; Cult of Mac |
+| ENIAC: "se cuenta que bajaba la intensidad de las luces de Filadelfia" | **Sin verificar.** No se encontró fuente primaria; el texto ya lo presenta como anécdota ("se cuenta que") | — |
+
+Las demás marcas del bloque de historia (fechas de Pascal, Leibniz, Jacquard,
+Babbage, Lovelace, Turing 1936/1950/1954, transistor 1947, Intel 4004 en 1971,
+ley de Moore 1965, Altair 1975, Apple II 1977, IBM PC 1981, Macintosh 1984,
+Engelbart 1968, TCP/IP 1983, web 1989) **no se contrastaron una por una** y
+siguen pendientes.
+
 ### Cómo verificar, en orden de preferencia
 
 1. **Fuentes primarias:** el artículo original, el museo, el archivo de la
