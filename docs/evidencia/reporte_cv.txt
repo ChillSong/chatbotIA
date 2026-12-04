@@ -1,0 +1,38 @@
+Reporte por intencion en validacion cruzada (5 particiones sobre train).
+No se uso data/test.csv para generar este archivo.
+
+                precision    recall  f1-score   support
+
+    actualidad      0.633     0.760     0.691        25
+agradecimiento      0.958     0.920     0.939        25
+   capacidades      0.857     0.720     0.783        25
+  dato_curioso      0.880     0.880     0.880        25
+    definicion      0.324     0.480     0.387        25
+     despedida      0.818     0.720     0.766        25
+   diferencias      0.955     0.840     0.894        25
+      ejemplos      0.957     0.880     0.917        25
+ fuera_dominio      0.267     0.160     0.200        25
+funcionamiento      0.708     0.680     0.694        25
+      historia      0.667     0.800     0.727        25
+     reiniciar      0.875     0.840     0.857        25
+        saludo      0.800     0.800     0.800        25
+  sobre_el_bot      0.810     0.680     0.739        25
+         tipos      0.733     0.880     0.800        25
+      utilidad      0.852     0.920     0.885        25
+
+      accuracy                          0.748       400
+     macro avg      0.756     0.747     0.747       400
+  weighted avg      0.756     0.748     0.747       400
+
+
+Confusiones mas frecuentes (real -> predicha):
+    5  definicion -> actualidad
+    4  sobre_el_bot -> historia
+    4  fuera_dominio -> funcionamiento
+    4  fuera_dominio -> definicion
+    4  actualidad -> definicion
+    3  saludo -> definicion
+    3  funcionamiento -> definicion
+    3  ejemplos -> tipos
+    3  diferencias -> definicion
+    3  despedida -> fuera_dominio

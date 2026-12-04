@@ -16,15 +16,15 @@ La base de conocimiento son **cuatro archivos JSON**, no código:
 | `temas.json` | 22 temas con su bloque y sus sinónimos | 160 sinónimos |
 | `respuestas.json` | tema → intención → 3 variantes | 107 combinaciones, 321 variantes |
 | `comparaciones.json` | par de temas → 3 variantes | 16 pares, 48 variantes |
-| `generales.json` | respuestas que no dependen de ningún tema | 14 claves, 42 variantes |
+| `generales.json` | respuestas que no dependen de ningún tema | 15 claves, 45 variantes |
 
-**Total: 411 respuestas escritas a mano.**
+**Total: 414 respuestas escritas a mano.**
 
 Que sean JSON y no código es deliberado: corregir una respuesta o agregar un
 tema no debería requerir tocar Python ni reentrenar el modelo. El clasificador
 aprende a reconocer **intenciones**; el contenido es un dato editable.
 
-**Lo que el bot NO hace:** no genera texto. Elige una de estas 411 respuestas
+**Lo que el bot NO hace:** no genera texto. Elige una de estas 414 respuestas
 ya escritas. Eso lo hace mucho más limitado que un modelo de lenguaje y, a
 cambio, incapaz de inventar datos. Cuando no tiene algo, lo dice.
 
@@ -129,7 +129,7 @@ Tres añadidas porque las reglas del gestor las necesitan:
 
 ## 4. Lo que falta verificar
 
-**119 de las 411 variantes (29 %) están marcadas con `[VERIFICAR]`.** Esa marca
+**119 de las 414 variantes (29 %) están marcadas con `[VERIFICAR]`.** Esa marca
 significa: *contiene una fecha, una cifra o una afirmación histórica que un
 humano debe confirmar con fuentes antes de la entrega.*
 

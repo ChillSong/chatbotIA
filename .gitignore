@@ -49,3 +49,7 @@ Thumbs.db
 *.odt
 *.pdf
 Plantilla_Imagen_Corporativa*
+
+# --- Reporte de entrega (texto, generador y documento) ---
+# Queda fuera del repositorio por decision del equipo, igual que la plantilla.
+reporte/

@@ -4,7 +4,10 @@ Chatbot tutor especializado en **introduccion a la computacion**: fundamentos,
 componentes, historia y actualidad (incluida la inteligencia artificial).
 
 Proyecto de la materia de Inteligencia Artificial, Ingenieria en Computacion,
-FES Aragon.
+FES Aragon (UNAM).
+
+Equipo: Antonio Jair Garcia Vargas (422018630) y Ariadna Gochi Gutierrez
+(320203307). Profesor: Victor Manuel Sanchez Sanchez.
 
 ## Que hace y como
 
@@ -100,12 +103,13 @@ python -m http.server 5500 -d frontend   # http://127.0.0.1:5500
 | `python scripts/exportar_excel.py --importar` | Devuelve al CSV los cambios hechos en el Excel |
 | `python -m src.modelo.entrenar` | Entrena y compara los dos modelos, elige el mejor y guarda `pipeline.joblib` y `metadata.json` |
 | `python -m src.modelo.evaluar` | Evaluacion final sobre `test.csv`. **Se ejecuta una sola vez**, al terminar el proyecto |
-| `pytest -q` | Ejecuta las pruebas automaticas |
+| `python scripts/generar_conversaciones.py` | Regenera `docs/conversaciones_ejemplo.md` conversando con el bot real |
+| `pytest -q` | Ejecuta las pruebas automaticas (173) |
 | `jupyter notebook notebooks/experimentacion.ipynb` | Abre el notebook de experimentacion |
 
 ## Regla importante sobre los datos
 
-**Al 2 de diciembre de 2026 `data/test.csv` todavia no existe.** Es lo unico
+**Al 3 de diciembre de 2026 `data/test.csv` todavia no existe.** Es lo unico
 que bloquea la evaluacion final. Las instrucciones para escribirlo estan en
 `docs/instrucciones_test.md`: son 80-96 frases, 1 o 2 horas.
 
@@ -126,7 +130,7 @@ frontend/        pagina web sin framework
 cli.py           cliente de consola
 scripts/         revision del dataset, demo del clasificador, evidencia
 notebooks/       notebook de experimentacion
-docs/            diseno conversacional, decisiones, figuras y evidencia
+docs/            diseno conversacional, decisiones, conversaciones, figuras, evidencia
 tests/           pruebas con pytest
 ```
 
@@ -141,12 +145,12 @@ logica.
 | 0 | Estructura, entorno, `requirements.txt`, `config.py` | Terminada |
 | 1 | Diseno conversacional (`docs/diseno_conversacional.md`) | Terminada |
 | 2 | `train.csv` (400 frases), script de revision, `DATASET.md` | Terminada |
-| 3 | Base de conocimiento JSON (411 respuestas) | Terminada |
+| 3 | Base de conocimiento JSON (414 respuestas) | Terminada |
 | 4 | Entrenamiento del clasificador (`pipeline.joblib`) | Terminada |
 | 5 | Gestor de dialogo (9 reglas de contexto) | Terminada |
 | 6 | API, frontend y consola | Terminada |
 | 7 | Notebook y `evaluar.py` | Codigo listo; **falta `data/test.csv`** |
-| 8 | Documentacion final | Pendiente |
+| 8 | Documentacion final y conversaciones de ejemplo | Terminada |
 
 ## El modelo entrenado
 
@@ -277,3 +281,30 @@ entrenar.
 > 1-2 horas). No se genera por programa a proposito: un conjunto de prueba
 > escrito por quien hizo el de entrenamiento mide el parecido entre ambos, no
 > lo que el modelo hara con frases nuevas. Sin el no hay metricas finales.
+
+## Documentacion del proyecto
+
+| Archivo | Que contiene |
+|---|---|
+| `docs/diseno_conversacional.md` | Las 16 intenciones con su significado, los 22 temas y los casos de aclaracion |
+| `docs/decisiones.md` | Las 46 decisiones del proyecto, cada una en dos niveles, con las alternativas descartadas |
+| `docs/conversaciones_ejemplo.md` | Las seis conversaciones de la especificacion, **generadas ejecutando el bot** |
+| `docs/evidencia/EVIDENCIA.md` | Salidas reales del entrenamiento, la clasificacion, el dialogo y las interfaces |
+| `docs/instrucciones_test.md` | Como escribir `data/test.csv` sin contaminar la evaluacion |
+| `data/DATASET.md` | Procedencia, etiquetas y distribucion de las 400 frases de entrenamiento |
+| `data/conocimiento/CONOCIMIENTO.md` | Fuentes de las 414 respuestas de la base de conocimiento |
+
+## Limitaciones conocidas
+
+1. **Falta `data/test.csv`**, asi que no hay metricas finales sobre datos nuevos.
+2. **400 frases de entrenamiento para 16 intenciones** son pocas. Las
+   intenciones que se confunden entre si son las semanticamente vecinas:
+   `definicion` con `utilidad`, `historia` con `funcionamiento`.
+3. **Frases con relleno conversacional** ("¿me puedes decir qué es la RAM?")
+   pueden irse a `capacidades`, porque el "¿me puedes...?" domina la frase.
+4. **Las sesiones de la API viven en memoria** y se pierden al reiniciar el
+   servidor.
+5. **119 de las 414 respuestas siguen marcadas con `[VERIFICAR]`**: son fechas
+   y cifras historicas o de actualidad pendientes de contrastar con fuentes.
+6. **El detector de temas es un diccionario cerrado**: un tema que no esta en
+   `temas.json` no existe para el bot, aunque el usuario lo nombre bien.

@@ -493,16 +493,83 @@ Run All", que es el criterio de terminación de la fase. Tal como está, corre
 hoy y producirá los resultados finales en cuanto exista el archivo, sin cambiar
 una línea.
 
+## Fase 8 — Documentación final
+
+### Decisión 47 — Las conversaciones de ejemplo las genera un programa
+
+**Sencillo:** el archivo con las conversaciones de muestra no se escribió a
+mano: un programa habla con el bot y copia lo que contestó.
+
+**Técnico:** `scripts/generar_conversaciones.py` ejecuta los seis escenarios de
+la sección 10 de la especificación contra `GestorDialogo` y escribe
+`docs/conversaciones_ejemplo.md` con la respuesta literal de cada turno, la
+regla aplicada, la intención y su probabilidad. Un archivo escrito a mano se
+desincroniza en el primer reentrenamiento y nadie se entera. Este se regenera
+con un comando.
+
+**Alternativa descartada:** redactarlo. Más rápido de escribir y más barato de
+mantener solo mientras nadie compruebe que el bot responde eso.
+
+### Decisión 48 — Tres frases del guion se cambiaron porque estaban en train.csv
+
+El propio guardián del script las encontró: `"¿qué es la memoria RAM?"`,
+`"¿qué es un sistema operativo?"` y `"¿qué es la CPU?"` son frases de
+entrenamiento. Se sustituyeron por paráfrasis verificadas como ausentes. Una
+conversación de ejemplo hecha con frases que el modelo ya vio no demuestra
+nada.
+
+Al revisar los resultados se cambiaron además dos frases que exhibían
+debilidades conocidas en lugar del comportamiento que el escenario quiere
+mostrar (`"no entiendo que significa eso de la RAM"` se va a `fuera_dominio`;
+la comparación hardware–sistema operativo no existe en la base). Las dos
+debilidades quedaron anotadas en la tabla de limitaciones del README y del
+reporte, no escondidas.
+
+### Decisión 49 — La matriz de confusión del reporte es de validación cruzada
+
+**Sencillo:** se puede analizar qué confunde el modelo sin tocar el examen
+final.
+
+**Técnico:** `scripts/figura_matriz_cv.py` usa `cross_val_predict` sobre
+`train.csv` (5 particiones, semilla 42) y produce
+`docs/figuras/matriz_confusion_cv.png` y `docs/evidencia/reporte_cv.txt`. Cada
+predicción la hizo un modelo que no vio esa frase, así que la matriz es
+honesta, y `data/test.csv` sigue intacto. El hallazgo: las dos clases que
+fallan (`definicion`, F1 0.387; `fuera_dominio`, F1 0.200) son las dos clases
+"de todo lo demás", una por vocabulario genérico y la otra por estar definida
+por exclusión.
+
+### Decisión 50 — Los totales de la base de conocimiento se corrigieron a 414
+
+`CONOCIMIENTO.md` y el README decían 411 respuestas y "14 claves generales".
+Un recuento por programa da 321 + 48 + 45 = **414**, con 15 claves generales:
+en la Fase 5 se agregó una clave y nadie actualizó la cuenta. Las cifras del
+reporte salen del recuento, no de la memoria.
+
+### Decisión 51 — El reporte se construye sobre la plantilla, no se imita
+
+**Sencillo:** el documento de entrega se arma metiendo el texto dentro de la
+plantilla institucional, en lugar de copiar su diseño en un archivo nuevo.
+
+**Técnico:** `reporte/construir_docx.py` descomprime
+`Plantilla_Imagen_Corporativa (1).docx`, rellena las marcas de la portada,
+traduce `reporte/reporte.md` a WordprocessingML reutilizando los estilos de la
+propia plantilla (`Heading1`–`Heading6`, `BloqueDestacado`, `ListParagraph`) e
+inserta el cuerpo antes del `sectPr` final, de modo que el encabezado, el pie
+y los logos se conservan sin tocarlos. Las figuras se registran en
+`document.xml.rels`. La carpeta `reporte/` entera está en `.gitignore`, junto
+con la plantilla.
+
+**Alternativa descartada:** escribir el documento a mano en Word. Pierde la
+trazabilidad de las cifras: aquí los números del reporte se copian de
+`metadata.json` y de las salidas de los scripts.
+
 ### Siguiente paso
 
-Dos cosas, en este orden:
-
-1. **Un integrante del equipo escribe `data/test.csv`** siguiendo
-   `docs/instrucciones_test.md`, sin haber visto `train.csv`. Después:
-   `python -m src.modelo.evaluar`, o reejecutar el cuaderno. Son 1–2 horas de
-   trabajo humano y es lo único que bloquea los resultados finales.
-2. **Fase 8:** README final, `docs/conversaciones_ejemplo.md` y el apoyo para
-   el reporte, ya con los números de la evaluación.
+Lo único que falta es **`data/test.csv`**: lo escribe a mano un integrante que
+no haya visto `train.csv`, siguiendo `docs/instrucciones_test.md` (1–2 horas).
+Después, `python -m src.modelo.evaluar` llena la sección 14.4 del reporte con
+las métricas finales y las matrices de confusión sobre datos nuevos.
 
 Queda pendiente también verificar las 119 marcas `[VERIFICAR]` de la base de
 conocimiento, empezando por el bloque de historia.
